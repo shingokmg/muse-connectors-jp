@@ -51,7 +51,7 @@
   #search { width: 100%; box-sizing: border-box; font-size: 1em; padding: 10px 12px; margin: 0 0 4px; border: 1px solid var(--border-strong); border-radius: 8px; background: var(--bg); color: var(--fg); }
   #controls { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-size: 0.9em; margin-top: 4px; }
   #controls select { font-size: 1em; padding: 6px 8px; }
-  .hint { font-size: 0.82em; color: var(--muted2); margin: 2px 0 0; }
+  .hint { font-size: 0.76em; color: var(--muted2); margin: 2px 0 0; }
   .exlabel { cursor: pointer; }
   .new-badge { display: inline-block; background: #c0392b; color: #fff; border-radius: 4px; padding: 0 6px; margin-left: 6px; font-size: 0.75em; font-weight: bold; vertical-align: 2px; }
   #tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
@@ -86,6 +86,18 @@
   footer { margin-top: 32px; font-size: 0.85em; color: var(--muted2); }
   footer a, .note a { color: var(--link); }
   :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+@media (max-width: 640px) {
+    body { margin: 12px; }
+    h1 { font-size: 1.35em; margin: 4px 0 6px; }
+    .note p { margin: 6px 0; }
+    .fresh { margin: 6px 0 10px; }
+    #controls { margin: 8px 0 2px; gap: 10px; }
+    .hint { margin: 0 0 2px; }
+    #tags { margin-top: 6px; }
+    .tag { padding: 3px 9px; margin: 0 4px 6px 0; }
+    #recent { padding: 8px 10px; margin: 10px 0 2px; font-size: 0.9em; }
+    #list li { padding: 8px 0; }
+  }
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Dataset","name":"Muse コネクタ一覧（非公式・観測記録）","description":"MetaのAIエージェント「Muse」で接続できるコネクタを、日本の1ユーザーの環境で毎日確認した非公式の観測記録。","url":"https://shingokmg.github.io/muse-connectors-jp/","license":"https://creativecommons.org/publicdomain/zero/1.0/","creator":{"@type":"Person","name":"Shingo Kumagai","url":"https://github.com/shingokmg"},"distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://shingokmg.github.io/muse-connectors-jp/connectors.json"}}
