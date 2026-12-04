@@ -4,40 +4,72 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muse コネクタ一覧（非公式・観測記録）</title>
+<meta name="description" content="MetaのAIエージェント「Muse」で接続できるコネクタの非公式カタログ。毎日確認した観測記録を、日本語の短い説明とタグ分類で掲載しています。">
+<meta property="og:title" content="Muse コネクタ一覧（非公式・観測記録）">
+<meta property="og:description" content="Museで接続できるコネクタの非公式カタログ。毎日確認した観測記録を、日本語説明とタグ分類で掲載。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shingokmg.github.io/muse-connectors-jp/">
+<meta property="og:image" content="https://shingokmg.github.io/muse-connectors-jp/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23102038'/%3E%3Ctext x='32' y='44' font-size='34' font-family='sans-serif' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
 <style>
-  body { font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", sans-serif; max-width: 860px; margin: 0 auto; padding: 24px 16px 64px; line-height: 1.6; color: #222; }
+  :root {
+    color-scheme: light dark;
+    --bg: #fff; --fg: #222; --desc: #333; --muted: #555; --muted2: #666;
+    --border: #e5e5e5; --border-strong: #bbb; --chip-border: #888;
+    --link: #06c; --hover: #eee;
+    --badge-bg: #eef4ff; --badge-fg: #1a3a6b; --badge-border: #c4d7f5;
+    --error: #a00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121417; --fg: #e8eaed; --desc: #d5d8db; --muted: #b0b5ba; --muted2: #9aa0a6;
+      --border: #2c2f33; --border-strong: #4a4e52; --chip-border: #5a5e62;
+      --link: #8ab4f8; --hover: #1e2124;
+      --badge-bg: #1c2b45; --badge-fg: #bcd3f7; --badge-border: #33507e;
+      --error: #ff8080;
+    }
+  }
+  body { font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", sans-serif; max-width: 860px; margin: 0 auto; padding: 24px 16px 64px; line-height: 1.6; color: var(--fg); background: var(--bg); }
   h1 { font-size: 1.4em; margin-bottom: 4px; }
-  .fresh { display: inline-block; background: #eef4ff; color: #1a3a6b; border: 1px solid #c4d7f5; border-radius: 999px; padding: 2px 12px; font-size: 0.9em; margin: 4px 0 8px; }
-  .note { font-size: 0.9em; color: #555; }
+  .fresh { display: inline-block; background: var(--badge-bg); color: var(--badge-fg); border: 1px solid var(--badge-border); border-radius: 999px; padding: 2px 12px; font-size: 0.9em; margin: 4px 0 8px; }
+  .note { font-size: 0.9em; color: var(--muted); }
   .note ul { margin: 4px 0 0; padding-left: 1.2em; }
-  details.note summary { cursor: pointer; color: #06c; }
-  #list .name a { color: #06c; text-decoration: none; }
+  details.note summary { cursor: pointer; color: var(--link); }
+  #list .name a { color: var(--link); text-decoration: none; }
   #list .name a:hover { text-decoration: underline; }
-  .toolbar { position: sticky; top: 0; background: #fff; padding: 10px 0 6px; z-index: 10; }
-  #search { width: 100%; box-sizing: border-box; font-size: 1em; padding: 10px 12px; margin: 0 0 4px; border: 1px solid #bbb; border-radius: 8px; }
+  .toolbar { position: sticky; top: 0; background: var(--bg); padding: 10px 0 6px; z-index: 10; }
+  #search { width: 100%; box-sizing: border-box; font-size: 1em; padding: 10px 12px; margin: 0 0 4px; border: 1px solid var(--border-strong); border-radius: 8px; background: var(--bg); color: var(--fg); }
   #controls { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-size: 0.9em; margin-top: 4px; }
   #controls select { font-size: 1em; padding: 2px 4px; }
   .exlabel { cursor: pointer; }
   .new-badge { display: inline-block; background: #c0392b; color: #fff; border-radius: 4px; padding: 0 6px; margin-left: 6px; font-size: 0.75em; font-weight: bold; vertical-align: 2px; }
   #tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
-  .tag { border: 1px solid #888; background: #fff; border-radius: 999px; padding: 3px 10px; font-size: 0.9em; cursor: pointer; }
-  .tag:hover { background: #eee; }
-  .tag.on { background: #222; color: #fff; border-color: #222; }
+  .tag { border: 1px solid var(--chip-border); background: var(--bg); color: var(--fg); border-radius: 999px; padding: 3px 10px; font-size: 0.9em; cursor: pointer; }
+  .tag:hover { background: var(--hover); }
+  .tag.on { background: var(--fg); color: var(--bg); border-color: var(--fg); }
   .tag .n { opacity: 0.7; font-size: 0.85em; }
+  .tag.folded { display: none; }
+  #tags-toggle { background: none; border: none; color: var(--link); cursor: pointer; font-size: 0.9em; padding: 4px 0; margin-bottom: 4px; }
+  #tags-toggle:hover { text-decoration: underline; }
   #status { display: flex; justify-content: space-between; align-items: baseline; margin: 12px 0 4px; }
   #count { font-weight: bold; }
-  #reset { background: none; border: none; color: #06c; cursor: pointer; font-size: 0.9em; padding: 4px 0; }
+  #reset { background: none; border: none; color: var(--link); cursor: pointer; font-size: 0.9em; padding: 4px 0; }
   #reset:hover { text-decoration: underline; }
   #list { list-style: none; padding: 0; margin: 0; }
-  #list li { border-bottom: 1px solid #e5e5e5; padding: 10px 0; }
+  #list li { border-bottom: 1px solid var(--border); padding: 10px 0; }
   #list .name { font-weight: bold; }
-  #list .desc { color: #333; }
-  #list .meta { font-size: 0.85em; color: #777; margin-top: 2px; }
-  #list .mini { display: inline-block; border: 1px solid #ccc; background: #fff; border-radius: 999px; padding: 0 8px; margin-right: 4px; font-size: 0.85em; color: #555; cursor: pointer; font-family: inherit; }
-  #list .mini:hover { background: #eee; }
-  #empty { color: #777; padding: 24px 0; }
-  #error { color: #a00; }
-  footer { margin-top: 32px; font-size: 0.85em; color: #777; }
+  #list .desc { color: var(--desc); }
+  #list .meta { font-size: 0.85em; color: var(--muted2); margin-top: 2px; }
+  #list .mini { display: inline-block; border: 1px solid var(--border-strong); background: var(--bg); border-radius: 999px; padding: 0 8px; margin-right: 4px; font-size: 0.85em; color: var(--muted); cursor: pointer; font-family: inherit; }
+  #list .mini:hover { background: var(--hover); }
+  #empty { color: var(--muted2); padding: 24px 0; }
+  #error { color: var(--error); }
+  footer { margin-top: 32px; font-size: 0.85em; color: var(--muted2); }
+  footer a, .note a { color: var(--link); }
+  :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 </style>
 </head>
 <body>
@@ -61,9 +93,10 @@
   <label>並び順 <select id="sort" aria-label="並び順"><option value="alpha">アルファベット順</option><option value="new">新着順</option></select></label>
   <label class="exlabel"><input type="checkbox" id="exclude-overseas"> 海外を除く</label>
 </div>
-<div id="status"><span id="count">読み込み中…</span><button id="reset" type="button">リセット</button></div>
+<div id="status"><span id="count" aria-live="polite">読み込み中…</span><button id="reset" type="button">リセット</button></div>
 </div>
 <div id="tags" aria-label="タグ一覧"></div>
+<button id="tags-toggle" type="button" aria-expanded="false" hidden>すべてのタグを表示</button>
 <ul id="list"></ul>
 <p id="empty" hidden>条件に合うコネクタがありません。タグを減らすか、検索語を変えてみてください。</p>
 <p id="error" hidden>connectors.json を読み込めませんでした。このファイルを connectors.json と同じ場所に置いて開き直してください（GitHub Pagesではそのまま表示されます）。</p>
@@ -100,6 +133,8 @@ var items = [];
 var selected = new Set();
 var sortMode = "alpha";
 var excludeOverseas = false;
+var tagsExpanded = false;
+var TAG_FOLD_LIMIT = 12;
 var lastChecked = "";
 var listEl, tagsEl, countEl, searchEl, emptyEl, errorEl, sortEl, exEl;
 
@@ -126,7 +161,10 @@ function render() {
       + "<div class=\"meta\">" + tags + seen + "</div></li>";
   }).join("");
   tagsEl.querySelectorAll(".tag").forEach(function (btn) {
-    btn.classList.toggle("on", selected.has(btn.dataset.tag));
+    var on = selected.has(btn.dataset.tag);
+    btn.classList.toggle("on", on);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+    btn.classList.toggle("folded", !tagsExpanded && Number(btn.dataset.idx) >= TAG_FOLD_LIMIT && !on);
   });
   var params = [];
   if (sel.length) params.push("tag=" + sel.map(encodeURIComponent).join(","));
@@ -171,11 +209,13 @@ function init() {
     document.getElementById("total").textContent = items.length;
     document.getElementById("checked-badge").textContent = data.meta && data.meta.last_checked ? data.meta.last_checked : "—";
     document.getElementById("total-badge").textContent = items.length;
-    tagCounts(items).forEach(function (tc) {
+    tagCounts(items).forEach(function (tc, idx) {
       var btn = document.createElement("button");
       btn.type = "button";
       btn.className = "tag";
       btn.dataset.tag = tc.tag;
+      btn.dataset.idx = idx;
+      btn.setAttribute("aria-pressed", "false");
       btn.innerHTML = escapeHtml(tc.tag) + ' <span class="n">' + tc.count + "</span>";
       btn.addEventListener("click", function () {
         if (selected.has(tc.tag)) selected.delete(tc.tag); else selected.add(tc.tag);
@@ -183,6 +223,16 @@ function init() {
       });
       tagsEl.appendChild(btn);
     });
+    var toggleEl = document.getElementById("tags-toggle");
+    if (items.length && tagsEl.children.length > TAG_FOLD_LIMIT) {
+      toggleEl.hidden = false;
+      toggleEl.addEventListener("click", function () {
+        tagsExpanded = !tagsExpanded;
+        toggleEl.textContent = tagsExpanded ? "タグを折りたたむ" : "すべてのタグを表示";
+        toggleEl.setAttribute("aria-expanded", tagsExpanded ? "true" : "false");
+        render();
+      });
+    }
     var initState = readHash();
     initState.tags.forEach(function (t) { selected.add(t); });
     if (initState.q) searchEl.value = initState.q;
