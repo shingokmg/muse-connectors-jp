@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muse コネクタ一覧（非公式・観測記録）</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", sans-serif; max-width: 860px; margin: 0 auto; padding: 24px 16px 64px; line-height: 1.6; color: #222; }
+  h1 { font-size: 1.4em; margin-bottom: 4px; }
+  .note { font-size: 0.9em; color: #555; }
+  .note ul { margin: 4px 0 0; padding-left: 1.2em; }
+  #search { width: 100%; box-sizing: border-box; font-size: 1em; padding: 10px 12px; margin: 16px 0 8px; border: 1px solid #bbb; border-radius: 8px; }
+  #tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+  .tag { border: 1px solid #888; background: #fff; border-radius: 999px; padding: 3px 10px; font-size: 0.9em; cursor: pointer; }
+  .tag:hover { background: #eee; }
+  .tag.on { background: #222; color: #fff; border-color: #222; }
+  .tag .n { opacity: 0.7; font-size: 0.85em; }
+  #status { display: flex; justify-content: space-between; align-items: baseline; margin: 12px 0 4px; }
+  #count { font-weight: bold; }
+  #reset { background: none; border: none; color: #06c; cursor: pointer; font-size: 0.9em; padding: 4px 0; }
+  #reset:hover { text-decoration: underline; }
+  #list { list-style: none; padding: 0; margin: 0; }
+  #list li { border-bottom: 1px solid #e5e5e5; padding: 10px 0; }
+  #list .name { font-weight: bold; }
+  #list .desc { color: #333; }
+  #list .meta { font-size: 0.85em; color: #777; margin-top: 2px; }
+  #list .mini { display: inline-block; border: 1px solid #ccc; border-radius: 999px; padding: 0 8px; margin-right: 4px; font-size: 0.85em; color: #555; }
+  #empty { color: #777; padding: 24px 0; }
+  #error { color: #a00; }
+  footer { margin-top: 32px; font-size: 0.85em; color: #777; }
+</style>
+</head>
+<body>
+<h1>Muse コネクタ一覧（非公式・観測記録）</h1>
+<div class="note">
+  <ul>
+    <li>Meta公式のものではなく、掲載している各サービスとも無関係です</li>
+    <li>表示内容はアカウント・地域・アプリのバージョンによって異なる場合があります</li>
+    <li>説明は公式の説明文の転載ではなく、内容を要約した日本語の短い説明です</li>
+    <li>テスト専用と判断したコネクタは掲載していません</li>
+  </ul>
+  <p>カテゴリは設けず、全件をアルファベット順に並べ、タグで整理しています。タグは複数選ぶと絞り込み（AND）になります。データは <a href="connectors.json">connectors.json</a> から読み込んでいるので、日次更新があればこの画面にも自動で反映されます。</p>
+</div>
+<input id="search" type="search" placeholder="名前・説明で検索（例：動画、タスク）" aria-label="検索">
+<div id="tags" aria-label="タグ一覧"></div>
+<div id="status"><span id="count">読み込み中…</span><button id="reset" type="button">リセット</button></div>
+<ul id="list"></ul>
+<p id="empty" hidden>条件に合うコネクタがありません。タグを減らすか、検索語を変えてみてください。</p>
+<p id="error" hidden>connectors.json を読み込めませんでした。このファイルを connectors.json と同じ場所に置いて開き直してください（GitHub Pagesではそのまま表示されます）。</p>
+<footer>
+  最終確認日：<span id="checked">—</span>／掲載件数：<span id="total">—</span>件<br>
+  人が読む一覧は <a href="README.md">README.md</a>、タグ別一覧は <a href="TAGS.md">TAGS.md</a>、AI向けは <a href="llms.txt">llms.txt</a> にあります。
+</footer>
+<script>
+"use strict";
+// 絞り込みの中心ロジック（純粋関数。タグはAND、検索は名前・説明の部分一致）
+function filterItems(items, selectedTags, query) {
+  var q = (query || "").trim().toLowerCase();
+  return items.filter(function (it) {
+    if (selectedTags.length && !selectedTags.every(function (t) { return it.tags.indexOf(t) !== -1; })) return false;
+    if (q && (it.name + " " + it.description_ja).toLowerCase().indexOf(q) === -1) return false;
+    return true;
+  });
+}
+function tagCounts(items) {
+  var counts = {};
+  items.forEach(function (it) { it.tags.forEach(function (t) { counts[t] = (counts[t] || 0) + 1; }); });
+  return Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a] || a.localeCompare(b, "ja"); })
+    .map(function (t) { return { tag: t, count: counts[t] }; });
+}
+
+var items = [];
+var selected = new Set();
+var listEl, tagsEl, countEl, searchEl, emptyEl, errorEl;
+
+function render() {
+  var q = searchEl.value;
+  var sel = Array.from(selected);
+  var shown = filterItems(items, sel, q);
+  countEl.textContent = "全" + items.length + "件中 " + shown.length + "件" + (sel.length ? "（タグ：" + sel.join("・") + "）" : "");
+  emptyEl.hidden = shown.length !== 0;
+  listEl.innerHTML = shown.map(function (it) {
+    var tags = it.tags.map(function (t) { return '<span class="mini">' + escapeHtml(t) + "</span>"; }).join("");
+    return "<li><div class=\"name\">" + escapeHtml(it.name) + "</div>"
+      + "<div class=\"desc\">" + escapeHtml(it.description_ja) + "</div>"
+      + "<div class=\"meta\">" + tags + " 初回確認：" + escapeHtml(it.first_seen || "") + "</div></li>";
+  }).join("");
+  tagsEl.querySelectorAll(".tag").forEach(function (btn) {
+    btn.classList.toggle("on", selected.has(btn.dataset.tag));
+  });
+  var hash = sel.length ? "#tag=" + sel.map(encodeURIComponent).join(",") : "";
+  if (history.replaceState) history.replaceState(null, "", hash || location.pathname + location.search);
+}
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+  });
+}
+function readHash() {
+  var m = location.hash.match(/tag=([^#]*)/);
+  if (!m) return [];
+  return m[1].split(",").map(decodeURIComponent).filter(Boolean);
+}
+function init() {
+  listEl = document.getElementById("list");
+  tagsEl = document.getElementById("tags");
+  countEl = document.getElementById("count");
+  searchEl = document.getElementById("search");
+  emptyEl = document.getElementById("empty");
+  errorEl = document.getElementById("error");
+  fetch("connectors.json").then(function (r) { return r.json(); }).then(function (data) {
+    items = data.connectors.slice().sort(function (a, b) { return a.name.localeCompare(b.name, "en"); });
+    document.getElementById("checked").textContent = data.meta && data.meta.last_checked ? data.meta.last_checked : "—";
+    document.getElementById("total").textContent = items.length;
+    tagCounts(items).forEach(function (tc) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "tag";
+      btn.dataset.tag = tc.tag;
+      btn.innerHTML = escapeHtml(tc.tag) + ' <span class="n">' + tc.count + "</span>";
+      btn.addEventListener("click", function () {
+        if (selected.has(tc.tag)) selected.delete(tc.tag); else selected.add(tc.tag);
+        render();
+      });
+      tagsEl.appendChild(btn);
+    });
+    readHash().forEach(function (t) { selected.add(t); });
+    searchEl.addEventListener("input", render);
+    document.getElementById("reset").addEventListener("click", function () {
+      selected.clear();
+      searchEl.value = "";
+      render();
+    });
+    render();
+  }).catch(function () {
+    errorEl.hidden = false;
+    countEl.textContent = "読み込みに失敗しました";
+  });
+}
+document.addEventListener("DOMContentLoaded", init);
+</script>
+</body>
+</html>
