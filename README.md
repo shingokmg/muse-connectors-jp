@@ -14,7 +14,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 
 機械可読データは [connectors.json](connectors.json) にあります。AI向けのテキスト版は [llms.txt](llms.txt)、タグから探す場合は [TAGS.md](TAGS.md) にあります。
 
-画面上でタグで絞り込みながら探す場合は [index.html](index.html) を開いてください（GitHub Pagesで公開後に使えます。データは connectors.json から読み込むため、日次更新が自動で反映されます）。
+画面上でタグで絞り込みながら探す場合は [絞り込み画面](https://shingokmg.github.io/muse-connectors-jp/) を開いてください（データは connectors.json から読み込むため、日次更新が自動で反映されます）。
 
 ## 更新履歴
 
