@@ -65,10 +65,12 @@
   #tags-toggle:hover { text-decoration: underline; }
   #status { display: flex; justify-content: space-between; align-items: baseline; margin: 12px 0 4px; }
   #count { font-weight: bold; }
-  #reset { background: none; border: none; color: var(--link); cursor: pointer; font-size: 0.9em; padding: 4px 0; }
+  #reset, #copy-url { background: none; border: none; color: var(--link); cursor: pointer; font-size: 0.9em; padding: 4px 0; }
+  .status-btns { display: inline-flex; gap: 14px; }
+  #to-top { position: fixed; right: 16px; bottom: 16px; z-index: 20; border: 1px solid var(--border-strong); background: var(--bg); color: var(--link); border-radius: 999px; width: 44px; height: 44px; font-size: 1.1em; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.18); }
   #reset:hover { text-decoration: underline; }
   #list { list-style: none; padding: 0; margin: 0; }
-  #list li { border-bottom: 1px solid var(--border); padding: 10px 0; }
+  #list li { border-bottom: 1px solid var(--border); padding: 10px 0; content-visibility: auto; contain-intrinsic-size: auto 96px; }
   #list .name { font-weight: bold; }
   #list .desc { color: var(--desc); }
   #list .meta { font-size: 0.85em; color: var(--muted2); margin-top: 2px; }
@@ -92,10 +94,10 @@
 <body>
 <header>
 <h1>Muse コネクタ一覧（非公式・観測記録）</h1>
-<p class="fresh">掲載 <span id="total-badge">—</span> 件／最終確認日：<span id="checked-badge">—</span></p>
+<p class="fresh">掲載 <span id="total-badge">—</span> 件／最終確認日：<span id="checked-badge">—</span>／<a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md#更新履歴">更新履歴を見る</a></p>
 <div class="note">
   <p>MetaのAIエージェント「Muse」に表示されたコネクタを、日本の1ユーザーの環境で継続的に記録した、非公式の観測記録です。<strong>掲載はカタログへの表示を確認したものであり、接続・動作・日本での利用可否を保証するものではありません。</strong></p>
-  <p>カテゴリは設けず、全件をアルファベット順に並べ、タグで整理しています。タグは複数選ぶと絞り込み（AND）になります。データは <a href="connectors.json">connectors.json</a> から読み込んでいるので、日次更新があればこの画面にも自動で反映されます。</p>
+  <p>カテゴリは設けず、全件をアルファベット順に並べ、タグで整理しています。タグは複数選ぶと絞り込み（AND）になります。</p>
   <details class="note">
     <summary>この一覧について（注意事項）</summary>
     <ul>
@@ -109,26 +111,28 @@
 </header>
 <main>
 <div class="toolbar">
-<input id="search" type="search" placeholder="名前・説明で検索（例：動画、タスク）" aria-label="検索">
+<input id="search" type="search" placeholder="サービス名・用途で検索（例：Notion、予約、カレンダー、翻訳）" aria-label="検索">
+<div id="status"><span id="count" aria-live="polite">読み込み中…</span><span class="status-btns"><button id="copy-url" type="button">この条件のURLをコピー</button><button id="reset" type="button">リセット</button></span></div>
+</div>
 <div id="controls">
   <label>並び順 <select id="sort" aria-label="並び順"><option value="alpha">アルファベット順</option><option value="new">新着順</option></select></label>
   <label class="exlabel"><input type="checkbox" id="exclude-overseas"> 海外市場向けを除く</label>
 </div>
 <p class="hint">「海外市場向け」は対象市場に基づく分類です。日本からの利用可否を示すものではありません。</p>
-<div id="status"><span id="count" aria-live="polite">読み込み中…</span><button id="reset" type="button">リセット</button></div>
-</div>
 <div id="tags" aria-label="タグ一覧"></div>
-<button id="tags-toggle" type="button" aria-expanded="false" hidden>すべてのタグを表示</button>
+<button id="tags-toggle" type="button" aria-expanded="false" aria-controls="tags" hidden>すべてのタグを表示</button>
 <section id="recent" hidden aria-label="直近7日の新規確認"></section>
 <ul id="list"></ul>
-<p id="empty" hidden>条件に合うコネクタがありません。タグを減らすか、検索語を変えてみてください。</p>
+<p id="empty" role="status" aria-live="polite" hidden>条件に合うコネクタがありません。タグを減らすか、検索語を変えてみてください。</p>
 <p id="error" hidden>データを読み込めませんでした。ページを再読み込みしてください。解消しない場合は <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md">GitHub版の一覧</a> をご利用ください。</p>
 </main>
 <footer>
   <p>個人による観測記録であり、Metaおよび掲載サービスとの提携・協賛関係はありません。各サービスの名称・商標は各権利者に帰属します。掲載内容の訂正や掲載に関するご相談は <a href="https://github.com/shingokmg/muse-connectors-jp/issues">GitHub Issues</a> からご連絡ください。</p>
   最終確認日：<span id="checked">—</span>／掲載件数：<span id="total">—</span>件<br>
+  データは <a href="connectors.json">connectors.json</a> を正本として日次更新され、この画面にも自動で反映されます。<br>
   人が読む一覧は <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md">README</a>、タグ別一覧は <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/TAGS.md">TAGS.md</a>、AI向けは <a href="llms.txt">llms.txt</a> にあります。ソースと更新履歴は <a href="https://github.com/shingokmg/muse-connectors-jp">GitHubリポジトリ</a> にあります。
 </footer>
+<button id="to-top" type="button" aria-label="先頭へ戻る" hidden>↑</button>
 <noscript><p>この画面の一覧はJavaScriptで表示しています。JavaScriptが無効な場合は <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md">README（全件一覧）</a> と <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/TAGS.md">タグ別一覧</a> をご覧ください。</p></noscript>
 <script>
 "use strict";
@@ -172,7 +176,7 @@ function renderRecent() {
   if (!news.length) { sec.hidden = true; sec.innerHTML = ""; return; }
   sec.innerHTML = '<span class="r-title">直近7日の新規確認（' + news.length + '件）</span>：'
     + news.map(function (it) {
-        return it.url ? '<a href="' + escapeHtml(it.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(it.name) + "</a>" : escapeHtml(it.name);
+        return it.url ? '<a href="' + escapeHtml(it.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(it.name) + " ↗</a>" : escapeHtml(it.name);
       }).join("、")
     + '<br><span class="r-note">最終確認日を基準とした観測記録です。公式の提供開始日とは異なります。</span>';
   sec.hidden = false;
@@ -191,7 +195,7 @@ function render() {
   listEl.innerHTML = shown.map(function (it) {
     var tags = it.tags.map(function (t) { return '<button type="button" class="mini" data-tag="' + escapeHtml(t) + '">' + escapeHtml(t) + "</button>"; }).join("");
     var nameHtml = it.url
-      ? '<a href="' + escapeHtml(it.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(it.name) + "</a>"
+      ? '<a href="' + escapeHtml(it.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(it.name) + " ↗</a>"
       : escapeHtml(it.name);
     var badge = isNew(it, lastChecked) ? '<span class="new-badge">新規確認</span>' : "";
     var seen = sortMode === "new" && it.first_seen ? " 初回確認：" + escapeHtml(it.first_seen) : "";
@@ -293,7 +297,11 @@ function init() {
     exEl.checked = excludeOverseas;
     sortMode = initState.sort;
     sortEl.value = sortMode;
-    searchEl.addEventListener("input", render);
+    var debounceTimer = null;
+    searchEl.addEventListener("input", function () {
+      clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(render, 120);
+    });
     sortEl.addEventListener("change", function () { sortMode = sortEl.value; render(); });
     exEl.addEventListener("change", function () { excludeOverseas = exEl.checked; render(); });
     listEl.addEventListener("click", function (ev) {
@@ -304,6 +312,34 @@ function init() {
       render();
       var again = listEl.querySelector('.mini[data-tag="' + t.replace(/"/g, "") + '"]');
       if (again) again.focus();
+    });
+    document.getElementById("copy-url").addEventListener("click", function () {
+      var btn = this;
+      var done = function () {
+        var orig = btn.textContent;
+        btn.textContent = "コピーしました";
+        setTimeout(function () { btn.textContent = orig; }, 1600);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(location.href).then(done, done);
+      } else { done(); }
+    });
+    var toTop = document.getElementById("to-top");
+    window.addEventListener("scroll", function () {
+      toTop.hidden = window.scrollY < 600;
+    }, { passive: true });
+    toTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      searchEl.focus();
+    });
+    document.addEventListener("keydown", function (ev) {
+      var tag = (document.activeElement && document.activeElement.tagName) || "";
+      var typing = tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT";
+      if (ev.key === "/" && !typing) { ev.preventDefault(); searchEl.focus(); }
+      else if (ev.key === "Escape" && document.activeElement === searchEl && searchEl.value) {
+        searchEl.value = "";
+        render();
+      }
     });
     document.getElementById("reset").addEventListener("click", function () {
       selected.clear();

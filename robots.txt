@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shingokmg.github.io/muse-connectors-jp/sitemap.xml
