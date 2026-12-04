@@ -10,11 +10,11 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 
 最終確認日：2026年12月04日／掲載件数：210件
 
+▶ **[絞り込み画面で探す（GitHub Pages）](https://shingokmg.github.io/muse-connectors-jp/)**：タグとキーワードでその場で絞り込めます
+
 整理はカテゴリではなくタグで行っています。全件はアルファベット順に並べ、各コネクタに複数のタグを付けています。
 
 機械可読データは [connectors.json](connectors.json) にあります。AI向けのテキスト版は [llms.txt](llms.txt)、タグから探す場合は [TAGS.md](TAGS.md) にあります。
-
-画面上でタグで絞り込みながら探す場合は [絞り込み画面](https://shingokmg.github.io/muse-connectors-jp/) を開いてください（データは connectors.json から読み込むため、日次更新が自動で反映されます）。
 
 ## 更新履歴
 
