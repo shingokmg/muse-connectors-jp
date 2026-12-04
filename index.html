@@ -7,8 +7,12 @@
 <style>
   body { font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", sans-serif; max-width: 860px; margin: 0 auto; padding: 24px 16px 64px; line-height: 1.6; color: #222; }
   h1 { font-size: 1.4em; margin-bottom: 4px; }
+  .fresh { display: inline-block; background: #eef4ff; color: #1a3a6b; border: 1px solid #c4d7f5; border-radius: 999px; padding: 2px 12px; font-size: 0.9em; margin: 4px 0 8px; }
   .note { font-size: 0.9em; color: #555; }
   .note ul { margin: 4px 0 0; padding-left: 1.2em; }
+  details.note summary { cursor: pointer; color: #06c; }
+  #list .name a { color: #06c; text-decoration: none; }
+  #list .name a:hover { text-decoration: underline; }
   #search { width: 100%; box-sizing: border-box; font-size: 1em; padding: 10px 12px; margin: 16px 0 8px; border: 1px solid #bbb; border-radius: 8px; }
   #tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
   .tag { border: 1px solid #888; background: #fff; border-radius: 999px; padding: 3px 10px; font-size: 0.9em; cursor: pointer; }
@@ -32,14 +36,18 @@
 </head>
 <body>
 <h1>Muse コネクタ一覧（非公式・観測記録）</h1>
+<p class="fresh">掲載 <span id="total-badge">—</span> 件／最終確認日：<span id="checked-badge">—</span></p>
 <div class="note">
-  <ul>
-    <li>Meta公式のものではなく、掲載している各サービスとも無関係です</li>
-    <li>表示内容はアカウント・地域・アプリのバージョンによって異なる場合があります</li>
-    <li>説明は公式の説明文の転載ではなく、内容を要約した日本語の短い説明です</li>
-    <li>テスト専用と判断したコネクタは掲載していません</li>
-  </ul>
-  <p>カテゴリは設けず、全件をアルファベット順に並べ、タグで整理しています。タグは複数選ぶと絞り込み（AND）になります。データは <a href="connectors.json">connectors.json</a> から読み込んでいるので、日次更新があればこの画面にも自動で反映されます。</p>
+  <p>Meta公式ではない、非公式の観測記録です。カテゴリは設けず、全件をアルファベット順に並べ、タグで整理しています。タグは複数選ぶと絞り込み（AND）になります。データは <a href="connectors.json">connectors.json</a> から読み込んでいるので、日次更新があればこの画面にも自動で反映されます。</p>
+  <details class="note">
+    <summary>この一覧について（注意事項）</summary>
+    <ul>
+      <li>Meta公式のものではなく、掲載している各サービスとも無関係です</li>
+      <li>表示内容はアカウント・地域・アプリのバージョンによって異なる場合があります</li>
+      <li>説明は公式の説明文の転載ではなく、内容を要約した日本語の短い説明です</li>
+      <li>テスト専用と判断したコネクタは掲載していません</li>
+    </ul>
+  </details>
 </div>
 <input id="search" type="search" placeholder="名前・説明で検索（例：動画、タスク）" aria-label="検索">
 <div id="tags" aria-label="タグ一覧"></div>
@@ -49,7 +57,7 @@
 <p id="error" hidden>connectors.json を読み込めませんでした。このファイルを connectors.json と同じ場所に置いて開き直してください（GitHub Pagesではそのまま表示されます）。</p>
 <footer>
   最終確認日：<span id="checked">—</span>／掲載件数：<span id="total">—</span>件<br>
-  人が読む一覧は <a href="README.md">README.md</a>、タグ別一覧は <a href="TAGS.md">TAGS.md</a>、AI向けは <a href="llms.txt">llms.txt</a> にあります。
+  人が読む一覧は <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md">README</a>、タグ別一覧は <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/TAGS.md">TAGS.md</a>、AI向けは <a href="llms.txt">llms.txt</a> にあります。ソースと更新履歴は <a href="https://github.com/shingokmg/muse-connectors-jp">GitHubリポジトリ</a> にあります。
 </footer>
 <script>
 "use strict";
@@ -81,7 +89,10 @@ function render() {
   emptyEl.hidden = shown.length !== 0;
   listEl.innerHTML = shown.map(function (it) {
     var tags = it.tags.map(function (t) { return '<span class="mini">' + escapeHtml(t) + "</span>"; }).join("");
-    return "<li><div class=\"name\">" + escapeHtml(it.name) + "</div>"
+    var nameHtml = it.url
+      ? '<a href="' + escapeHtml(it.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(it.name) + "</a>"
+      : escapeHtml(it.name);
+    return "<li><div class=\"name\">" + nameHtml + "</div>"
       + "<div class=\"desc\">" + escapeHtml(it.description_ja) + "</div>"
       + "<div class=\"meta\">" + tags + " 初回確認：" + escapeHtml(it.first_seen || "") + "</div></li>";
   }).join("");
@@ -112,6 +123,8 @@ function init() {
     items = data.connectors.slice().sort(function (a, b) { return a.name.localeCompare(b.name, "en"); });
     document.getElementById("checked").textContent = data.meta && data.meta.last_checked ? data.meta.last_checked : "—";
     document.getElementById("total").textContent = items.length;
+    document.getElementById("checked-badge").textContent = data.meta && data.meta.last_checked ? data.meta.last_checked : "—";
+    document.getElementById("total-badge").textContent = items.length;
     tagCounts(items).forEach(function (tc) {
       var btn = document.createElement("button");
       btn.type = "button";
