@@ -1,6 +1,6 @@
 # Muse コネクタ一覧（非公式・観測記録）
 
-> AIエージェント「Muse」で接続できるコネクタの非公式一覧。2026年11月26日時点で210件を掲載。Meta公式ではなく、表示はアカウント・地域で異なる場合がある。カテゴリは設けず、アルファベット順の一覧にタグを複数付与して整理している。
+> AIエージェント「Muse」で接続できるコネクタの非公式一覧。2026年11月26日時点で214件を掲載。Meta公式ではなく、表示はアカウント・地域で異なる場合がある。カテゴリは設けず、アルファベット順の一覧にタグを複数付与して整理している。
 
 ## Files
 
@@ -11,7 +11,7 @@
 
 ## Tags
 
-ショッピング (21), 海外 (18), SNS (15), 開発 (13), 旅行 (13), 健康 (13), 食品 (13), マーケティング (12), タスク管理 (11), お金 (10), メール (9), 動画 (9), デザイン (8), 調査 (8), 自動化 (7), 配送 (7), データ管理 (6), 学習 (6), メモ (6), 住まい (6), メッセージ (6), 文書 (6), 音声 (5), 営業 (5), 会議 (5), 投資 (5), イベント (5), 決済 (5), ファイル (4), 予定 (4)
+ショッピング (21), 海外 (21), SNS (15), 食品 (15), 開発 (13), 旅行 (13), 健康 (13), マーケティング (12), タスク管理 (11), お金 (11), 配送 (10), メール (9), 動画 (9), デザイン (8), 調査 (8), 自動化 (7), データ管理 (6), 学習 (6), メモ (6), 住まい (6), メッセージ (6), 文書 (6), 音声 (5), 営業 (5), 会議 (5), 投資 (5), イベント (5), 決済 (5), ファイル (4), 予定 (4)
 
 ## Connectors
 
@@ -37,6 +37,7 @@
 - Calendly｜日程調整｜タグ: 予定｜初回確認: 2026-11-15｜URL: https://calendly.com/scheduling
 - Canva｜デザインの作成｜タグ: デザイン｜初回確認: 2026-11-15｜URL: https://www.canva.com/en_gb/
 - Capital One Shopping｜還元率・クーポン・特典の検索｜タグ: ショッピング｜初回確認: 2026-11-26｜URL: https://www.capitalone.com/learn-grow/money-management/capital-one-shopping/
+- Careem｜食品・日用品・荷物の配達（中東・北アフリカ・南アジア）｜タグ: 食品, 配送, 海外｜地域: 中東｜初回確認: 2026-12-05｜URL: https://www.careem.com/
 - Carrefour｜フランスのカルフールで食料品の宅配・Drive受け取りの買い物｜タグ: 食品, ショッピング, 海外｜地域: フランス｜初回確認: 2026-11-24｜URL: https://www.carrefour.fr/services/courses-en-ligne
 - CertArc｜CISSP等の資格試験対策・模擬問題・学習進捗｜タグ: 学習｜初回確認: 2026-11-26｜URL: https://certarc.com/
 - Chavruti • חַבְרוּתִי｜ユダヤ教典・ヘブライ語の学習｜タグ: 学習｜初回確認: 2026-11-26｜URL: https://chavruti.ai/
@@ -55,6 +56,7 @@
 - Descript｜音声・動画・ポッドキャストの編集｜タグ: 動画, 音声｜初回確認: 2026-11-22｜URL: https://www.descript.com/features
 - Despegar｜航空券の比較（中南米中心）｜タグ: 旅行, 海外｜地域: 中南米｜初回確認: 2026-11-15｜URL: https://www.despegar.com.mx/
 - DNS Doctor｜ドメインのDNS・メール設定の診断｜タグ: 開発｜初回確認: 2026-11-26｜URL: https://dnsdoctor.dev/new-website
+- DoorDash｜レストランのメニュー閲覧・注文・追跡（米国）｜タグ: 食品, 配送, 海外｜地域: 米国｜初回確認: 2026-12-05｜URL: https://www.doordash.com/
 - Dream Render｜商品写真やアイデアから複数シーンの動画広告・SNS動画を作成｜タグ: 動画, マーケティング｜初回確認: 2026-11-24｜URL: https://dreamrender.com/faq
 - Dropbox｜ファイル共有｜タグ: ファイル｜初回確認: 2026-11-15｜URL: https://www.dropbox.com
 - Duffel｜航空券の予約・キャンセル｜タグ: 旅行｜初回確認: 2026-11-15｜URL: https://www.duffel.com
@@ -128,6 +130,7 @@
 - LOOKFANTASTIC｜美容品の通販｜タグ: ショッピング｜初回確認: 2026-11-15｜URL: https://www.lookfantastic.com/
 - Lovable｜アプリの開発・公開｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://lovable.dev/use-cases/websites
 - Luau｜友だちの予定を合わせて集まりを計画｜タグ: イベント｜初回確認: 2026-11-18｜URL: https://dev.luau.co/muse
+- Lugg｜米国のオンデマンド引越しの見積もり・予約・キャンセル｜タグ: 配送, 海外｜地域: 米国｜初回確認: 2026-12-05｜URL: https://lugg.com/
 - Luma｜イベントの作成・管理｜タグ: イベント｜初回確認: 2026-11-22｜URL: https://luma.com/
 - Manufact｜ホストするMCPサーバーの管理｜タグ: 開発｜初回確認: 2026-11-26｜URL: https://manufact.com/platform/hosting
 - MeltFlex｜インテリアデザイン・3D家具モデルの生成｜タグ: デザイン｜初回確認: 2026-11-18｜URL: https://www.meltflexai.com/cli
@@ -220,6 +223,7 @@
 - Withings｜体重・血圧・睡眠の記録｜タグ: 健康｜初回確認: 2026-11-15｜URL: https://www.withings.com/en-us
 - Wix｜Webサイトの管理・公開｜タグ: 開発｜初回確認: 2026-11-22｜URL: https://www.wix.com/wix-platform/new-hero-new-hp
 - Workouter｜ワークアウト作成とApple Watchへの配信｜タグ: 健康｜初回確認: 2026-11-26｜URL: https://workouter.co/
+- Xero｜財務レポート・請求書・銀行取引の確認｜タグ: お金｜初回確認: 2026-12-05｜URL: https://www.xero.com/
 - Zapier｜アプリ間の自動連携｜タグ: 自動化｜初回確認: 2026-11-15｜URL: https://zapier.com/
 - Zendesk｜サポートチケットの検索・作成・返信、ヘルプセンター記事の編集｜タグ: メッセージ｜初回確認: 2026-12-04｜URL: https://www.zendesk.com/
 - Zocdoc｜医師の検索・予約、保険適用・控除額の確認（米国）｜タグ: 健康, 海外｜地域: 米国｜初回確認: 2026-11-18｜URL: https://www.zocdoc.com/

@@ -3,8 +3,8 @@
     "title": "Muse コネクタ一覧（非公式・観測記録）",
     "about": "AIエージェント「Muse」で接続できるコネクタを、1人のユーザーの環境で毎日確認して記録した非公式の一覧です。Meta公式のものではなく、各サービスとも無関係です。表示内容はアカウント・地域・アプリのバージョンによって異なる場合があります。この一覧は日本のアカウントで表示を確認した記録であり、カタログに表示されることと、各サービスが日本で利用できることは別です。利用可否は各サービスの公式情報で確認してください。",
     "maintainer": "Shingo Kumagai (@shingokmg)",
-    "last_checked": "2026-12-04",
-    "count": 210,
+    "last_checked": "2026-12-05",
+    "count": 214,
     "organization": "カテゴリは設けず、アルファベット順の一覧にタグを複数付与して整理しています。",
     "tag_rule": "タグは用途の大分類のみで、1件に1〜4個を目安に付けています。地域は表示タグでは「海外」に一本化し、具体的な地域は各コネクタの説明と regions 欄に記載しています。「海外」は、その地域の店舗・制度・市場を対象とする日本以外のサービスであることを示します。日本から利用できるかどうかを示すものではなく、「海外」タグがないことも日本で利用できる保証にはなりません。",
     "excluded_note": "テスト専用と判断したコネクタは公開リストから除外しています。",
@@ -238,6 +238,21 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "careem",
+      "name": "Careem",
+      "description_ja": "食品・日用品・荷物の配達（中東・北アフリカ・南アジア）",
+      "tags": [
+        "食品",
+        "配送",
+        "海外"
+      ],
+      "url": "https://www.careem.com/",
+      "first_seen": "2026-12-05",
+      "regions": [
+        "中東"
+      ]
+    },
+    {
       "id": "carrefour",
       "name": "Carrefour",
       "description_ja": "フランスのカルフールで食料品の宅配・Drive受け取りの買い物",
@@ -436,6 +451,21 @@
       ],
       "url": "https://dnsdoctor.dev/new-website",
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "doordash_mcp",
+      "name": "DoorDash",
+      "description_ja": "レストランのメニュー閲覧・注文・追跡（米国）",
+      "tags": [
+        "食品",
+        "配送",
+        "海外"
+      ],
+      "url": "https://www.doordash.com/",
+      "first_seen": "2026-12-05",
+      "regions": [
+        "米国"
+      ]
     },
     {
       "id": "dreamrender",
@@ -1205,6 +1235,20 @@
       ],
       "url": "https://dev.luau.co/muse",
       "first_seen": "2026-11-18"
+    },
+    {
+      "id": "lugg",
+      "name": "Lugg",
+      "description_ja": "米国のオンデマンド引越しの見積もり・予約・キャンセル",
+      "tags": [
+        "配送",
+        "海外"
+      ],
+      "url": "https://lugg.com/",
+      "first_seen": "2026-12-05",
+      "regions": [
+        "米国"
+      ]
     },
     {
       "id": "luma",
@@ -2161,6 +2205,16 @@
       ],
       "url": "https://workouter.co/",
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "xero",
+      "name": "Xero",
+      "description_ja": "財務レポート・請求書・銀行取引の確認",
+      "tags": [
+        "お金"
+      ],
+      "url": "https://www.xero.com/",
+      "first_seen": "2026-12-05"
     },
     {
       "id": "zapier",

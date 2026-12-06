@@ -8,7 +8,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 - テスト専用と判断したコネクタは掲載していません
 - この一覧は日本のアカウントで表示を確認した記録です。カタログに表示されることと、各サービスが日本で利用できることは別です。利用可否は各サービスの公式情報で確認してください
 
-最終確認日：2026年12月04日／掲載件数：210件
+最終確認日：2026年12月05日／掲載件数：214件
 
 ▶ **[絞り込み画面で探す（GitHub Pages）](https://shingokmg.github.io/muse-connectors-jp/)**：タグとキーワードでその場で絞り込めます
 
@@ -20,6 +20,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 
 | 日付 | 掲載件数 | 追加されたコネクタ |
 | --- | ---: | --- |
+| 2026年12月5日 | 214件 | Careem、DoorDash、Lugg、Xero |
 | 2026年12月4日 | 210件 | Fever、Zendesk |
 | 2026年12月1日 | 208件 | Grubhub |
 | 2026年11月26日 | 207件 | Agentman Skills、AgentTask、AI Manga Studio、Arketa、Aura Historia、他52件 |
@@ -35,7 +36,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 
 ## タグ一覧
 
-ショッピング（21件）、海外（18件）、SNS（15件）、開発（13件）、旅行（13件）、健康（13件）、食品（13件）、マーケティング（12件）、タスク管理（11件）、お金（10件）、メール（9件）、動画（9件）、デザイン（8件）、調査（8件）、自動化（7件）、配送（7件）、データ管理（6件）、学習（6件）、メモ（6件）、住まい（6件）、メッセージ（6件）、文書（6件）、音声（5件）、営業（5件）、会議（5件）、投資（5件）、イベント（5件）、決済（5件）、ファイル（4件）、予定（4件）
+ショッピング（21件）、海外（21件）、SNS（15件）、食品（15件）、開発（13件）、旅行（13件）、健康（13件）、マーケティング（12件）、タスク管理（11件）、お金（11件）、配送（10件）、メール（9件）、動画（9件）、デザイン（8件）、調査（8件）、自動化（7件）、データ管理（6件）、学習（6件）、メモ（6件）、住まい（6件）、メッセージ（6件）、文書（6件）、音声（5件）、営業（5件）、会議（5件）、投資（5件）、イベント（5件）、決済（5件）、ファイル（4件）、予定（4件）
 
 「海外」タグは、その地域の店舗・制度・市場を対象とする日本以外のサービスであることを示します。具体的な地域は各コネクタの説明に記載しています。日本から利用できるかどうかを示すものではなく、「海外」タグがないことも日本で利用できる保証にはなりません。絞り込み画面では「海外」を除いて探すこともできます。
 
@@ -44,7 +45,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 ## 一覧（アルファベット順）
 
 <details>
-<summary>全210件を開く</summary>
+<summary>全214件を開く</summary>
 
 - [00Widget](https://00widget.com/)｜ウィジェットでのタスク進捗確認
 - [1Password](https://1password.com/password-management)｜保存済みのログイン情報での認証
@@ -68,6 +69,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 - [Calendly](https://calendly.com/scheduling)｜日程調整
 - [Canva](https://www.canva.com/en_gb/)｜デザインの作成
 - [Capital One Shopping](https://www.capitalone.com/learn-grow/money-management/capital-one-shopping/)｜還元率・クーポン・特典の検索
+- [Careem](https://www.careem.com/)｜食品・日用品・荷物の配達（中東・北アフリカ・南アジア）
 - [Carrefour](https://www.carrefour.fr/services/courses-en-ligne)｜フランスのカルフールで食料品の宅配・Drive受け取りの買い物
 - [CertArc](https://certarc.com/)｜CISSP等の資格試験対策・模擬問題・学習進捗
 - [Chavruti • חַבְרוּתִי](https://chavruti.ai/)｜ユダヤ教典・ヘブライ語の学習
@@ -86,6 +88,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 - [Descript](https://www.descript.com/features)｜音声・動画・ポッドキャストの編集
 - [Despegar](https://www.despegar.com.mx/)｜航空券の比較（中南米中心）
 - [DNS Doctor](https://dnsdoctor.dev/new-website)｜ドメインのDNS・メール設定の診断
+- [DoorDash](https://www.doordash.com/)｜レストランのメニュー閲覧・注文・追跡（米国）
 - [Dream Render](https://dreamrender.com/faq)｜商品写真やアイデアから複数シーンの動画広告・SNS動画を作成
 - [Dropbox](https://www.dropbox.com)｜ファイル共有
 - [Duffel](https://www.duffel.com)｜航空券の予約・キャンセル
@@ -159,6 +162,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 - [LOOKFANTASTIC](https://www.lookfantastic.com/)｜美容品の通販
 - [Lovable](https://lovable.dev/use-cases/websites)｜アプリの開発・公開
 - [Luau](https://dev.luau.co/muse)｜友だちの予定を合わせて集まりを計画
+- [Lugg](https://lugg.com/)｜米国のオンデマンド引越しの見積もり・予約・キャンセル
 - [Luma](https://luma.com/)｜イベントの作成・管理
 - [Manufact](https://manufact.com/platform/hosting)｜ホストするMCPサーバーの管理
 - [MeltFlex](https://www.meltflexai.com/cli)｜インテリアデザイン・3D家具モデルの生成
@@ -251,6 +255,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 - [Withings](https://www.withings.com/en-us)｜体重・血圧・睡眠の記録
 - [Wix](https://www.wix.com/wix-platform/new-hero-new-hp)｜Webサイトの管理・公開
 - [Workouter](https://workouter.co/)｜ワークアウト作成とApple Watchへの配信
+- [Xero](https://www.xero.com/)｜財務レポート・請求書・銀行取引の確認
 - [Zapier](https://zapier.com/)｜アプリ間の自動連携
 - [Zendesk](https://www.zendesk.com/)｜サポートチケットの検索・作成・返信、ヘルプセンター記事の編集
 - [Zocdoc](https://www.zocdoc.com/)｜医師の検索・予約、保険適用・控除額の確認（米国）

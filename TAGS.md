@@ -30,19 +30,22 @@
 </details>
 
 <details>
-<summary>海外（18件）</summary>
+<summary>海外（21件）</summary>
 
 - [Argos](https://www.argos.co.uk/features/about)｜英国の通販・在庫確認
+- [Careem](https://www.careem.com/)｜食品・日用品・荷物の配達（中東・北アフリカ・南アジア）
 - [Carrefour](https://www.carrefour.fr/services/courses-en-ligne)｜フランスのカルフールで食料品の宅配・Drive受け取りの買い物
 - [Deal.ai](https://deal.ai/join)｜米主要ストアの価格・セール情報と比較
 - [Debenhams](https://www.debenhams.com/categories/womens-petite-dresses-evening-dresses)｜英国百貨店の通販
 - [Despegar](https://www.despegar.com.mx/)｜航空券の比較（中南米中心）
+- [DoorDash](https://www.doordash.com/)｜レストランのメニュー閲覧・注文・追跡（米国）
 - [Engentfy Cadence](https://engentfy.com/)｜米不動産エージェント向け案件・リード管理
 - [Find a Pro](https://findaprohub.com)｜米国の住宅サービス業者の検索・資格確認
 - [Grab](https://www.grab.com)｜宅配・買い物（東南アジア）
 - [GroundQuote](https://www.groundquote.com/)｜米国のフェンス業者の検索・見積もり
 - [Grubhub](https://www.grubhub.com/)｜レストラン・メニューの検索と注文・追跡（米国）
 - [JustPark](https://www.justpark.com/how-it-works)｜駐車場の検索（英国）
+- [Lugg](https://lugg.com/)｜米国のオンデマンド引越しの見積もり・予約・キャンセル
 - [PCExpress](https://www.pcexpress.ca/pickup)｜食料品の買い物（カナダ）
 - [Piki](https://piki.mx/como-funciona)｜メキシコの中古品マーケットでの売買
 - [Rappi](https://www.rappi.com/)｜フードデリバリー（メキシコ）
@@ -71,6 +74,27 @@
 - [Swarm by Foursquare](https://www.swarmapp.com/)｜Swarmのチェックイン管理
 - [Threads](https://www.threads.com/)｜投稿・フィード
 - [Threads Messages](https://www.threads.com/)｜ThreadsのDM・メッセージリクエストの操作
+
+</details>
+
+<details>
+<summary>食品（15件）</summary>
+
+- [Careem](https://www.careem.com/)｜食品・日用品・荷物の配達（中東・北アフリカ・南アジア）
+- [Carrefour](https://www.carrefour.fr/services/courses-en-ligne)｜フランスのカルフールで食料品の宅配・Drive受け取りの買い物
+- [Deglaze](https://www.deglaze.app/)｜レシピ・献立・買い物リストの管理
+- [DoorDash](https://www.doordash.com/)｜レストランのメニュー閲覧・注文・追跡（米国）
+- [Gopuff](https://www.gopuff.com)｜食料品・日用品のデリバリー
+- [Grubhub](https://www.grubhub.com/)｜レストラン・メニューの検索と注文・追跡（米国）
+- [Instacart](https://www.instacart.com)｜食料品の宅配
+- [Kukini](https://kukiniapp.com/)｜献立・レシピ・買い物リストの管理
+- [OpenTable](https://www.opentable.jp/)｜レストランの予約
+- [Pantry Persona](https://www.pantrypersona.com/features)｜食品庫・献立・買い物リストの管理
+- [Pantryfy](https://pantryfy.ai/)｜食品庫・賞味期限・献立の管理
+- [PCExpress](https://www.pcexpress.ca/pickup)｜食料品の買い物（カナダ）
+- [Peristyle Grocery Cart](https://peristyle.io/)｜レシピ・献立から食料品カートを作成
+- [Rappi](https://www.rappi.com/)｜フードデリバリー（メキシコ）
+- [Sweetgreen](https://www.sweetgreen.com/menu/)｜米国のサラダ店の注文
 
 </details>
 
@@ -132,25 +156,6 @@
 </details>
 
 <details>
-<summary>食品（13件）</summary>
-
-- [Carrefour](https://www.carrefour.fr/services/courses-en-ligne)｜フランスのカルフールで食料品の宅配・Drive受け取りの買い物
-- [Deglaze](https://www.deglaze.app/)｜レシピ・献立・買い物リストの管理
-- [Gopuff](https://www.gopuff.com)｜食料品・日用品のデリバリー
-- [Grubhub](https://www.grubhub.com/)｜レストラン・メニューの検索と注文・追跡（米国）
-- [Instacart](https://www.instacart.com)｜食料品の宅配
-- [Kukini](https://kukiniapp.com/)｜献立・レシピ・買い物リストの管理
-- [OpenTable](https://www.opentable.jp/)｜レストランの予約
-- [Pantry Persona](https://www.pantrypersona.com/features)｜食品庫・献立・買い物リストの管理
-- [Pantryfy](https://pantryfy.ai/)｜食品庫・賞味期限・献立の管理
-- [PCExpress](https://www.pcexpress.ca/pickup)｜食料品の買い物（カナダ）
-- [Peristyle Grocery Cart](https://peristyle.io/)｜レシピ・献立から食料品カートを作成
-- [Rappi](https://www.rappi.com/)｜フードデリバリー（メキシコ）
-- [Sweetgreen](https://www.sweetgreen.com/menu/)｜米国のサラダ店の注文
-
-</details>
-
-<details>
 <summary>マーケティング（12件）</summary>
 
 - [Ahrefs](https://ahrefs.com/use-cases/seo)｜SEO・検索順位の調査
@@ -186,7 +191,7 @@
 </details>
 
 <details>
-<summary>お金（10件）</summary>
+<summary>お金（11件）</summary>
 
 - [Arketa](https://www.arketa.com/features)｜スタジオ経営の質問応答・売上・KPI・顧客管理
 - [EstimateKit](https://estimatekit.com/)｜見積書・顧客・請求書の管理
@@ -197,7 +202,24 @@
 - [Pool](https://poolmoney.com/for/investments)｜残高・プール・デビットカードの管理
 - [QuickBooks](https://quickbooks.intuit.com/global/)｜会計・請求書・給与管理
 - [Trust & Will](https://trustandwill.com/)｜遺産計画の確認
+- [Xero](https://www.xero.com/)｜財務レポート・請求書・銀行取引の確認
 - [マネーフォワード ME](https://moneyforward.com/me)｜家計・資産の確認
+
+</details>
+
+<details>
+<summary>配送（10件）</summary>
+
+- [Careem](https://www.careem.com/)｜食品・日用品・荷物の配達（中東・北アフリカ・南アジア）
+- [DoorDash](https://www.doordash.com/)｜レストランのメニュー閲覧・注文・追跡（米国）
+- [Gopuff](https://www.gopuff.com)｜食料品・日用品のデリバリー
+- [Grab](https://www.grab.com)｜宅配・買い物（東南アジア）
+- [Grubhub](https://www.grubhub.com/)｜レストラン・メニューの検索と注文・追跡（米国）
+- [Instacart](https://www.instacart.com)｜食料品の宅配
+- [Lugg](https://lugg.com/)｜米国のオンデマンド引越しの見積もり・予約・キャンセル
+- [Rappi](https://www.rappi.com/)｜フードデリバリー（メキシコ）
+- [Uber (Courier)](https://www.uber.com/us/en/item-delivery/)｜Uberを利用した荷物の配送
+- [Warp](https://www.wearewarp.com/freight-quote)｜貨物・運送料金の比較・発送・追跡
 
 </details>
 
@@ -269,19 +291,6 @@
 - [Super AI](https://getsupers.com/)｜ブラウザ自動化・Android操作などのAIエージェント連携
 - [Wavelength](https://wavelengthflow.com/)｜メモ・文字起こしから業務フロー図を作成
 - [Zapier](https://zapier.com/)｜アプリ間の自動連携
-
-</details>
-
-<details>
-<summary>配送（7件）</summary>
-
-- [Gopuff](https://www.gopuff.com)｜食料品・日用品のデリバリー
-- [Grab](https://www.grab.com)｜宅配・買い物（東南アジア）
-- [Grubhub](https://www.grubhub.com/)｜レストラン・メニューの検索と注文・追跡（米国）
-- [Instacart](https://www.instacart.com)｜食料品の宅配
-- [Rappi](https://www.rappi.com/)｜フードデリバリー（メキシコ）
-- [Uber (Courier)](https://www.uber.com/us/en/item-delivery/)｜Uberを利用した荷物の配送
-- [Warp](https://www.wearewarp.com/freight-quote)｜貨物・運送料金の比較・発送・追跡
 
 </details>
 
