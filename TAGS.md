@@ -99,6 +99,26 @@
 </details>
 
 <details>
+<summary>旅行（14件）</summary>
+
+- [Agoda](https://www.agoda.com/en-in/flights/world.html)｜宿泊施設・航空券・現地体験の検索
+- [ALL Accor](https://all.accor.com/)｜Accor系ホテルの検索、料金・会員価格の確認とALL.comへの予約リンク
+- [Despegar](https://www.despegar.com.mx/)｜航空券の比較（中南米中心）
+- [Duffel](https://www.duffel.com)｜航空券の予約・キャンセル
+- [easyJet](https://www.easyjet.com/en/)｜航空券・ホリデーパッケージの検索と運航状況の確認
+- [Expedia](https://www.expedia.com)｜宿泊施設の検索・予約
+- [FlightAware](https://www.flightaware.com/)｜フライトの追跡
+- [Google Travel](https://www.google.com/travel/hotels)｜Google Hotelsの宿泊先アドレスを作成し、エリアのホテルや各サイトの料金を調べる
+- [JustPark](https://www.justpark.com/how-it-works)｜駐車場の検索（英国）
+- [Kavak](https://www.kavak.com/mx)｜中古車の検索
+- Places Search｜施設・店舗の検索
+- [Ryanair](https://www.ryanair.com/)｜最安運賃・路線の検索と予約リンク
+- [Tabico](https://tabico.me/en/)｜旅行プラン・旅程の作成・管理
+- [Tessie](https://www.tessie.ca/)｜Tesla車両の状態確認
+
+</details>
+
+<details>
 <summary>開発（13件）</summary>
 
 - [1Password](https://1password.com/password-management)｜保存済みのログイン情報での認証
@@ -114,25 +134,6 @@
 - [Tailscale](https://tailscale.com/)｜自宅・社内ネットワークへの接続
 - [Vercel](https://vercel.com/)｜Webサイトの公開・運用
 - [Wix](https://www.wix.com/wix-platform/new-hero-new-hp)｜Webサイトの管理・公開
-
-</details>
-
-<details>
-<summary>旅行（13件）</summary>
-
-- [Agoda](https://www.agoda.com/en-in/flights/world.html)｜宿泊施設・航空券・現地体験の検索
-- [Despegar](https://www.despegar.com.mx/)｜航空券の比較（中南米中心）
-- [Duffel](https://www.duffel.com)｜航空券の予約・キャンセル
-- [easyJet](https://www.easyjet.com/en/)｜航空券・ホリデーパッケージの検索と運航状況の確認
-- [Expedia](https://www.expedia.com)｜宿泊施設の検索・予約
-- [FlightAware](https://www.flightaware.com/)｜フライトの追跡
-- [Google Travel](https://www.google.com/travel/hotels)｜Google Hotelsの宿泊先アドレスを作成し、エリアのホテルや各サイトの料金を調べる
-- [JustPark](https://www.justpark.com/how-it-works)｜駐車場の検索（英国）
-- [Kavak](https://www.kavak.com/mx)｜中古車の検索
-- Places Search｜施設・店舗の検索
-- [Ryanair](https://www.ryanair.com/)｜最安運賃・路線の検索と予約リンク
-- [Tabico](https://tabico.me/en/)｜旅行プラン・旅程の作成・管理
-- [Tessie](https://www.tessie.ca/)｜Tesla車両の状態確認
 
 </details>
 
