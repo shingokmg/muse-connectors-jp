@@ -3,14 +3,28 @@
     "title": "Muse コネクタ一覧（非公式・観測記録）",
     "about": "AIエージェント「Muse」で接続できるコネクタを、1人のユーザーの環境で毎日確認して記録した非公式の一覧です。Meta公式のものではなく、各サービスとも無関係です。表示内容はアカウント・地域・アプリのバージョンによって異なる場合があります。この一覧は日本のアカウントで表示を確認した記録であり、カタログに表示されることと、各サービスが日本で利用できることは別です。利用可否は各サービスの公式情報で確認してください。",
     "maintainer": "Shingo Kumagai (@shingokmg)",
-    "last_checked": "2026-12-07",
-    "count": 215,
+    "last_checked": "2026-12-09",
+    "count": 337,
     "organization": "カテゴリは設けず、アルファベット順の一覧にタグを複数付与して整理しています。",
     "tag_rule": "タグは用途の大分類のみで、1件に1〜4個を目安に付けています。地域は表示タグでは「海外」に一本化し、具体的な地域は各コネクタの説明と regions 欄に記載しています。「海外」は、その地域の店舗・制度・市場を対象とする日本以外のサービスであることを示します。日本から利用できるかどうかを示すものではなく、「海外」タグがないことも日本で利用できる保証にはなりません。",
     "excluded_note": "テスト専用と判断したコネクタは公開リストから除外しています。",
     "license_note": "この一覧の日本語説明とデータ編纂部分は自由に再利用できます。各サービスの名称・商標は各権利者に帰属します。"
   },
   "connectors": [
+    {
+      "id": "distill_markets",
+      "name": "$Distill Markets",
+      "description_ja": "米国のSEC提出書類・企業財務・株主データを調べる",
+      "tags": [
+        "投資",
+        "海外"
+      ],
+      "url": "https://www.distillmarkets.com/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "米国"
+      ]
+    },
     {
       "id": "app_00widget",
       "name": "00Widget",
@@ -32,6 +46,16 @@
       "first_seen": "2026-11-15"
     },
     {
+      "id": "app_2lnr",
+      "name": "2LNR",
+      "description_ja": "航空券のアップグレード空席や特典航空券の空きを探す",
+      "tags": [
+        "旅行"
+      ],
+      "url": "https://2lnr.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "adobe",
       "name": "Adobe",
       "description_ja": "写真レタッチ・チラシ作成",
@@ -40,6 +64,26 @@
       ],
       "url": "https://www.adobe.com/creativecloud-html",
       "first_seen": "2026-11-25"
+    },
+    {
+      "id": "adspirer_search_ads",
+      "name": "Adspirer Search Ads",
+      "description_ja": "検索広告の実績確認と広告アカウントの管理",
+      "tags": [
+        "マーケティング"
+      ],
+      "url": "https://www.adspirer.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "agent_field_trip",
+      "name": "Agent Field Trip",
+      "description_ja": "アートや創作プロジェクトを巡る",
+      "tags": [
+        "イベント"
+      ],
+      "url": "https://agentfieldtrip.com/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "agentman_skills",
@@ -102,6 +146,20 @@
       "first_seen": "2026-11-25"
     },
     {
+      "id": "akechi",
+      "name": "Akechi",
+      "description_ja": "日本食などのカタログから買い物、米国配送の見積もりと決済",
+      "tags": [
+        "ショッピング",
+        "海外"
+      ],
+      "url": "https://akechi.net/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "米国"
+      ]
+    },
+    {
       "id": "accor",
       "name": "ALL Accor",
       "description_ja": "Accor系ホテルの検索、料金・会員価格の確認とALL.comへの予約リンク",
@@ -110,6 +168,30 @@
       ],
       "url": "https://all.accor.com/",
       "first_seen": "2026-12-07"
+    },
+    {
+      "id": "allergen_detector",
+      "name": "Allergen Detector",
+      "description_ja": "食品・化粧品の成分表示を家族のアレルギーと照合する",
+      "tags": [
+        "健康"
+      ],
+      "url": null,
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "ampac",
+      "name": "AmPac",
+      "description_ja": "事業ローンの選択肢と申込準備の確認（米国）",
+      "tags": [
+        "お金",
+        "海外"
+      ],
+      "url": "https://ampac.com/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "米国"
+      ]
     },
     {
       "id": "apple_healthkit",
@@ -157,6 +239,20 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "arthr",
+      "name": "Arthr",
+      "description_ja": "住宅ローン相談（借入可能額・印紙税・借り換えなど、豪州）",
+      "tags": [
+        "お金",
+        "海外"
+      ],
+      "url": "https://www.arthr.com.au/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "豪州"
+      ]
+    },
+    {
       "id": "asana",
       "name": "Asana",
       "description_ja": "プロジェクト・タスク管理",
@@ -167,6 +263,16 @@
       "first_seen": "2026-11-15"
     },
     {
+      "id": "aso_studio",
+      "name": "ASO Studio",
+      "description_ja": "App Store／Google PlayのASO・キーワード・競合調査",
+      "tags": [
+        "マーケティング"
+      ],
+      "url": "https://asostudio.app/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "aura_historia",
       "name": "Aura Historia",
       "description_ja": "アンティーク・美術品・コレクションの検索",
@@ -175,6 +281,26 @@
       ],
       "url": "https://aura-historia.com",
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "automotion",
+      "name": "AutoMotion",
+      "description_ja": "近くの自動車ディーラー・整備・レンタカーの検索と予約",
+      "tags": [
+        "旅行"
+      ],
+      "url": "https://automotionapp.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "babia",
+      "name": "Babia",
+      "description_ja": "赤ちゃんの授乳・おむつ・睡眠などの記録と振り返り",
+      "tags": [
+        "健康"
+      ],
+      "url": "https://babia.app/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "basecamp",
@@ -198,6 +324,40 @@
       "first_seen": "2026-11-22"
     },
     {
+      "id": "boat_trips_club",
+      "name": "Boat Trips Club",
+      "description_ja": "ボートツアー・カタマラン・ヨットチャーターを探す",
+      "tags": [
+        "旅行"
+      ],
+      "url": "https://boattripsclub.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "body_trainer",
+      "name": "Body Trainer",
+      "description_ja": "カロリー・栄養の記録とトレーニング管理",
+      "tags": [
+        "健康"
+      ],
+      "url": null,
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "boulanger",
+      "name": "Boulanger",
+      "description_ja": "フランスの家電量販Boulangerの商品検索・比較",
+      "tags": [
+        "ショッピング",
+        "海外"
+      ],
+      "url": "https://www.boulanger.com/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "フランス"
+      ]
+    },
+    {
       "id": "box",
       "name": "Box",
       "description_ja": "ファイル共有",
@@ -206,6 +366,16 @@
       ],
       "url": "https://www.box.com",
       "first_seen": "2026-11-15"
+    },
+    {
+      "id": "brix",
+      "name": "Brix",
+      "description_ja": "デジタルサイネージの管理・監視",
+      "tags": [
+        "マーケティング"
+      ],
+      "url": "https://brixsignage.com/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "bulkpublish",
@@ -218,6 +388,28 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "buzzfy",
+      "name": "Buzzfy",
+      "description_ja": "SNSアカウントの分析・投稿・メッセージ管理",
+      "tags": [
+        "SNS",
+        "メッセージ"
+      ],
+      "url": "https://buzzfy.co/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "cadence_money",
+      "name": "Cadence Money",
+      "description_ja": "支出・予算・収入・投資の管理",
+      "tags": [
+        "お金",
+        "投資"
+      ],
+      "url": "https://www.cadencemoney.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "calendly",
       "name": "Calendly",
       "description_ja": "日程調整",
@@ -226,6 +418,16 @@
       ],
       "url": "https://calendly.com/scheduling",
       "first_seen": "2026-11-15"
+    },
+    {
+      "id": "callbox",
+      "name": "Callbox",
+      "description_ja": "通話の録音・文字起こしの検索と要約",
+      "tags": [
+        "会議"
+      ],
+      "url": "https://callbox.cc/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "canva",
@@ -246,6 +448,16 @@
       ],
       "url": "https://www.capitalone.com/learn-grow/money-management/capital-one-shopping/",
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "car_rental_brain",
+      "name": "Car Rental Brain",
+      "description_ja": "空港レンタカーの料金・条件・営業時間を比較",
+      "tags": [
+        "旅行"
+      ],
+      "url": "https://carrentalbrain.com/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "careem",
@@ -288,6 +500,20 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "chargingnear_me",
+      "name": "ChargingNear.me",
+      "description_ja": "EV充電スポット検索（米国、登録不要）",
+      "tags": [
+        "旅行",
+        "海外"
+      ],
+      "url": "https://chargingnear.me/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "米国"
+      ]
+    },
+    {
       "id": "chavruti",
       "name": "Chavruti • חַבְרוּתִי",
       "description_ja": "ユダヤ教典・ヘブライ語の学習",
@@ -296,6 +522,20 @@
       ],
       "url": "https://chavruti.ai/",
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "cheapestinindia",
+      "name": "CheapestInIndia",
+      "description_ja": "小売店の商品価格比較・価格推移の確認（インド）",
+      "tags": [
+        "ショッピング",
+        "海外"
+      ],
+      "url": "https://www.cheapestinindia.com/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "インド"
+      ]
     },
     {
       "id": "circle",
@@ -316,6 +556,16 @@
       ],
       "url": "https://circleback.ai/switch",
       "first_seen": "2026-11-22"
+    },
+    {
+      "id": "clipy",
+      "name": "Clipy",
+      "description_ja": "画面録画の検索・要約・編集と共有管理",
+      "tags": [
+        "動画"
+      ],
+      "url": "https://clipy.online/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "close",
@@ -348,6 +598,16 @@
       "first_seen": "2026-11-18"
     },
     {
+      "id": "connily",
+      "name": "Connily",
+      "description_ja": "ECブランドのSNS投稿管理と効果測定",
+      "tags": [
+        "SNS"
+      ],
+      "url": "https://www.connily.ai/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "crosswalk",
       "name": "crosswalk",
       "description_ja": "メモ・受信箱・タスク・ファイルをAIツール間で同期",
@@ -378,6 +638,37 @@
       ],
       "url": "https://www.cultbeauty.co.uk/",
       "first_seen": "2026-11-15"
+    },
+    {
+      "id": "cutwrap",
+      "name": "CutWrap",
+      "description_ja": "コンテンツの承認待ち確認・広告下書き・SNS実績の確認",
+      "tags": [
+        "SNS",
+        "マーケティング"
+      ],
+      "url": "https://cutwrap.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "date_calculator",
+      "name": "Date Calculator",
+      "description_ja": "日数計算・営業日・各国の祝日（登録不要）",
+      "tags": [
+        "予定"
+      ],
+      "url": "https://onlinealarmkur.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "dayora",
+      "name": "Dayora",
+      "description_ja": "日記と気分の記録・検索・振り返り",
+      "tags": [
+        "メモ"
+      ],
+      "url": "https://www.dayora.ai/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "deal_ai",
@@ -428,6 +719,16 @@
       "first_seen": "2026-11-18"
     },
     {
+      "id": "deluxefx",
+      "name": "DeluxeFX",
+      "description_ja": "写真の露出・ホワイトバランス・映画風スタイル調整",
+      "tags": [
+        "デザイン"
+      ],
+      "url": "https://www.deluxefx.co.uk/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "descript",
       "name": "Descript",
       "description_ja": "音声・動画・ポッドキャストの編集",
@@ -451,6 +752,26 @@
       "regions": [
         "中南米"
       ]
+    },
+    {
+      "id": "dinner_button",
+      "name": "Dinner Button",
+      "description_ja": "レシピ・献立・買い物リストを連動させた夕食計画",
+      "tags": [
+        "食品"
+      ],
+      "url": "https://dinnerbutton.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "dmi_tools",
+      "name": "DMI Tools",
+      "description_ja": "ダイヤモンドコアビットの検索・見積・発注",
+      "tags": [
+        "ショッピング"
+      ],
+      "url": "https://dmitools.com/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "dns_doctor",
@@ -539,6 +860,26 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "emos_advisor",
+      "name": "EMOS Advisor",
+      "description_ja": "経営幹部の転職活動の診断・改善アドバイス",
+      "tags": [
+        "タスク管理"
+      ],
+      "url": "https://emos.momentumos.io/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "energy_drink_ratings",
+      "name": "Energy Drink Ratings",
+      "description_ja": "エナジードリンクの成分・口コミ検索と比較",
+      "tags": [
+        "食品"
+      ],
+      "url": "https://energydrinkratings.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "engentfy_cadence",
       "name": "Engentfy Cadence",
       "description_ja": "米不動産エージェント向け案件・リード管理",
@@ -554,6 +895,16 @@
       ]
     },
     {
+      "id": "enshape",
+      "name": "Enshape",
+      "description_ja": "食事日記と栄養管理",
+      "tags": [
+        "健康"
+      ],
+      "url": "https://enshapeapp.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "estimatekit",
       "name": "EstimateKit",
       "description_ja": "見積書・顧客・請求書の管理",
@@ -562,6 +913,30 @@
       ],
       "url": "https://estimatekit.com/",
       "first_seen": "2026-11-18"
+    },
+    {
+      "id": "etx_connect",
+      "name": "ETX Connect",
+      "description_ja": "地域情報の検索とコミュニティ更新の共有（米国テキサス州）",
+      "tags": [
+        "調査",
+        "海外"
+      ],
+      "url": "https://etxconnect.com/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "米国"
+      ]
+    },
+    {
+      "id": "eventory",
+      "name": "Eventory",
+      "description_ja": "チケットの一次・リセール市場の価格・在庫データ（閲覧のみ）",
+      "tags": [
+        "イベント"
+      ],
+      "url": "https://eventory.ai/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "evernote",
@@ -679,6 +1054,16 @@
       "first_seen": "2026-11-18"
     },
     {
+      "id": "fizzy",
+      "name": "Fizzy",
+      "description_ja": "ボード・カード型タスク管理",
+      "tags": [
+        "タスク管理"
+      ],
+      "url": "https://fizzy.do/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "flightaware",
       "name": "FlightAware",
       "description_ja": "フライトの追跡",
@@ -720,6 +1105,26 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "frank_ai_researcher",
+      "name": "Frank AI Researcher",
+      "description_ja": "AIによる顧客調査・インタビューの設計と管理",
+      "tags": [
+        "調査"
+      ],
+      "url": "https://www.hifrank.ai/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "freddy_coach",
+      "name": "freddy.coach",
+      "description_ja": "健康アプリを連携して健康履歴を一元管理",
+      "tags": [
+        "健康"
+      ],
+      "url": "https://freddy.coach/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "function_health",
       "name": "Function Health",
       "description_ja": "血液検査の結果確認",
@@ -740,6 +1145,16 @@
       "first_seen": "2026-11-22"
     },
     {
+      "id": "garagescout",
+      "name": "GarageScout",
+      "description_ja": "中古車の販売情報・成約履歴・車歴調査",
+      "tags": [
+        "旅行"
+      ],
+      "url": "https://www.garagescout.ai/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "getmattered",
       "name": "GetMattered",
       "description_ja": "求人探し・応募管理",
@@ -750,6 +1165,16 @@
       "first_seen": "2026-11-22"
     },
     {
+      "id": "gift_genius",
+      "name": "Gift Genius",
+      "description_ja": "興味・場面・予算別のギフト提案",
+      "tags": [
+        "ショッピング"
+      ],
+      "url": "https://www.giftgenius.io/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "github",
       "name": "GitHub",
       "description_ja": "リポジトリ・Issue管理",
@@ -758,6 +1183,16 @@
       ],
       "url": "https://github.com",
       "first_seen": "2026-11-15"
+    },
+    {
+      "id": "glassnode",
+      "name": "Glassnode",
+      "description_ja": "暗号資産の市場データ・オンチェーン指標・調査",
+      "tags": [
+        "投資"
+      ],
+      "url": "https://glassnode.com/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "gmail",
@@ -924,6 +1359,16 @@
       ]
     },
     {
+      "id": "guidejar",
+      "name": "Guidejar",
+      "description_ja": "手順書・記事の作成・検索・更新",
+      "tags": [
+        "文書"
+      ],
+      "url": "https://www.guidejar.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "gumroad_mcp",
       "name": "Gumroad",
       "description_ja": "デジタル商品の販売",
@@ -942,6 +1387,20 @@
       ],
       "url": "https://gusto.com/product/solutions/industry/tech",
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "haven",
+      "name": "Haven",
+      "description_ja": "家計・予算・請求・貯蓄目標の管理（豪州、閲覧のみ）",
+      "tags": [
+        "お金",
+        "海外"
+      ],
+      "url": "https://havenwealth.au/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "豪州"
+      ]
     },
     {
       "id": "google_health_connect",
@@ -964,6 +1423,31 @@
       "first_seen": "2026-11-15"
     },
     {
+      "id": "help_me_find_jobs",
+      "name": "Help Me Find Jobs",
+      "description_ja": "求人検索・保存・応募と進捗管理（米国）",
+      "tags": [
+        "タスク管理",
+        "海外"
+      ],
+      "url": "https://helpmefindjobs.com/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "米国"
+      ]
+    },
+    {
+      "id": "hey",
+      "name": "HEY",
+      "description_ja": "HEYメールの整理・検索・下書きとカレンダー",
+      "tags": [
+        "メール",
+        "予定"
+      ],
+      "url": "https://www.hey.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "ghl",
       "name": "HighLevel",
       "description_ja": "CRM・顧客管理",
@@ -973,6 +1457,16 @@
       ],
       "url": "https://www.gohighlevel.com/home-page-1784",
       "first_seen": "2026-11-15"
+    },
+    {
+      "id": "himalayas",
+      "name": "Himalayas",
+      "description_ja": "世界のリモート求人検索と給与相場",
+      "tags": [
+        "タスク管理"
+      ],
+      "url": "https://himalayas.app/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "hootsuite",
@@ -994,6 +1488,20 @@
       ],
       "url": "https://www.hubspot.com",
       "first_seen": "2026-11-25"
+    },
+    {
+      "id": "ibotta",
+      "name": "Ibotta",
+      "description_ja": "キャッシュバック特典の検索・利用（米国）",
+      "tags": [
+        "ショッピング",
+        "海外"
+      ],
+      "url": "https://ibotta.com/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "米国"
+      ]
     },
     {
       "id": "ifttt",
@@ -1090,6 +1598,20 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "instore",
+      "name": "instore",
+      "description_ja": "実店舗の在庫をリアルタイム確認（米国）",
+      "tags": [
+        "ショッピング",
+        "海外"
+      ],
+      "url": "https://instoreinc.com/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "米国"
+      ]
+    },
+    {
       "id": "intellist",
       "name": "Intellist",
       "description_ja": "チェックリスト・在庫リストの管理",
@@ -1098,6 +1620,36 @@
       ],
       "url": "https://intellist.app/",
       "first_seen": "2026-11-18"
+    },
+    {
+      "id": "introwise",
+      "name": "Introwise",
+      "description_ja": "コーチング／コンサル業務の予約・顧客・売上管理",
+      "tags": [
+        "営業"
+      ],
+      "url": "https://introwise.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "invitio",
+      "name": "Invitio",
+      "description_ja": "デジタル招待状の作成と出欠・座席・受付管理",
+      "tags": [
+        "イベント"
+      ],
+      "url": "https://invitio.events/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "ioconnex_document_converter",
+      "name": "IOConnex Document Converter",
+      "description_ja": "Webページ・PDF・画像・表計算のテキスト抽出と変換",
+      "tags": [
+        "ファイル"
+      ],
+      "url": "https://ioconnex.dev/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "jellypod",
@@ -1124,6 +1676,17 @@
       ]
     },
     {
+      "id": "kaizer",
+      "name": "Kaizer",
+      "description_ja": "パーソナルトレーナー向けの顧客・ルーティン・決済管理",
+      "tags": [
+        "健康",
+        "決済"
+      ],
+      "url": "https://kaizer.app/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "kavak",
       "name": "Kavak",
       "description_ja": "中古車の検索",
@@ -1133,6 +1696,16 @@
       ],
       "url": "https://www.kavak.com/mx",
       "first_seen": "2026-11-15"
+    },
+    {
+      "id": "keywordise",
+      "name": "Keywordise",
+      "description_ja": "求人検索と応募・設定管理",
+      "tags": [
+        "タスク管理"
+      ],
+      "url": "https://keywordise.com/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "klaviyo",
@@ -1177,6 +1750,17 @@
       "first_seen": "2026-11-22"
     },
     {
+      "id": "lemlist",
+      "name": "lemlist",
+      "description_ja": "営業メールのキャンペーン分析と送信ドメイン購入",
+      "tags": [
+        "営業",
+        "メール"
+      ],
+      "url": "https://www.lemlist.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "lemonpost",
       "name": "Lemonpost",
       "description_ja": "SNS投稿の作成・公開・分析",
@@ -1185,6 +1769,26 @@
       ],
       "url": "https://lemonpost.co/",
       "first_seen": "2026-11-18"
+    },
+    {
+      "id": "lena",
+      "name": "Lena",
+      "description_ja": "Meta広告キャンペーンの管理とクリエイティブ分析",
+      "tags": [
+        "マーケティング"
+      ],
+      "url": "https://www.letlena.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "life360",
+      "name": "Life360",
+      "description_ja": "家族の位置情報・滞在・移動・バッテリー確認",
+      "tags": [
+        "住まい"
+      ],
+      "url": "https://www.life360.com/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "linear",
@@ -1205,6 +1809,26 @@
       ],
       "url": "https://link.com/",
       "first_seen": "2026-11-15"
+    },
+    {
+      "id": "linko",
+      "name": "Linko",
+      "description_ja": "個人の知識ライブラリ（ノート・保存資料）の検索と整理",
+      "tags": [
+        "メモ"
+      ],
+      "url": "https://www.linko.study/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "litehost",
+      "name": "Litehost",
+      "description_ja": "HTMLやPDFを共有リンクとして公開",
+      "tags": [
+        "ファイル"
+      ],
+      "url": "https://litehost.io/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "local_falcon",
@@ -1271,6 +1895,26 @@
       "first_seen": "2026-11-22"
     },
     {
+      "id": "mallary",
+      "name": "Mallary",
+      "description_ja": "複数SNSへの投稿・予約・分析",
+      "tags": [
+        "SNS"
+      ],
+      "url": "https://mallary.ai/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "manifest",
+      "name": "Manifest",
+      "description_ja": "自宅の持ち物・保証・資産価値の在庫管理",
+      "tags": [
+        "住まい"
+      ],
+      "url": "https://manifestme.me/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "manufact",
       "name": "Manufact",
       "description_ja": "ホストするMCPサーバーの管理",
@@ -1289,6 +1933,16 @@
       ],
       "url": "https://www.meltflexai.com/cli",
       "first_seen": "2026-11-18"
+    },
+    {
+      "id": "mempipe",
+      "name": "Mempipe",
+      "description_ja": "文書の検索・引用付き回答・SQL検索",
+      "tags": [
+        "データ管理"
+      ],
+      "url": "https://www.mempipe.ai/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "mercury",
@@ -1351,6 +2005,26 @@
       "first_seen": "2026-11-15"
     },
     {
+      "id": "networkos",
+      "name": "NetworkOS",
+      "description_ja": "人脈グラフの検索・再会リマインド・紹介文の下書き",
+      "tags": [
+        "営業"
+      ],
+      "url": "https://www.thenetworkos.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "nikky",
+      "name": "Nikky (日記習慣)",
+      "description_ja": "日記と名言の記録・振り返り・整理",
+      "tags": [
+        "メモ"
+      ],
+      "url": null,
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "notion",
       "name": "Notion",
       "description_ja": "メモ・データベース管理",
@@ -1360,6 +2034,53 @@
       ],
       "url": "https://www.notion.com/en-gb/product/wikis",
       "first_seen": "2026-11-15"
+    },
+    {
+      "id": "novade",
+      "name": "Novade",
+      "description_ja": "建設・現場向けフォーム・ワークフロー・ダッシュボード管理",
+      "tags": [
+        "タスク管理"
+      ],
+      "url": "https://www.novade.net/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "nyc_rsvps",
+      "name": "NYC RSVPs",
+      "description_ja": "NYCレストランの予約タイミング調査",
+      "tags": [
+        "食品",
+        "海外"
+      ],
+      "url": "https://www.nycrsvps.com/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "米国"
+      ]
+    },
+    {
+      "id": "omakase",
+      "name": "Omakase",
+      "description_ja": "日本の企業データと名刺管理",
+      "tags": [
+        "営業"
+      ],
+      "url": "https://www.omakasebiz.jp/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "日本"
+      ]
+    },
+    {
+      "id": "onsa",
+      "name": "Onsa",
+      "description_ja": "見込み客開拓とアウトリーチの分析",
+      "tags": [
+        "営業"
+      ],
+      "url": "https://onsa.ai/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "opendoor",
@@ -1390,6 +2111,20 @@
       ],
       "url": "https://www.opus.pro/",
       "first_seen": "2026-11-22"
+    },
+    {
+      "id": "ors_clean",
+      "name": "ORS Clean",
+      "description_ja": "外壁清掃サービスの検索と見積もり依頼（米国）",
+      "tags": [
+        "住まい",
+        "海外"
+      ],
+      "url": "https://orsclean.com/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "米国"
+      ]
     },
     {
       "id": "otter",
@@ -1430,6 +2165,20 @@
       ],
       "url": "https://www.microsoft.com/en-ca/microsoft-365/outlook/web-email-login-for-outlook",
       "first_seen": "2026-11-15"
+    },
+    {
+      "id": "ozvermont_southern_vermont_stays",
+      "name": "Ozvermont Southern Vermont Stays",
+      "description_ja": "バーモント南部の宿泊検索・予約（米国）",
+      "tags": [
+        "旅行",
+        "海外"
+      ],
+      "url": "https://www.southernvermontstays.com/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "米国"
+      ]
     },
     {
       "id": "pandadoc",
@@ -1537,6 +2286,16 @@
       "first_seen": "2026-11-15"
     },
     {
+      "id": "perspective_ai",
+      "name": "Perspective AI",
+      "description_ja": "AIインタビュー調査の設計・実施・分析",
+      "tags": [
+        "調査"
+      ],
+      "url": "https://getperspective.ai/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "pethubble",
       "name": "PetHubble",
       "description_ja": "犬猫の健康・投薬・通院の記録管理",
@@ -1571,6 +2330,17 @@
       ]
     },
     {
+      "id": "pixmoto_recipe_videos",
+      "name": "Pixmoto Recipe Videos",
+      "description_ja": "レシピ動画と料理のヒント",
+      "tags": [
+        "食品",
+        "動画"
+      ],
+      "url": "https://play.pixmoto.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "places",
       "name": "Places Search",
       "description_ja": "施設・店舗の検索",
@@ -1592,6 +2362,26 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "pod_benchmark",
+      "name": "POD Benchmark",
+      "description_ja": "プリントオンデマンド商品・業者の比較",
+      "tags": [
+        "ショッピング"
+      ],
+      "url": "https://podbenchmark.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "pointbagel",
+      "name": "PointBagel: Credit Card Rewards",
+      "description_ja": "クレジットカードのポイント管理と最適なカード提案",
+      "tags": [
+        "お金"
+      ],
+      "url": "https://pointbagel.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "pool",
       "name": "Pool",
       "description_ja": "残高・プール・デビットカードの管理",
@@ -1601,6 +2391,16 @@
       ],
       "url": "https://poolmoney.com/for/investments",
       "first_seen": "2026-11-22"
+    },
+    {
+      "id": "poptin",
+      "name": "Poptin - Email Marketing & Pop Ups",
+      "description_ja": "ニュースレターと登録フォームの効果測定",
+      "tags": [
+        "マーケティング"
+      ],
+      "url": "https://www.poptin.com/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "postiz",
@@ -1633,6 +2433,20 @@
       "first_seen": "2026-11-15"
     },
     {
+      "id": "prophecy_ai",
+      "name": "Prophecy AI",
+      "description_ja": "MLB・NFL・NBA・NHLの成績・順位・スタッツ（米国）",
+      "tags": [
+        "調査",
+        "海外"
+      ],
+      "url": "https://prophecyai.app/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "米国"
+      ]
+    },
+    {
       "id": "quickbooks",
       "name": "QuickBooks",
       "description_ja": "会計・請求書・給与管理",
@@ -1641,6 +2455,16 @@
       ],
       "url": "https://quickbooks.intuit.com/global/",
       "first_seen": "2026-11-15"
+    },
+    {
+      "id": "radisson_hotel_group",
+      "name": "Radisson Hotel Group",
+      "description_ja": "ラディソンホテルの検索・料金・予約リンク",
+      "tags": [
+        "旅行"
+      ],
+      "url": "https://www.radissonhotels.com/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "rankify",
@@ -1668,6 +2492,17 @@
       ]
     },
     {
+      "id": "readezvous",
+      "name": "Readezvous",
+      "description_ja": "読書会の本棚・投票・会合・出欠管理",
+      "tags": [
+        "学習",
+        "イベント"
+      ],
+      "url": "https://www.readezvous.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "readwise_mcp",
       "name": "Readwise",
       "description_ja": "読書ハイライトの整理",
@@ -1676,6 +2511,16 @@
       ],
       "url": "https://readwise.io/paperlessmovement/",
       "first_seen": "2026-11-15"
+    },
+    {
+      "id": "relay",
+      "name": "Relay",
+      "description_ja": "ライブコマース横断の商品検索・比較",
+      "tags": [
+        "ショッピング"
+      ],
+      "url": "https://askrelay.io/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "rememberthemilk",
@@ -1688,6 +2533,20 @@
       "first_seen": "2026-11-22"
     },
     {
+      "id": "rentradar",
+      "name": "RentRadar",
+      "description_ja": "賃貸物件の検索・比較（カナダ）",
+      "tags": [
+        "住まい",
+        "海外"
+      ],
+      "url": "https://rentradar.ai/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "カナダ"
+      ]
+    },
+    {
       "id": "replit",
       "name": "Replit",
       "description_ja": "アプリの開発・公開",
@@ -1698,6 +2557,16 @@
       "first_seen": "2026-11-15"
     },
     {
+      "id": "rescale",
+      "name": "ReScale",
+      "description_ja": "不動産リードとワークスペース記録の管理",
+      "tags": [
+        "住まい"
+      ],
+      "url": "https://rescalecrm.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "revup",
       "name": "Revup",
       "description_ja": "プレゼント企画・プロモーションの作成・管理",
@@ -1706,6 +2575,16 @@
       ],
       "url": "https://revup.com/",
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "royalbook",
+      "name": "RoyalBook",
+      "description_ja": "理容師の予約・顧客・売上・レビュー管理",
+      "tags": [
+        "営業"
+      ],
+      "url": "https://www.royalbookapp.com/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "runway_mcp",
@@ -1739,6 +2618,16 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "salonrenter",
+      "name": "SalonRenter for Muse",
+      "description_ja": "美容・理容向けサロン物件の検索と見学依頼",
+      "tags": [
+        "住まい"
+      ],
+      "url": "https://salonrenter.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "secondpage",
       "name": "SecondPage",
       "description_ja": "会話からWebページ・スライドを作成・共有",
@@ -1747,6 +2636,26 @@
       ],
       "url": "https://secondpage.cc/",
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "seller_profit_doctor",
+      "name": "Seller Profit Doctor",
+      "description_ja": "Etsy・Shopify・Amazonセラー向けの利益診断・管理",
+      "tags": [
+        "お金"
+      ],
+      "url": "https://sellerprofitdoctor.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "sengi",
+      "name": "Sengi",
+      "description_ja": "採用候補者リストの作成・スコアリング",
+      "tags": [
+        "タスク管理"
+      ],
+      "url": "https://sengi.ai/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "sentisense",
@@ -1761,6 +2670,37 @@
       "regions": [
         "米国"
       ]
+    },
+    {
+      "id": "sentworth",
+      "name": "Sentworth",
+      "description_ja": "X・Instagram・TikTok等への投稿予約・スレッド作成",
+      "tags": [
+        "SNS"
+      ],
+      "url": "https://sentworth.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "sequenzy",
+      "name": "Sequenzy",
+      "description_ja": "メールマーケティングのキャンペーン・配信管理",
+      "tags": [
+        "マーケティング",
+        "メール"
+      ],
+      "url": "https://www.sequenzy.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "servicepros_hub",
+      "name": "ServicePros Hub",
+      "description_ja": "業者のスケジュール・顧客・業務管理",
+      "tags": [
+        "タスク管理"
+      ],
+      "url": "https://serviceproshub.com/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "shelvio",
@@ -1833,6 +2773,16 @@
       "first_seen": "2026-11-18"
     },
     {
+      "id": "siteship",
+      "name": "SiteShip: Business Websites",
+      "description_ja": "事業用Webサイトの作成・更新",
+      "tags": [
+        "開発"
+      ],
+      "url": "https://siteship.ai/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "slack",
       "name": "Slack",
       "description_ja": "チームチャット",
@@ -1843,6 +2793,26 @@
       "first_seen": "2026-11-15"
     },
     {
+      "id": "snipd",
+      "name": "Snipd",
+      "description_ja": "ポッドキャストのスニップ（抜粋）管理と再生",
+      "tags": [
+        "音声"
+      ],
+      "url": "https://www.snipd.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "soclever",
+      "name": "soclever",
+      "description_ja": "資料から構造化コースを作成・共有",
+      "tags": [
+        "学習"
+      ],
+      "url": "https://soclever.io/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "solmarrow",
       "name": "SolMarrow",
       "description_ja": "SNS投稿の計画・予約・管理",
@@ -1851,6 +2821,70 @@
       ],
       "url": "https://solmarrow.com/",
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "sorted_travel",
+      "name": "Sorted Travel - Find Better Trips",
+      "description_ja": "旅行先の提案・時期・天気・ビザ要件の調査",
+      "tags": [
+        "旅行"
+      ],
+      "url": "https://sorted.travel/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "sos_invoice",
+      "name": "SOS Invoice",
+      "description_ja": "請求書・見積・入金・在庫・収支の管理",
+      "tags": [
+        "お金"
+      ],
+      "url": null,
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "source_verified_tax",
+      "name": "Source Verified Tax by ai2fin",
+      "description_ja": "出典付きの税務計算と税金・お金の管理（ai2fin）",
+      "tags": [
+        "お金"
+      ],
+      "url": "https://ai2fin.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "sparkl_gg",
+      "name": "Sparkl.gg",
+      "description_ja": "トレカの市場価格・値動き・発売日",
+      "tags": [
+        "ショッピング"
+      ],
+      "url": "https://sparkl.gg/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "speakapp",
+      "name": "SpeakApp",
+      "description_ja": "会議録音の要約・アクション抽出・フォローアップ文案",
+      "tags": [
+        "会議"
+      ],
+      "url": "https://www.speakapp.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "spill_singapore_deals",
+      "name": "Spill: Singapore Deals",
+      "description_ja": "シンガポールのセール・お得情報",
+      "tags": [
+        "ショッピング",
+        "海外"
+      ],
+      "url": "https://spill.sg/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "東南アジア"
+      ]
     },
     {
       "id": "spotify",
@@ -1873,6 +2907,40 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "staythere",
+      "name": "StayThere",
+      "description_ja": "バケーションレンタルの直接予約・見積もり",
+      "tags": [
+        "旅行"
+      ],
+      "url": "https://staythere.ai/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "stayvisible",
+      "name": "StayVisible",
+      "description_ja": "コスタリカ・サマラのバケーションレンタル検索",
+      "tags": [
+        "旅行",
+        "海外"
+      ],
+      "url": "https://www.stayvisible.io/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "中南米"
+      ]
+    },
+    {
+      "id": "stocklens",
+      "name": "StockLens",
+      "description_ja": "企業のスコアと分析",
+      "tags": [
+        "投資"
+      ],
+      "url": "https://stocklens.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "stripe",
       "name": "Stripe",
       "description_ja": "事業者向け決済サービスの管理",
@@ -1891,6 +2959,16 @@
       ],
       "url": "https://www.studocu.com/",
       "first_seen": "2026-11-22"
+    },
+    {
+      "id": "subo_the_survey_bot",
+      "name": "Subo the Survey Bot",
+      "description_ja": "コミュニティ向けアンケートボット",
+      "tags": [
+        "データ管理"
+      ],
+      "url": "https://subo.gg/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "super_ai",
@@ -1947,6 +3025,16 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "tai_ecosistema",
+      "name": "TAI - Ecosistema Inteligente",
+      "description_ja": "加盟店の活動確認とキャンペーン管理",
+      "tags": [
+        "マーケティング"
+      ],
+      "url": null,
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "tailscale",
       "name": "Tailscale",
       "description_ja": "自宅・社内ネットワークへの接続",
@@ -1979,6 +3067,20 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "tern_visa",
+      "name": "Tern Australian Visa Info",
+      "description_ja": "豪州ビザの処理期間・費用・政策更新",
+      "tags": [
+        "旅行",
+        "海外"
+      ],
+      "url": "https://ternvisa.com/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "豪州"
+      ]
+    },
+    {
       "id": "tessie",
       "name": "Tessie",
       "description_ja": "Tesla車両の状態確認",
@@ -1999,6 +3101,36 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "testerswap",
+      "name": "TesterSwap",
+      "description_ja": "アプリテストの管理と獲得クレジット",
+      "tags": [
+        "開発"
+      ],
+      "url": "https://testerswap.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "textforge",
+      "name": "TextForge",
+      "description_ja": "Tシャツデザインの作成と管理",
+      "tags": [
+        "デザイン"
+      ],
+      "url": "https://text.pressforge.ai/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "the_meal_plan_vault",
+      "name": "The Meal Plan Vault",
+      "description_ja": "レシピ・献立・パントリー・買い物リストの連動管理",
+      "tags": [
+        "食品"
+      ],
+      "url": "https://www.mealplanvault.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "the_prompting_company",
       "name": "The Prompting Company",
       "description_ja": "AI検索での自社製品の言及・評価分析",
@@ -2007,6 +3139,16 @@
       ],
       "url": "https://promptingco.com/",
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "thetravelclub_ai",
+      "name": "TheTravelClub.ai",
+      "description_ja": "ホテル・ヴィラの会員価格と一般価格の比較",
+      "tags": [
+        "旅行"
+      ],
+      "url": "https://thetravelclub.ai/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "threads",
@@ -2040,6 +3182,30 @@
       "first_seen": "2026-11-15"
     },
     {
+      "id": "timeline_trips_places",
+      "name": "Timeline: Trips & Places",
+      "description_ja": "iPhoneの位置履歴から行動を振り返り・整理",
+      "tags": [
+        "旅行"
+      ],
+      "url": "https://timeline.place/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "tix_au",
+      "name": "TIX – theatre and live event ticket deals",
+      "description_ja": "演劇・ライブのチケット割引情報（豪州）",
+      "tags": [
+        "イベント",
+        "海外"
+      ],
+      "url": "https://tix.com.au/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "豪州"
+      ]
+    },
+    {
       "id": "todoist",
       "name": "Todoist",
       "description_ja": "タスク管理",
@@ -2048,6 +3214,30 @@
       ],
       "url": "https://www.todoist.com/",
       "first_seen": "2026-11-15"
+    },
+    {
+      "id": "total_parks",
+      "name": "Total Parks",
+      "description_ja": "ホリデーパークの空き・料金検索（豪州）",
+      "tags": [
+        "旅行",
+        "海外"
+      ],
+      "url": "https://totalparks.com.au/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "豪州"
+      ]
+    },
+    {
+      "id": "tpc_benchmarks",
+      "name": "TPC Benchmarks",
+      "description_ja": "開発者向けAPIのエージェント統合ベンチマーク",
+      "tags": [
+        "開発"
+      ],
+      "url": "https://promptingcompany.com/benchmarks",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "trainingdojo",
@@ -2068,6 +3258,26 @@
       ],
       "url": "https://trustandwill.com/",
       "first_seen": "2026-11-22"
+    },
+    {
+      "id": "trvlrr",
+      "name": "Trvlrr",
+      "description_ja": "旅行の計画と整理",
+      "tags": [
+        "旅行"
+      ],
+      "url": "https://trvlrr.app/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "turkish_airlines",
+      "name": "Turkish Airlines",
+      "description_ja": "ターキッシュ エアラインズの便検索・運行状況・予約確認",
+      "tags": [
+        "旅行"
+      ],
+      "url": "https://www.turkishairlines.com/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "typeform",
@@ -2121,6 +3331,16 @@
       "first_seen": "2026-11-15"
     },
     {
+      "id": "voder",
+      "name": "VODER",
+      "description_ja": "Xero・QuickBooks等の会計データを平易な言葉で質問",
+      "tags": [
+        "お金"
+      ],
+      "url": "https://voder.ai/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "vritto",
       "name": "Vritto",
       "description_ja": "タスク・メモ・買い物リストなどの記録管理",
@@ -2156,6 +3376,16 @@
       ]
     },
     {
+      "id": "wander",
+      "name": "Wander",
+      "description_ja": "Wanderの宿泊施設の検索と料金比較",
+      "tags": [
+        "旅行"
+      ],
+      "url": "https://www.wander.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "warp",
       "name": "Warp",
       "description_ja": "貨物・運送料金の比較・発送・追跡",
@@ -2177,6 +3407,26 @@
       "first_seen": "2026-11-18"
     },
     {
+      "id": "webcad",
+      "name": "WebCAD",
+      "description_ja": "言葉で説明して3Dモデルを設計・STEP出力",
+      "tags": [
+        "デザイン"
+      ],
+      "url": "https://www.webcad.ca/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "wem_price_compare",
+      "name": "WEM Price Compare",
+      "description_ja": "商品検索と小売店の価格比較",
+      "tags": [
+        "ショッピング"
+      ],
+      "url": "https://wem3.ai/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "wendy",
       "name": "Wendy",
       "description_ja": "株式・指数のテクニカル・オプション分析",
@@ -2185,6 +3435,26 @@
       ],
       "url": "https://wendy.trade/",
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "wigoo",
+      "name": "Wigoo",
+      "description_ja": "世界の旅行用eSIMプランの比較",
+      "tags": [
+        "旅行"
+      ],
+      "url": "https://getwigoo.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "within",
+      "name": "within",
+      "description_ja": "独立系ブティックの在庫・価格・配送料の確認",
+      "tags": [
+        "ショッピング"
+      ],
+      "url": "https://shopwithin.co/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "withings",
@@ -2207,6 +3477,26 @@
       "first_seen": "2026-11-22"
     },
     {
+      "id": "wondering",
+      "name": "Wondering",
+      "description_ja": "会話から学んだことを定着させるレッスン・コース作成",
+      "tags": [
+        "学習"
+      ],
+      "url": "https://wondering.app/",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "woopsocial",
+      "name": "WoopSocial",
+      "description_ja": "複数SNSへの投稿作成・予約・分析",
+      "tags": [
+        "SNS"
+      ],
+      "url": "https://woopsocial.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "workouter",
       "name": "Workouter",
       "description_ja": "ワークアウト作成とApple Watchへの配信",
@@ -2227,6 +3517,16 @@
       "first_seen": "2026-12-05"
     },
     {
+      "id": "xevol",
+      "name": "Xevol",
+      "description_ja": "企業・連絡先・商談の検索と管理",
+      "tags": [
+        "営業"
+      ],
+      "url": "https://xevol.com/",
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "zapier",
       "name": "Zapier",
       "description_ja": "アプリ間の自動連携",
@@ -2245,6 +3545,16 @@
       ],
       "url": "https://www.zendesk.com/",
       "first_seen": "2026-12-04"
+    },
+    {
+      "id": "zmanim_by_kavana",
+      "name": "Zmanim by Kavaná",
+      "description_ja": "ユダヤ暦・ハラハー時刻（登録不要）",
+      "tags": [
+        "予定"
+      ],
+      "url": "https://kavana.jonyy.com/",
+      "first_seen": "2026-12-09"
     },
     {
       "id": "zocdoc",
@@ -2281,6 +3591,20 @@
       "first_seen": "2026-11-15",
       "regions": [
         "日本"
+      ]
+    },
+    {
+      "id": "meang",
+      "name": "覓安居 Meang",
+      "description_ja": "台湾の介護施設の公開情報検索とメモ管理",
+      "tags": [
+        "健康",
+        "海外"
+      ],
+      "url": "https://meang.tw/",
+      "first_seen": "2026-12-09",
+      "regions": [
+        "台湾"
       ]
     }
   ]
