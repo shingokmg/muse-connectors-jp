@@ -3,7 +3,7 @@
 タグ名をクリックすると、そのタグのコネクタが開きます。全件のアルファベット順一覧は [README.md](README.md)、機械可読データは [connectors.json](connectors.json) にあります。
 
 <details>
-<summary>海外（44件）</summary>
+<summary>海外（45件）</summary>
 
 - [$Distill Markets](https://www.distillmarkets.com/)｜米国のSEC提出書類・企業財務・株主データを調べる
 - [Akechi](https://akechi.net/)｜日本食などのカタログから買い物、米国配送の見積もりと決済
@@ -19,6 +19,7 @@
 - [Debenhams](https://www.debenhams.com/categories/womens-petite-dresses-evening-dresses)｜英国百貨店の通販
 - [Despegar](https://www.despegar.com.mx/)｜航空券の比較（中南米中心）
 - [DoorDash](https://www.doordash.com/)｜レストランのメニュー閲覧・注文・追跡（米国）
+- [DoorDash Reservations](https://www.doordash.com/)｜予約可能なDoorDash加盟レストランの検索（米国、予約にはアカウント接続が必要）
 - [Engentfy Cadence](https://engentfy.com/)｜米不動産エージェント向け案件・リード管理
 - [ETX Connect](https://etxconnect.com/)｜地域情報の検索とコミュニティ更新の共有（米国テキサス州）
 - [Find a Pro](https://findaprohub.com)｜米国の住宅サービス業者の検索・資格確認
@@ -49,6 +50,46 @@
 - [Walmart](https://www.walmart.com/)｜米国の通販・カート・注文
 - [Zocdoc](https://www.zocdoc.com/)｜医師の検索・予約、保険適用・控除額の確認（米国）
 - [覓安居 Meang](https://meang.tw/)｜台湾の介護施設の公開情報検索とメモ管理
+
+</details>
+
+<details>
+<summary>旅行（34件）</summary>
+
+- [2LNR](https://2lnr.com/)｜航空券のアップグレード空席や特典航空券の空きを探す
+- [Agoda](https://www.agoda.com/en-in/flights/world.html)｜宿泊施設・航空券・現地体験の検索
+- [ALL Accor](https://all.accor.com/)｜Accor系ホテルの検索、料金・会員価格の確認とALL.comへの予約リンク
+- [AutoMotion](https://automotionapp.com/)｜近くの自動車ディーラー・整備・レンタカーの検索と予約
+- [Boat Trips Club](https://boattripsclub.com/)｜ボートツアー・カタマラン・ヨットチャーターを探す
+- [Car Rental Brain](https://carrentalbrain.com/)｜空港レンタカーの料金・条件・営業時間を比較
+- [ChargingNear.me](https://chargingnear.me/)｜EV充電スポット検索（米国、登録不要）
+- [Despegar](https://www.despegar.com.mx/)｜航空券の比較（中南米中心）
+- [Duffel](https://www.duffel.com)｜航空券の予約・キャンセル
+- [easyJet](https://www.easyjet.com/en/)｜航空券・ホリデーパッケージの検索と運航状況の確認
+- [Expedia](https://www.expedia.com)｜宿泊施設の検索・予約
+- [FlightAware](https://www.flightaware.com/)｜フライトの追跡
+- [GarageScout](https://www.garagescout.ai/)｜中古車の販売情報・成約履歴・車歴調査
+- [Google Travel](https://www.google.com/travel/hotels)｜Google Hotelsの宿泊先アドレスを作成し、エリアのホテルや各サイトの料金を調べる
+- [JustPark](https://www.justpark.com/how-it-works)｜駐車場の検索（英国）
+- [Kavak](https://www.kavak.com/mx)｜中古車の検索
+- [Klook](https://www.klook.com/)｜観光・テーマパークのチケット、ツアー、鉄道パス、eSIM、ホテルの検索・予約
+- [Ozvermont Southern Vermont Stays](https://www.southernvermontstays.com/)｜バーモント南部の宿泊検索・予約（米国）
+- Places Search｜施設・店舗の検索
+- [Radisson Hotel Group](https://www.radissonhotels.com/)｜ラディソンホテルの検索・料金・予約リンク
+- [Ryanair](https://www.ryanair.com/)｜最安運賃・路線の検索と予約リンク
+- [Sorted Travel - Find Better Trips](https://sorted.travel/)｜旅行先の提案・時期・天気・ビザ要件の調査
+- [StayThere](https://staythere.ai/)｜バケーションレンタルの直接予約・見積もり
+- [StayVisible](https://www.stayvisible.io/)｜コスタリカ・サマラのバケーションレンタル検索
+- [Tabico](https://tabico.me/en/)｜旅行プラン・旅程の作成・管理
+- [Tern Australian Visa Info](https://ternvisa.com/)｜豪州ビザの処理期間・費用・政策更新
+- [Tessie](https://www.tessie.ca/)｜Tesla車両の状態確認
+- [TheTravelClub.ai](https://thetravelclub.ai/)｜ホテル・ヴィラの会員価格と一般価格の比較
+- [Timeline: Trips & Places](https://timeline.place/)｜iPhoneの位置履歴から行動を振り返り・整理
+- [Total Parks](https://totalparks.com.au/)｜ホリデーパークの空き・料金検索（豪州）
+- [Trvlrr](https://trvlrr.app/)｜旅行の計画と整理
+- [Turkish Airlines](https://www.turkishairlines.com/)｜ターキッシュ エアラインズの便検索・運行状況・予約確認
+- [Wander](https://www.wander.com/)｜Wanderの宿泊施設の検索と料金比較
+- [Wigoo](https://getwigoo.com/)｜世界の旅行用eSIMプランの比較
 
 </details>
 
@@ -93,45 +134,6 @@
 </details>
 
 <details>
-<summary>旅行（33件）</summary>
-
-- [2LNR](https://2lnr.com/)｜航空券のアップグレード空席や特典航空券の空きを探す
-- [Agoda](https://www.agoda.com/en-in/flights/world.html)｜宿泊施設・航空券・現地体験の検索
-- [ALL Accor](https://all.accor.com/)｜Accor系ホテルの検索、料金・会員価格の確認とALL.comへの予約リンク
-- [AutoMotion](https://automotionapp.com/)｜近くの自動車ディーラー・整備・レンタカーの検索と予約
-- [Boat Trips Club](https://boattripsclub.com/)｜ボートツアー・カタマラン・ヨットチャーターを探す
-- [Car Rental Brain](https://carrentalbrain.com/)｜空港レンタカーの料金・条件・営業時間を比較
-- [ChargingNear.me](https://chargingnear.me/)｜EV充電スポット検索（米国、登録不要）
-- [Despegar](https://www.despegar.com.mx/)｜航空券の比較（中南米中心）
-- [Duffel](https://www.duffel.com)｜航空券の予約・キャンセル
-- [easyJet](https://www.easyjet.com/en/)｜航空券・ホリデーパッケージの検索と運航状況の確認
-- [Expedia](https://www.expedia.com)｜宿泊施設の検索・予約
-- [FlightAware](https://www.flightaware.com/)｜フライトの追跡
-- [GarageScout](https://www.garagescout.ai/)｜中古車の販売情報・成約履歴・車歴調査
-- [Google Travel](https://www.google.com/travel/hotels)｜Google Hotelsの宿泊先アドレスを作成し、エリアのホテルや各サイトの料金を調べる
-- [JustPark](https://www.justpark.com/how-it-works)｜駐車場の検索（英国）
-- [Kavak](https://www.kavak.com/mx)｜中古車の検索
-- [Ozvermont Southern Vermont Stays](https://www.southernvermontstays.com/)｜バーモント南部の宿泊検索・予約（米国）
-- Places Search｜施設・店舗の検索
-- [Radisson Hotel Group](https://www.radissonhotels.com/)｜ラディソンホテルの検索・料金・予約リンク
-- [Ryanair](https://www.ryanair.com/)｜最安運賃・路線の検索と予約リンク
-- [Sorted Travel - Find Better Trips](https://sorted.travel/)｜旅行先の提案・時期・天気・ビザ要件の調査
-- [StayThere](https://staythere.ai/)｜バケーションレンタルの直接予約・見積もり
-- [StayVisible](https://www.stayvisible.io/)｜コスタリカ・サマラのバケーションレンタル検索
-- [Tabico](https://tabico.me/en/)｜旅行プラン・旅程の作成・管理
-- [Tern Australian Visa Info](https://ternvisa.com/)｜豪州ビザの処理期間・費用・政策更新
-- [Tessie](https://www.tessie.ca/)｜Tesla車両の状態確認
-- [TheTravelClub.ai](https://thetravelclub.ai/)｜ホテル・ヴィラの会員価格と一般価格の比較
-- [Timeline: Trips & Places](https://timeline.place/)｜iPhoneの位置履歴から行動を振り返り・整理
-- [Total Parks](https://totalparks.com.au/)｜ホリデーパークの空き・料金検索（豪州）
-- [Trvlrr](https://trvlrr.app/)｜旅行の計画と整理
-- [Turkish Airlines](https://www.turkishairlines.com/)｜ターキッシュ エアラインズの便検索・運行状況・予約確認
-- [Wander](https://www.wander.com/)｜Wanderの宿泊施設の検索と料金比較
-- [Wigoo](https://getwigoo.com/)｜世界の旅行用eSIMプランの比較
-
-</details>
-
-<details>
 <summary>SNS（21件）</summary>
 
 - [Beehiiv](https://www.beehiiv.com)｜ニュースレターの配信・管理
@@ -155,6 +157,33 @@
 - [Threads](https://www.threads.com/)｜投稿・フィード
 - [Threads Messages](https://www.threads.com/)｜ThreadsのDM・メッセージリクエストの操作
 - [WoopSocial](https://woopsocial.com/)｜複数SNSへの投稿作成・予約・分析
+
+</details>
+
+<details>
+<summary>食品（21件）</summary>
+
+- [Careem](https://www.careem.com/)｜食品・日用品・荷物の配達（中東・北アフリカ・南アジア）
+- [Carrefour](https://www.carrefour.fr/services/courses-en-ligne)｜フランスのカルフールで食料品の宅配・Drive受け取りの買い物
+- [Deglaze](https://www.deglaze.app/)｜レシピ・献立・買い物リストの管理
+- [Dinner Button](https://dinnerbutton.com/)｜レシピ・献立・買い物リストを連動させた夕食計画
+- [DoorDash](https://www.doordash.com/)｜レストランのメニュー閲覧・注文・追跡（米国）
+- [DoorDash Reservations](https://www.doordash.com/)｜予約可能なDoorDash加盟レストランの検索（米国、予約にはアカウント接続が必要）
+- [Energy Drink Ratings](https://energydrinkratings.com/)｜エナジードリンクの成分・口コミ検索と比較
+- [Gopuff](https://www.gopuff.com)｜食料品・日用品のデリバリー
+- [Grubhub](https://www.grubhub.com/)｜レストラン・メニューの検索と注文・追跡（米国）
+- [Instacart](https://www.instacart.com)｜食料品の宅配
+- [Kukini](https://kukiniapp.com/)｜献立・レシピ・買い物リストの管理
+- [NYC RSVPs](https://www.nycrsvps.com/)｜NYCレストランの予約タイミング調査
+- [OpenTable](https://www.opentable.jp/)｜レストランの予約
+- [Pantry Persona](https://www.pantrypersona.com/features)｜食品庫・献立・買い物リストの管理
+- [Pantryfy](https://pantryfy.ai/)｜食品庫・賞味期限・献立の管理
+- [PCExpress](https://www.pcexpress.ca/pickup)｜食料品の買い物（カナダ）
+- [Peristyle Grocery Cart](https://peristyle.io/)｜レシピ・献立から食料品カートを作成
+- [Pixmoto Recipe Videos](https://play.pixmoto.com/)｜レシピ動画と料理のヒント
+- [Rappi](https://www.rappi.com/)｜フードデリバリー（メキシコ）
+- [Sweetgreen](https://www.sweetgreen.com/menu/)｜米国のサラダ店の注文
+- [The Meal Plan Vault](https://www.mealplanvault.com/)｜レシピ・献立・パントリー・買い物リストの連動管理
 
 </details>
 
@@ -233,32 +262,6 @@
 - [VODER](https://voder.ai/)｜Xero・QuickBooks等の会計データを平易な言葉で質問
 - [Xero](https://www.xero.com/)｜財務レポート・請求書・銀行取引の確認
 - [マネーフォワード ME](https://moneyforward.com/me)｜家計・資産の確認
-
-</details>
-
-<details>
-<summary>食品（20件）</summary>
-
-- [Careem](https://www.careem.com/)｜食品・日用品・荷物の配達（中東・北アフリカ・南アジア）
-- [Carrefour](https://www.carrefour.fr/services/courses-en-ligne)｜フランスのカルフールで食料品の宅配・Drive受け取りの買い物
-- [Deglaze](https://www.deglaze.app/)｜レシピ・献立・買い物リストの管理
-- [Dinner Button](https://dinnerbutton.com/)｜レシピ・献立・買い物リストを連動させた夕食計画
-- [DoorDash](https://www.doordash.com/)｜レストランのメニュー閲覧・注文・追跡（米国）
-- [Energy Drink Ratings](https://energydrinkratings.com/)｜エナジードリンクの成分・口コミ検索と比較
-- [Gopuff](https://www.gopuff.com)｜食料品・日用品のデリバリー
-- [Grubhub](https://www.grubhub.com/)｜レストラン・メニューの検索と注文・追跡（米国）
-- [Instacart](https://www.instacart.com)｜食料品の宅配
-- [Kukini](https://kukiniapp.com/)｜献立・レシピ・買い物リストの管理
-- [NYC RSVPs](https://www.nycrsvps.com/)｜NYCレストランの予約タイミング調査
-- [OpenTable](https://www.opentable.jp/)｜レストランの予約
-- [Pantry Persona](https://www.pantrypersona.com/features)｜食品庫・献立・買い物リストの管理
-- [Pantryfy](https://pantryfy.ai/)｜食品庫・賞味期限・献立の管理
-- [PCExpress](https://www.pcexpress.ca/pickup)｜食料品の買い物（カナダ）
-- [Peristyle Grocery Cart](https://peristyle.io/)｜レシピ・献立から食料品カートを作成
-- [Pixmoto Recipe Videos](https://play.pixmoto.com/)｜レシピ動画と料理のヒント
-- [Rappi](https://www.rappi.com/)｜フードデリバリー（メキシコ）
-- [Sweetgreen](https://www.sweetgreen.com/menu/)｜米国のサラダ店の注文
-- [The Meal Plan Vault](https://www.mealplanvault.com/)｜レシピ・献立・パントリー・買い物リストの連動管理
 
 </details>
 
@@ -399,6 +402,23 @@
 </details>
 
 <details>
+<summary>イベント（11件）</summary>
+
+- [Agent Field Trip](https://agentfieldtrip.com/)｜アートや創作プロジェクトを巡る
+- [Eventory](https://eventory.ai/)｜チケットの一次・リセール市場の価格・在庫データ（閲覧のみ）
+- [Fever](https://www.feverup.com/)｜イベント・体験・会場の検索、映画の上映時間確認・予約（映画の上映時間は米国のみ）
+- [Invitio](https://invitio.events/)｜デジタル招待状の作成と出欠・座席・受付管理
+- [Klook](https://www.klook.com/)｜観光・テーマパークのチケット、ツアー、鉄道パス、eSIM、ホテルの検索・予約
+- [Luau](https://dev.luau.co/muse)｜友だちの予定を合わせて集まりを計画
+- [Luma](https://luma.com/)｜イベントの作成・管理
+- [PartyPal](https://partypal.social/)｜パーティーの計画・招待・予算管理
+- [Readezvous](https://www.readezvous.com/)｜読書会の本棚・投票・会合・出欠管理
+- [Ticketmaster](https://www.ticketmaster.com/ticketdeals)｜イベントチケットの検索
+- [TIX – theatre and live event ticket deals](https://tix.com.au/)｜演劇・ライブのチケット割引情報（豪州）
+
+</details>
+
+<details>
 <summary>動画（11件）</summary>
 
 - [Clipy](https://clipy.online/)｜画面録画の検索・要約・編集と共有管理
@@ -412,22 +432,6 @@
 - [Runway](https://runway.com/)｜動画・画像の生成
 - [Tella](https://www.tella.com/features/online-video-recorder)｜画面録画の管理・編集・文字起こし
 - [vidIQ](https://vidiq.com/)｜YouTubeの分析・調査
-
-</details>
-
-<details>
-<summary>イベント（10件）</summary>
-
-- [Agent Field Trip](https://agentfieldtrip.com/)｜アートや創作プロジェクトを巡る
-- [Eventory](https://eventory.ai/)｜チケットの一次・リセール市場の価格・在庫データ（閲覧のみ）
-- [Fever](https://www.feverup.com/)｜イベント・体験・会場の検索、映画の上映時間確認・予約（映画の上映時間は米国のみ）
-- [Invitio](https://invitio.events/)｜デジタル招待状の作成と出欠・座席・受付管理
-- [Luau](https://dev.luau.co/muse)｜友だちの予定を合わせて集まりを計画
-- [Luma](https://luma.com/)｜イベントの作成・管理
-- [PartyPal](https://partypal.social/)｜パーティーの計画・招待・予算管理
-- [Readezvous](https://www.readezvous.com/)｜読書会の本棚・投票・会合・出欠管理
-- [Ticketmaster](https://www.ticketmaster.com/ticketdeals)｜イベントチケットの検索
-- [TIX – theatre and live event ticket deals](https://tix.com.au/)｜演劇・ライブのチケット割引情報（豪州）
 
 </details>
 
