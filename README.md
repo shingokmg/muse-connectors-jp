@@ -8,7 +8,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 - テスト専用と判断したコネクタは掲載していません
 - この一覧は日本のアカウントで表示を確認した記録です。カタログに表示されることと、各サービスが日本で利用できることは別です。利用可否は各サービスの公式情報で確認してください
 
-最終確認日：2026年12月10日／掲載件数：339件
+最終確認日：2026年12月11日／掲載件数：342件
 
 ▶ **[絞り込み画面で探す（GitHub Pages）](https://shingokmg.github.io/muse-connectors-jp/)**：タグとキーワードでその場で絞り込めます
 
@@ -20,7 +20,8 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 
 | 日付 | 掲載件数 | 追加されたコネクタ |
 | --- | ---: | --- |
-| 2026年12月10日 | 339件 | DoorDash Reservations、Klook |
+| 2026年12月11日 | 342件 | KakaoPay、Myrealtrip、Salesforce、Starbucks |
+| 2026年12月10日 | 338件 | Klook |
 | 2026年12月9日 | 337件 | $Distill Markets、2LNR、Adspirer Search Ads、Agent Field Trip、Akechi、他117件 |
 | 2026年12月7日 | 215件 | ALL Accor |
 | 2026年12月5日 | 214件 | Careem、DoorDash、Lugg、Xero |
@@ -39,7 +40,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 
 ## タグ一覧
 
-海外（45件）、旅行（34件）、ショッピング（34件）、SNS（21件）、食品（21件）、マーケティング（20件）、健康（20件）、お金（20件）、タスク管理（19件）、開発（16件）、営業（12件）、メール（12件）、調査（12件）、住まい（12件）、デザイン（11件）、イベント（11件）、動画（11件）、配送（10件）、投資（9件）、学習（9件）、メモ（9件）、データ管理（8件）、自動化（7件）、メッセージ（7件）、予定（7件）、会議（7件）、文書（7件）、音声（6件）、ファイル（6件）、決済（6件）
+海外（47件）、旅行（35件）、ショッピング（34件）、SNS（21件）、食品（21件）、マーケティング（20件）、健康（20件）、お金（20件）、タスク管理（19件）、開発（16件）、営業（13件）、メール（12件）、調査（12件）、住まい（12件）、デザイン（11件）、イベント（11件）、動画（11件）、配送（10件）、投資（9件）、学習（9件）、メモ（9件）、データ管理（8件）、自動化（7件）、メッセージ（7件）、予定（7件）、会議（7件）、文書（7件）、決済（7件）、音声（6件）、ファイル（6件）
 
 「海外」タグは、その地域の店舗・制度・市場を対象とする日本以外のサービスであることを示します。具体的な地域は各コネクタの説明に記載しています。日本から利用できるかどうかを示すものではなく、「海外」タグがないことも日本で利用できる保証にはなりません。絞り込み画面では「海外」を除いて探すこともできます。
 
@@ -48,7 +49,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 ## 一覧（アルファベット順）
 
 <details>
-<summary>全339件を開く</summary>
+<summary>全342件を開く</summary>
 
 - [$Distill Markets](https://www.distillmarkets.com/)｜米国のSEC提出書類・企業財務・株主データを調べる
 - [00Widget](https://00widget.com/)｜ウィジェットでのタスク進捗確認
@@ -122,7 +123,6 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 - [DMI Tools](https://dmitools.com/)｜ダイヤモンドコアビットの検索・見積・発注
 - [DNS Doctor](https://dnsdoctor.dev/new-website)｜ドメインのDNS・メール設定の診断
 - [DoorDash](https://www.doordash.com/)｜レストランのメニュー閲覧・注文・追跡（米国）
-- [DoorDash Reservations](https://www.doordash.com/)｜予約可能なDoorDash加盟レストランの検索（米国、予約にはアカウント接続が必要）
 - [Dream Render](https://dreamrender.com/faq)｜商品写真やアイデアから複数シーンの動画広告・SNS動画を作成
 - [Dropbox](https://www.dropbox.com)｜ファイル共有
 - [Duffel](https://www.duffel.com)｜航空券の予約・キャンセル
@@ -206,6 +206,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 - [Jellypod](https://www.jellypod.com/)｜ポッドキャスト・動画の生成と公開管理
 - [JustPark](https://www.justpark.com/how-it-works)｜駐車場の検索（英国）
 - [Kaizer](https://kaizer.app/)｜パーソナルトレーナー向けの顧客・ルーティン・決済管理
+- [KakaoPay](https://www.kakaopay.com/)｜対応チェックアウトでKakaoPayアカウントによる支払い（韓国）
 - [Kavak](https://www.kavak.com/mx)｜中古車の検索
 - [Keywordise](https://keywordise.com/)｜求人検索と応募・設定管理
 - [Klaviyo](https://www.klaviyo.com/)｜メール・SMSマーケティング
@@ -238,6 +239,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 - [MoveMate](https://movemate.app/ai)｜筋トレの記録・メニュー管理
 - [Muse Mail](https://www.meta.com/help/superintelligence/1149305437517250/)｜Muse専用のメール
 - [MYPROTEIN](https://www.myprotein.jp/)｜サプリメント・スポーツ用品
+- [Myrealtrip](https://www.myrealtrip.com/)｜航空券・宿泊・ツアー・アクティビティの検索（韓国）
 - [NetworkOS](https://www.thenetworkos.com/)｜人脈グラフの検索・再会リマインド・紹介文の下書き
 - Nikky (日記習慣)｜日記と名言の記録・振り返り・整理
 - [Notion](https://www.notion.com/en-gb/product/wikis)｜メモ・データベース管理
@@ -295,6 +297,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 - [Runway](https://runway.com/)｜動画・画像の生成
 - [Ryanair](https://www.ryanair.com/)｜最安運賃・路線の検索と予約リンク
 - [Ryze AI](https://www.get-ryze.ai/about)｜広告費・マーケティングの分析・管理
+- [Salesforce](https://www.salesforce.com/)｜CRMデータへの質問と操作（商談・活動の確認など）
 - [SalonRenter for Muse](https://salonrenter.com/)｜美容・理容向けサロン物件の検索と見学依頼
 - [SecondPage](https://secondpage.cc/)｜会話からWebページ・スライドを作成・共有
 - [Seller Profit Doctor](https://sellerprofitdoctor.com/)｜Etsy・Shopify・Amazonセラー向けの利益診断・管理
@@ -323,6 +326,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 - [Spill: Singapore Deals](https://spill.sg/)｜シンガポールのセール・お得情報
 - [Spotify](https://www.spotify.com/)｜音楽・ポッドキャストの再生
 - [Spreeflo](https://spreeflo.com/)｜マーケティング・CRMデータの分析・管理
+- [Starbucks](https://www.starbucks.com/)｜商品のおすすめ、ピックアップ注文、スターバックスカードへのチャージ（米国）
 - [StayThere](https://staythere.ai/)｜バケーションレンタルの直接予約・見積もり
 - [StayVisible](https://www.stayvisible.io/)｜コスタリカ・サマラのバケーションレンタル検索
 - [StockLens](https://stocklens.com/)｜企業のスコアと分析

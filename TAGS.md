@@ -3,7 +3,7 @@
 タグ名をクリックすると、そのタグのコネクタが開きます。全件のアルファベット順一覧は [README.md](README.md)、機械可読データは [connectors.json](connectors.json) にあります。
 
 <details>
-<summary>海外（45件）</summary>
+<summary>海外（47件）</summary>
 
 - [$Distill Markets](https://www.distillmarkets.com/)｜米国のSEC提出書類・企業財務・株主データを調べる
 - [Akechi](https://akechi.net/)｜日本食などのカタログから買い物、米国配送の見積もりと決済
@@ -19,7 +19,6 @@
 - [Debenhams](https://www.debenhams.com/categories/womens-petite-dresses-evening-dresses)｜英国百貨店の通販
 - [Despegar](https://www.despegar.com.mx/)｜航空券の比較（中南米中心）
 - [DoorDash](https://www.doordash.com/)｜レストランのメニュー閲覧・注文・追跡（米国）
-- [DoorDash Reservations](https://www.doordash.com/)｜予約可能なDoorDash加盟レストランの検索（米国、予約にはアカウント接続が必要）
 - [Engentfy Cadence](https://engentfy.com/)｜米不動産エージェント向け案件・リード管理
 - [ETX Connect](https://etxconnect.com/)｜地域情報の検索とコミュニティ更新の共有（米国テキサス州）
 - [Find a Pro](https://findaprohub.com)｜米国の住宅サービス業者の検索・資格確認
@@ -31,7 +30,9 @@
 - [Ibotta](https://ibotta.com/)｜キャッシュバック特典の検索・利用（米国）
 - [instore](https://instoreinc.com/)｜実店舗の在庫をリアルタイム確認（米国）
 - [JustPark](https://www.justpark.com/how-it-works)｜駐車場の検索（英国）
+- [KakaoPay](https://www.kakaopay.com/)｜対応チェックアウトでKakaoPayアカウントによる支払い（韓国）
 - [Lugg](https://lugg.com/)｜米国のオンデマンド引越しの見積もり・予約・キャンセル
+- [Myrealtrip](https://www.myrealtrip.com/)｜航空券・宿泊・ツアー・アクティビティの検索（韓国）
 - [NYC RSVPs](https://www.nycrsvps.com/)｜NYCレストランの予約タイミング調査
 - [ORS Clean](https://orsclean.com/)｜外壁清掃サービスの検索と見積もり依頼（米国）
 - [Ozvermont Southern Vermont Stays](https://www.southernvermontstays.com/)｜バーモント南部の宿泊検索・予約（米国）
@@ -42,6 +43,7 @@
 - [RentRadar](https://rentradar.ai/)｜賃貸物件の検索・比較（カナダ）
 - [SentiSense](https://sentisense.ai/)｜米国株・ETFの株価・センチメント調査
 - [Spill: Singapore Deals](https://spill.sg/)｜シンガポールのセール・お得情報
+- [Starbucks](https://www.starbucks.com/)｜商品のおすすめ、ピックアップ注文、スターバックスカードへのチャージ（米国）
 - [StayVisible](https://www.stayvisible.io/)｜コスタリカ・サマラのバケーションレンタル検索
 - [Sweetgreen](https://www.sweetgreen.com/menu/)｜米国のサラダ店の注文
 - [Tern Australian Visa Info](https://ternvisa.com/)｜豪州ビザの処理期間・費用・政策更新
@@ -54,7 +56,7 @@
 </details>
 
 <details>
-<summary>旅行（34件）</summary>
+<summary>旅行（35件）</summary>
 
 - [2LNR](https://2lnr.com/)｜航空券のアップグレード空席や特典航空券の空きを探す
 - [Agoda](https://www.agoda.com/en-in/flights/world.html)｜宿泊施設・航空券・現地体験の検索
@@ -73,6 +75,7 @@
 - [JustPark](https://www.justpark.com/how-it-works)｜駐車場の検索（英国）
 - [Kavak](https://www.kavak.com/mx)｜中古車の検索
 - [Klook](https://www.klook.com/)｜観光・テーマパークのチケット、ツアー、鉄道パス、eSIM、ホテルの検索・予約
+- [Myrealtrip](https://www.myrealtrip.com/)｜航空券・宿泊・ツアー・アクティビティの検索（韓国）
 - [Ozvermont Southern Vermont Stays](https://www.southernvermontstays.com/)｜バーモント南部の宿泊検索・予約（米国）
 - Places Search｜施設・店舗の検索
 - [Radisson Hotel Group](https://www.radissonhotels.com/)｜ラディソンホテルの検索・料金・予約リンク
@@ -168,7 +171,6 @@
 - [Deglaze](https://www.deglaze.app/)｜レシピ・献立・買い物リストの管理
 - [Dinner Button](https://dinnerbutton.com/)｜レシピ・献立・買い物リストを連動させた夕食計画
 - [DoorDash](https://www.doordash.com/)｜レストランのメニュー閲覧・注文・追跡（米国）
-- [DoorDash Reservations](https://www.doordash.com/)｜予約可能なDoorDash加盟レストランの検索（米国、予約にはアカウント接続が必要）
 - [Energy Drink Ratings](https://energydrinkratings.com/)｜エナジードリンクの成分・口コミ検索と比較
 - [Gopuff](https://www.gopuff.com)｜食料品・日用品のデリバリー
 - [Grubhub](https://www.grubhub.com/)｜レストラン・メニューの検索と注文・追跡（米国）
@@ -182,6 +184,7 @@
 - [Peristyle Grocery Cart](https://peristyle.io/)｜レシピ・献立から食料品カートを作成
 - [Pixmoto Recipe Videos](https://play.pixmoto.com/)｜レシピ動画と料理のヒント
 - [Rappi](https://www.rappi.com/)｜フードデリバリー（メキシコ）
+- [Starbucks](https://www.starbucks.com/)｜商品のおすすめ、ピックアップ注文、スターバックスカードへのチャージ（米国）
 - [Sweetgreen](https://www.sweetgreen.com/menu/)｜米国のサラダ店の注文
 - [The Meal Plan Vault](https://www.mealplanvault.com/)｜レシピ・献立・パントリー・買い物リストの連動管理
 
@@ -313,7 +316,7 @@
 </details>
 
 <details>
-<summary>営業（12件）</summary>
+<summary>営業（13件）</summary>
 
 - [Arketa](https://www.arketa.com/features)｜スタジオ経営の質問応答・売上・KPI・顧客管理
 - [Close](https://close.com/overview-g2)｜営業パイプライン・リード・商談管理
@@ -326,6 +329,7 @@
 - [Omakase](https://www.omakasebiz.jp/)｜日本の企業データと名刺管理
 - [Onsa](https://onsa.ai/)｜見込み客開拓とアウトリーチの分析
 - [RoyalBook](https://www.royalbookapp.com/)｜理容師の予約・顧客・売上・レビュー管理
+- [Salesforce](https://www.salesforce.com/)｜CRMデータへの質問と操作（商談・活動の確認など）
 - [Xevol](https://xevol.com/)｜企業・連絡先・商談の検索と管理
 
 </details>
@@ -576,6 +580,19 @@
 </details>
 
 <details>
+<summary>決済（7件）</summary>
+
+- [Kaizer](https://kaizer.app/)｜パーソナルトレーナー向けの顧客・ルーティン・決済管理
+- [KakaoPay](https://www.kakaopay.com/)｜対応チェックアウトでKakaoPayアカウントによる支払い（韓国）
+- [Link](https://link.com/)｜登録済みのカードでの支払い
+- [PayPal](https://www.paypal.com/jp/webapps/mpp/home)｜PayPalでの支払い
+- [Pool](https://poolmoney.com/for/investments)｜残高・プール・デビットカードの管理
+- [Shop Pay](https://www.shopify.com/shop-pay)｜Shop Payでの支払い
+- [Stripe](https://stripe.com/en-jp/payments)｜事業者向け決済サービスの管理
+
+</details>
+
+<details>
 <summary>音声（6件）</summary>
 
 - [Apple Music](https://www.apple.com/lae/apple-music/)｜聴取履歴・ライブラリ・再生
@@ -596,17 +613,5 @@
 - [Ilu Rennik](https://www.ilurennik.com/product)｜保険・書類など人生の重要情報を保管する個人金庫
 - [IOConnex Document Converter](https://ioconnex.dev/)｜Webページ・PDF・画像・表計算のテキスト抽出と変換
 - [Litehost](https://litehost.io/)｜HTMLやPDFを共有リンクとして公開
-
-</details>
-
-<details>
-<summary>決済（6件）</summary>
-
-- [Kaizer](https://kaizer.app/)｜パーソナルトレーナー向けの顧客・ルーティン・決済管理
-- [Link](https://link.com/)｜登録済みのカードでの支払い
-- [PayPal](https://www.paypal.com/jp/webapps/mpp/home)｜PayPalでの支払い
-- [Pool](https://poolmoney.com/for/investments)｜残高・プール・デビットカードの管理
-- [Shop Pay](https://www.shopify.com/shop-pay)｜Shop Payでの支払い
-- [Stripe](https://stripe.com/en-jp/payments)｜事業者向け決済サービスの管理
 
 </details>

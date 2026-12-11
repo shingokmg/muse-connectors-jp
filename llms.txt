@@ -1,6 +1,6 @@
 # Muse コネクタ一覧（非公式・観測記録）
 
-> AIエージェント「Muse」で接続できるコネクタの非公式一覧。2026年11月26日時点で339件を掲載。Meta公式ではなく、表示はアカウント・地域で異なる場合がある。カテゴリは設けず、アルファベット順の一覧にタグを複数付与して整理している。
+> AIエージェント「Muse」で接続できるコネクタの非公式一覧。2026年11月26日時点で342件を掲載。Meta公式ではなく、表示はアカウント・地域で異なる場合がある。カテゴリは設けず、アルファベット順の一覧にタグを複数付与して整理している。
 
 ## Files
 
@@ -11,7 +11,7 @@
 
 ## Tags
 
-海外 (45), 旅行 (34), ショッピング (34), SNS (21), 食品 (21), マーケティング (20), 健康 (20), お金 (20), タスク管理 (19), 開発 (16), 営業 (12), メール (12), 調査 (12), 住まい (12), デザイン (11), イベント (11), 動画 (11), 配送 (10), 投資 (9), 学習 (9), メモ (9), データ管理 (8), 自動化 (7), メッセージ (7), 予定 (7), 会議 (7), 文書 (7), 音声 (6), ファイル (6), 決済 (6)
+海外 (47), 旅行 (35), ショッピング (34), SNS (21), 食品 (21), マーケティング (20), 健康 (20), お金 (20), タスク管理 (19), 開発 (16), 営業 (13), メール (12), 調査 (12), 住まい (12), デザイン (11), イベント (11), 動画 (11), 配送 (10), 投資 (9), 学習 (9), メモ (9), データ管理 (8), 自動化 (7), メッセージ (7), 予定 (7), 会議 (7), 文書 (7), 決済 (7), 音声 (6), ファイル (6)
 
 ## Connectors
 
@@ -87,7 +87,6 @@
 - DMI Tools｜ダイヤモンドコアビットの検索・見積・発注｜タグ: ショッピング｜初回確認: 2026-12-09｜URL: https://dmitools.com/
 - DNS Doctor｜ドメインのDNS・メール設定の診断｜タグ: 開発｜初回確認: 2026-11-26｜URL: https://dnsdoctor.dev/new-website
 - DoorDash｜レストランのメニュー閲覧・注文・追跡（米国）｜タグ: 食品, 配送, 海外｜地域: 米国｜初回確認: 2026-12-05｜URL: https://www.doordash.com/
-- DoorDash Reservations｜予約可能なDoorDash加盟レストランの検索（米国、予約にはアカウント接続が必要）｜タグ: 食品, 海外｜地域: 米国｜初回確認: 2026-12-10｜URL: https://www.doordash.com/
 - Dream Render｜商品写真やアイデアから複数シーンの動画広告・SNS動画を作成｜タグ: 動画, マーケティング｜初回確認: 2026-11-24｜URL: https://dreamrender.com/faq
 - Dropbox｜ファイル共有｜タグ: ファイル｜初回確認: 2026-11-15｜URL: https://www.dropbox.com
 - Duffel｜航空券の予約・キャンセル｜タグ: 旅行｜初回確認: 2026-11-15｜URL: https://www.duffel.com
@@ -171,6 +170,7 @@
 - Jellypod｜ポッドキャスト・動画の生成と公開管理｜タグ: 音声｜初回確認: 2026-11-18｜URL: https://www.jellypod.com/
 - JustPark｜駐車場の検索（英国）｜タグ: 旅行, 海外｜地域: 英国｜初回確認: 2026-11-15｜URL: https://www.justpark.com/how-it-works
 - Kaizer｜パーソナルトレーナー向けの顧客・ルーティン・決済管理｜タグ: 健康, 決済｜初回確認: 2026-12-09｜URL: https://kaizer.app/
+- KakaoPay｜対応チェックアウトでKakaoPayアカウントによる支払い（韓国）｜タグ: 決済, 海外｜地域: 韓国｜初回確認: 2026-12-11｜URL: https://www.kakaopay.com/
 - Kavak｜中古車の検索｜タグ: 旅行, ショッピング｜初回確認: 2026-11-15｜URL: https://www.kavak.com/mx
 - Keywordise｜求人検索と応募・設定管理｜タグ: タスク管理｜初回確認: 2026-12-09｜URL: https://keywordise.com/
 - Klaviyo｜メール・SMSマーケティング｜タグ: マーケティング, メール｜初回確認: 2026-11-15｜URL: https://www.klaviyo.com/
@@ -203,6 +203,7 @@
 - MoveMate｜筋トレの記録・メニュー管理｜タグ: 健康｜初回確認: 2026-11-18｜URL: https://movemate.app/ai
 - Muse Mail｜Muse専用のメール｜タグ: メール｜初回確認: 2026-11-15｜URL: https://www.meta.com/help/superintelligence/1149305437517250/
 - MYPROTEIN｜サプリメント・スポーツ用品｜タグ: ショッピング｜初回確認: 2026-11-15｜URL: https://www.myprotein.jp/
+- Myrealtrip｜航空券・宿泊・ツアー・アクティビティの検索（韓国）｜タグ: 旅行, 海外｜地域: 韓国｜初回確認: 2026-12-11｜URL: https://www.myrealtrip.com/
 - NetworkOS｜人脈グラフの検索・再会リマインド・紹介文の下書き｜タグ: 営業｜初回確認: 2026-12-09｜URL: https://www.thenetworkos.com/
 - Nikky (日記習慣)｜日記と名言の記録・振り返り・整理｜タグ: メモ｜初回確認: 2026-12-09
 - Notion｜メモ・データベース管理｜タグ: メモ, データ管理｜初回確認: 2026-11-15｜URL: https://www.notion.com/en-gb/product/wikis
@@ -260,6 +261,7 @@
 - Runway｜動画・画像の生成｜タグ: 動画, デザイン｜初回確認: 2026-11-15｜URL: https://runway.com/
 - Ryanair｜最安運賃・路線の検索と予約リンク｜タグ: 旅行｜初回確認: 2026-11-18｜URL: https://www.ryanair.com/
 - Ryze AI｜広告費・マーケティングの分析・管理｜タグ: マーケティング｜初回確認: 2026-11-26｜URL: https://www.get-ryze.ai/about
+- Salesforce｜CRMデータへの質問と操作（商談・活動の確認など）｜タグ: 営業｜初回確認: 2026-12-11｜URL: https://www.salesforce.com/
 - SalonRenter for Muse｜美容・理容向けサロン物件の検索と見学依頼｜タグ: 住まい｜初回確認: 2026-12-09｜URL: https://salonrenter.com/
 - SecondPage｜会話からWebページ・スライドを作成・共有｜タグ: 開発｜初回確認: 2026-11-26｜URL: https://secondpage.cc/
 - Seller Profit Doctor｜Etsy・Shopify・Amazonセラー向けの利益診断・管理｜タグ: お金｜初回確認: 2026-12-09｜URL: https://sellerprofitdoctor.com/
@@ -288,6 +290,7 @@
 - Spill: Singapore Deals｜シンガポールのセール・お得情報｜タグ: ショッピング, 海外｜地域: 東南アジア｜初回確認: 2026-12-09｜URL: https://spill.sg/
 - Spotify｜音楽・ポッドキャストの再生｜タグ: 音声｜初回確認: 2026-11-15｜URL: https://www.spotify.com/
 - Spreeflo｜マーケティング・CRMデータの分析・管理｜タグ: マーケティング｜初回確認: 2026-11-26｜URL: https://spreeflo.com/
+- Starbucks｜商品のおすすめ、ピックアップ注文、スターバックスカードへのチャージ（米国）｜タグ: 食品, 海外｜地域: 米国｜初回確認: 2026-12-11｜URL: https://www.starbucks.com/
 - StayThere｜バケーションレンタルの直接予約・見積もり｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://staythere.ai/
 - StayVisible｜コスタリカ・サマラのバケーションレンタル検索｜タグ: 旅行, 海外｜地域: 中南米｜初回確認: 2026-12-09｜URL: https://www.stayvisible.io/
 - StockLens｜企業のスコアと分析｜タグ: 投資｜初回確認: 2026-12-09｜URL: https://stocklens.com/
