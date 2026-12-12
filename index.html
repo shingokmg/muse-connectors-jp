@@ -108,6 +108,10 @@
   :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 @media (max-width: 640px) {
     body { margin: 12px; }
+    .head-row { flex-direction: column; gap: 4px; }
+    .head-btns { margin-top: 2px; }
+    .head-btns .star-btn, .head-btns #lang-toggle { margin-top: 0; }
+    .fresh { border-radius: 16px; padding: 6px 14px; }
     h1 { font-size: 1.35em; margin: 4px 0 6px; }
     .note p { margin: 6px 0; }
     .fresh { margin: 6px 0 10px; }
@@ -249,7 +253,7 @@ var STR = {
   en: {
     title: "Meta Muse Connectors List (Unofficial Observation Log)",
     h1: "Muse Connectors List (Unofficial Observation Log)",
-    freshLabel: "Listed:", freshUnit: "connectors / Last checked:", freshSep: " / ", freshHistory: "View update history",
+    freshLabel: "Listed:", freshUnit: "connectors / Last checked: ", freshSep: " / ", freshHistory: "View update history",
     noteP: 'An <strong>unofficial observation log</strong> of connectors shown in Meta\'s AI agent Muse, recorded daily from one user\'s account in Japan. Listing means the connector was seen in the catalog; it does not guarantee that it connects, works, or is available in Japan. Star or Watch the GitHub repo to follow daily updates.',
     noteSummary: "About this list (please read)",
     noteUl: "<li>No categories: everything is alphabetical, organized with tags. Selecting multiple tags narrows the list (AND)</li><li>Not affiliated with Meta or with any of the listed services</li><li>What you see may differ by account, region, and app version</li><li>Descriptions are short summaries written by the maintainer, not copies of official descriptions</li><li>Connectors judged to be test-only are not listed</li>",
@@ -262,7 +266,7 @@ var STR = {
     empty: "No connectors match. Try fewer tags or a different search.",
     error: 'Could not load the data. Please reload the page. If it persists, use the <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md">GitHub version</a>.',
     footerP: 'A personal observation log, with no affiliation or sponsorship from Meta or the listed services. Service names and trademarks belong to their respective owners. For corrections or listing concerns, contact via <a href="https://github.com/shingokmg/muse-connectors-jp/issues">GitHub Issues</a>.',
-    footerMetaPre: "Last checked:", footerMetaMid: " / Listed:", footerMetaUnit: "connectors",
+    footerMetaPre: "Last checked: ", footerMetaMid: " / Listed:", footerMetaUnit: "connectors",
     footerData: 'Data is updated daily in <a href="connectors.json">connectors.json</a> and reflected here automatically.',
     footerLinks: 'Human-readable list: <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md">README</a>; by tag: <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/TAGS.md">TAGS.md</a>; for AI agents: <a href="llms.txt">llms.txt</a>. Source and history: <a href="https://github.com/shingokmg/muse-connectors-jp">GitHub repository</a>. Subscribe to updates via <a href="feed.xml">RSS</a>. Analytics by Cloudflare Web Analytics (no cookies).',
     chartCap: 'Listed connectors over time (by first-confirmed date). Hover a point for the date and count. Subscribe via <a href="feed.xml">RSS</a>.',
