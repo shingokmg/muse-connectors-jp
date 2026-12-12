@@ -6,6 +6,7 @@
 <title>Meta Muse コネクタ一覧・外部サービス連携（非公式・観測記録）</title>
 <meta name="description" content="Meta「Muse」のコネクタをアルファベット順に一覧化した非公式の観測記録。タグによるAND絞り込みや検索に対応し、日次更新で最新状況を自動反映します。">
 <link rel="canonical" href="https://shingokmg.github.io/muse-connectors-jp/">
+<link rel="alternate" type="application/rss+xml" title="Muse コネクタ一覧 更新履歴" href="feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://shingokmg.github.io/muse-connectors-jp/">
 <meta property="og:site_name" content="Muse コネクタ一覧（非公式）">
@@ -79,6 +80,9 @@
   #list .meta { font-size: 0.85em; color: var(--muted2); margin-top: 2px; }
   #list .mini { display: inline-block; border: 1px solid var(--border-strong); background: var(--bg); border-radius: 999px; padding: 3px 10px; margin-right: 4px; font-size: 0.85em; color: var(--muted); cursor: pointer; font-family: inherit; min-height: 24px; }
   #list .mini.on { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+  #chart { margin: 6px 0 2px; }
+  #chart svg { width: 100%; height: auto; display: block; }
+  #chart .cap { font-size: 0.8em; color: var(--muted2); margin-top: 2px; }
   #recent { border: 1px solid var(--badge-border); background: var(--badge-bg); border-radius: 8px; padding: 10px 14px; margin: 10px 0 12px; font-size: 0.95em; }
   #recent .r-title { font-weight: bold; color: var(--badge-fg); }
   #recent a { color: var(--link); }
@@ -113,6 +117,7 @@
 <a class="star-btn" href="https://github.com/shingokmg/muse-connectors-jp" target="_blank" rel="noopener noreferrer">★ Star on GitHub</a>
 </div>
 <p class="fresh">掲載 <span id="total-badge">—</span> 件／最終確認日：<span id="checked-badge">—</span>／<a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md#更新履歴">更新履歴を見る</a></p>
+<div id="chart" hidden role="img" aria-label="掲載件数の推移グラフ"></div>
 <section id="recent" hidden aria-label="直近7日の新規確認"></section>
 <div class="note">
   <p>MetaのAIエージェント「Muse」に表示されたコネクタを、日本の1ユーザーの環境で毎日記録した、非公式の観測記録です。<strong>掲載はカタログへの表示を確認したものであり、接続・動作・日本での利用可否を保証するものではありません。</strong>日次更新を追う場合は GitHub の Star / Watch をどうぞ。</p>
@@ -186,6 +191,34 @@ var TAG_FOLD_LIMIT = 12;
 var lastChecked = "";
 var listEl, tagsEl, countEl, searchEl, emptyEl, errorEl, sortEl, exEl;
 
+function renderChart(history) {
+  var el = document.getElementById("chart");
+  if (!el || !history || history.length < 2) return;
+  var W = 640, H = 110, padL = 34, padR = 8, padT = 10, padB = 18;
+  var t0 = new Date(history[0].date).getTime();
+  var t1 = new Date(history[history.length - 1].date).getTime();
+  var max = Math.max.apply(null, history.map(function (h) { return h.count; }));
+  var ymax = Math.ceil(max * 1.08 / 50) * 50;
+  function x(d) { return padL + (W - padL - padR) * (new Date(d).getTime() - t0) / Math.max(1, t1 - t0); }
+  function y(c) { return padT + (H - padT - padB) * (1 - c / ymax); }
+  var pts = history.map(function (h) { return x(h.date).toFixed(1) + "," + y(h.count).toFixed(1); }).join(" ");
+  var dots = history.map(function (h) {
+    return '<circle cx="' + x(h.date).toFixed(1) + '" cy="' + y(h.count).toFixed(1) + '" r="2.6" fill="var(--link)"><title>'
+      + escapeHtml(h.date) + ": " + h.count + "件（+" + h.added.length + "）</title></circle>";
+  }).join("");
+  var first = history[0], last = history[history.length - 1];
+  el.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" aria-hidden="true">'
+    + '<line x1="' + padL + '" y1="' + y(0) + '" x2="' + (W - padR) + '" y2="' + y(0) + '" stroke="var(--border-strong)" stroke-width="1"/>'
+    + '<polyline points="' + pts + '" fill="none" stroke="var(--link)" stroke-width="2" stroke-linejoin="round"/>'
+    + dots
+    + '<text x="' + (padL - 4) + '" y="' + (y(ymax) + 4) + '" font-size="10" fill="var(--muted2)" text-anchor="end">' + ymax + "</text>"
+    + '<text x="' + (padL - 4) + '" y="' + (y(0) + 4) + '" font-size="10" fill="var(--muted2)" text-anchor="end">0</text>'
+    + '<text x="' + x(first.date) + '" y="' + (H - 4) + '" font-size="10" fill="var(--muted2)">' + escapeHtml(first.date.slice(5).replace("-", "/")) + " " + first.count + "件</text>"
+    + '<text x="' + x(last.date) + '" y="' + (H - 4) + '" font-size="10" fill="var(--muted2)" text-anchor="end">' + escapeHtml(last.date.slice(5).replace("-", "/")) + " " + last.count + "件</text>"
+    + "</svg>"
+    + '<div class="cap">掲載件数の推移（初回確認日ベース）。点にカーソルを合わせると日付と件数が表示されます。更新は <a href="feed.xml">RSS</a> でも購読できます。</div>';
+  el.hidden = false;
+}
 function renderRecent() {
   var sec = document.getElementById("recent");
   if (!sec) return;
@@ -282,6 +315,7 @@ function init() {
     document.getElementById("total").textContent = items.length;
     document.getElementById("checked-badge").textContent = data.meta && data.meta.last_checked ? data.meta.last_checked : "—";
     document.getElementById("total-badge").textContent = items.length;
+    renderChart(data.meta && data.meta.history);
     tagCounts(items).forEach(function (tc, idx) {
       var btn = document.createElement("button");
       btn.type = "button";
