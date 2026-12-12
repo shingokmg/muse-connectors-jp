@@ -93,6 +93,8 @@
   #recent .r-title { font-weight: bold; color: var(--badge-fg); }
   #recent a { color: var(--link); }
   #recent .r-note { font-size: 0.85em; color: var(--muted2); }
+  #recent .share-btn { display: inline-block; margin-top: 6px; border: 1px solid var(--border-strong); border-radius: 999px; padding: 3px 12px; font-size: 0.85em; font-weight: bold; color: var(--fg); text-decoration: none; background: var(--bg); }
+  #recent .share-btn:hover { background: var(--hover); }
   #list .mini:hover { background: var(--hover); }
   #empty { color: var(--muted2); padding: 24px 0; }
   #error { color: var(--error); }
@@ -229,6 +231,9 @@ var STR = {
     chartUnit: "件", chartAria: "掲載件数の推移グラフ",
     recentTitle: function (n) { return "直近7日の新規確認（" + n + "件）"; },
     recentNote: "最終確認日を基準とした観測記録です。公式の提供開始日とは異なります。",
+    share: "Xでシェア",
+    shareText: function (names, n, total) { return "Museのコネクタ、直近7日で" + n + "件の新規確認（" + names + "）。全" + total + "件の一覧はこちら"; },
+    shareUrl: "https://shingokmg.github.io/muse-connectors-jp/",
     recentAria: "直近7日の新規確認",
     count: function (total, shown, sel, ex) { return "全" + total + "件中 " + shown + "件" + (sel.length ? "（タグ：" + sel.map(tagLabel).join("・") + "）" : "") + (ex ? "（海外市場向けを除く）" : ""); },
     badge: "NEW", seen: "初回確認：",
@@ -257,6 +262,9 @@ var STR = {
     chartUnit: "", chartAria: "Chart of listed connectors over time",
     recentTitle: function (n) { return "Newly confirmed in the last 7 days (" + n + ")"; },
     recentNote: "Based on the last-checked date. This is an observation log, not official launch dates.",
+    share: "Share on X",
+    shareText: function (names, n, total) { return "New Muse connectors confirmed in the last 7 days (" + n + "): " + names + ". Full catalog of " + total + ":"; },
+    shareUrl: "https://shingokmg.github.io/muse-connectors-jp/en/",
     recentAria: "Newly confirmed in the last 7 days",
     count: function (total, shown, sel, ex) { return "Showing " + shown + " of " + total + (sel.length ? " (tags: " + sel.map(tagLabel).join(", ") + ")" : "") + (ex ? " (excluding overseas-market)" : ""); },
     badge: "NEW", seen: "First seen: ",
@@ -338,7 +346,13 @@ function renderRecent() {
     + news.map(function (it) {
         return it.url ? '<a href="' + escapeHtml(it.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(it.name) + " ↗</a>" : escapeHtml(it.name);
       }).join("、")
-    + '<br><span class="r-note">' + STR[lang].recentNote + "</span>";
+    + '<br><span class="r-note">' + STR[lang].recentNote + "</span>"
+    + '<br><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/post?text='
+    + encodeURIComponent(STR[lang].shareText(
+        news.slice(0, 3).map(function (it) { return it.name; }).join(lang === "en" ? ", " : "、")
+          + (news.length > 3 ? (lang === "en" ? ", and " + (news.length - 3) + " more" : "、他" + (news.length - 3) + "件") : ""),
+        news.length, items.length))
+    + "&url=" + encodeURIComponent(STR[lang].shareUrl) + '">' + STR[lang].share + "</a>";
   sec.hidden = false;
 }
 function render() {
