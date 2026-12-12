@@ -3,7 +3,7 @@
 タグ名をクリックすると、そのタグのコネクタが開きます。全件のアルファベット順一覧は [README.md](README.md)、機械可読データは [connectors.json](connectors.json) にあります。
 
 <details>
-<summary>海外（47件）</summary>
+<summary>海外（48件）</summary>
 
 - [$Distill Markets](https://www.distillmarkets.com/)｜米国のSEC提出書類・企業財務・株主データを調べる
 - [Akechi](https://akechi.net/)｜日本食などのカタログから買い物、米国配送の見積もりと決済
@@ -42,6 +42,7 @@
 - [Rappi](https://www.rappi.com/)｜フードデリバリー（メキシコ）
 - [RentRadar](https://rentradar.ai/)｜賃貸物件の検索・比較（カナダ）
 - [SentiSense](https://sentisense.ai/)｜米国株・ETFの株価・センチメント調査
+- [Shopee](https://shopee.com/)｜商品検索・出品確認・注文価格の見積もりができるEC（東南アジア）
 - [Spill: Singapore Deals](https://spill.sg/)｜シンガポールのセール・お得情報
 - [Starbucks](https://www.starbucks.com/)｜商品のおすすめ、ピックアップ注文、スターバックスカードへのチャージ（米国）
 - [StayVisible](https://www.stayvisible.io/)｜コスタリカ・サマラのバケーションレンタル検索
@@ -97,7 +98,7 @@
 </details>
 
 <details>
-<summary>ショッピング（34件）</summary>
+<summary>ショッピング（35件）</summary>
 
 - [Akechi](https://akechi.net/)｜日本食などのカタログから買い物、米国配送の見積もりと決済
 - [Argos](https://www.argos.co.uk/features/about)｜英国の通販・在庫確認
@@ -124,6 +125,7 @@
 - [Relay](https://askrelay.io/)｜ライブコマース横断の商品検索・比較
 - [Shelvio](https://shelvio.ai/)｜リセール出品の管理・eBay連携
 - [ShopBack](https://www.shopback.co.jp/en)｜キャッシュバック
+- [Shopee](https://shopee.com/)｜商品検索・出品確認・注文価格の見積もりができるEC（東南アジア）
 - [Shopify](https://www.shopify.com/)｜オンラインストアの運営
 - Shopping search｜Metaの商品カタログ検索
 - [ShopsBuilder](https://shopsbuilder.app/)｜オンラインストアの開設・運営管理
