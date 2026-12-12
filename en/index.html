@@ -86,7 +86,9 @@
   #list .meta { font-size: 0.85em; color: var(--muted2); margin-top: 2px; }
   #list .mini { display: inline-block; border: 1px solid var(--border-strong); background: var(--bg); border-radius: 999px; padding: 3px 10px; margin-right: 4px; font-size: 0.85em; color: var(--muted); cursor: pointer; font-family: inherit; min-height: 24px; }
   #list .mini.on { background: var(--fg); color: var(--bg); border-color: var(--fg); }
-  #chart { margin: 6px 0 2px; min-height: 168px; }
+  #chart { margin: 6px 0 2px; min-height: 168px; position: relative; }
+  #chart .chart-tip { position: absolute; pointer-events: none; background: var(--fg); color: var(--bg); padding: 2px 8px; border-radius: 6px; font-size: 0.8em; white-space: nowrap; transform: translate(-50%, -150%); z-index: 5; }
+  #chart circle.hit { cursor: pointer; }
   #chart svg { width: 100%; height: auto; display: block; }
   #chart .cap { font-size: 0.8em; color: var(--muted2); margin-top: 2px; }
   #recent { border: 1px solid var(--badge-border); background: var(--badge-bg); border-radius: 8px; padding: 10px 14px; margin: 10px 0 12px; font-size: 0.95em; }
@@ -320,8 +322,9 @@ function renderChart(history) {
   function y(c) { return padT + (H - padT - padB) * (1 - c / ymax); }
   var pts = history.map(function (h) { return x(h.date).toFixed(1) + "," + y(h.count).toFixed(1); }).join(" ");
   var dots = history.map(function (h) {
-    return '<circle cx="' + x(h.date).toFixed(1) + '" cy="' + y(h.count).toFixed(1) + '" r="2.6" fill="var(--link)"><title>'
-      + escapeHtml(h.date) + ": " + h.count + (lang === "en" ? "" : "件") + " (+" + h.added.length + ")</title></circle>";
+    var label = h.date + ": " + h.count + (lang === "en" ? "" : "件") + " (+" + h.added.length + ")";
+    return '<circle cx="' + x(h.date).toFixed(1) + '" cy="' + y(h.count).toFixed(1) + '" r="2.6" fill="var(--link)"></circle>'
+      + '<circle class="hit" cx="' + x(h.date).toFixed(1) + '" cy="' + y(h.count).toFixed(1) + '" r="14" fill="transparent" data-label="' + escapeHtml(label) + '"><title>' + escapeHtml(label) + "</title></circle>";
   }).join("");
   var first = history[0], last = history[history.length - 1];
   el.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" aria-hidden="true">'
@@ -333,8 +336,24 @@ function renderChart(history) {
     + '<text x="' + x(first.date) + '" y="' + (H - 4) + '" font-size="10" fill="var(--muted2)">' + escapeHtml(first.date.slice(5).replace("-", "/")) + " " + first.count + STR[lang].chartUnit + "</text>"
     + '<text x="' + x(last.date) + '" y="' + (H - 4) + '" font-size="10" fill="var(--muted2)" text-anchor="end">' + escapeHtml(last.date.slice(5).replace("-", "/")) + " " + last.count + STR[lang].chartUnit + "</text>"
     + "</svg>"
-    + '<div class="cap">' + STR[lang].chartCap + "</div>";
+    + '<div class="cap">' + STR[lang].chartCap + "</div>"
+    + '<div class="chart-tip" hidden></div>';
   el.hidden = false;
+  var tip = el.querySelector(".chart-tip");
+  el.querySelectorAll("circle.hit").forEach(function (c) {
+    function show(ev) {
+      var r = el.getBoundingClientRect();
+      var pt = ev.touches && ev.touches[0] ? ev.touches[0] : ev;
+      tip.textContent = c.getAttribute("data-label");
+      tip.style.left = (pt.clientX - r.left) + "px";
+      tip.style.top = (pt.clientY - r.top) + "px";
+      tip.hidden = false;
+    }
+    c.addEventListener("mouseenter", show);
+    c.addEventListener("mousemove", show);
+    c.addEventListener("mouseleave", function () { tip.hidden = true; });
+    c.addEventListener("touchstart", show, { passive: true });
+  });
 }
 function renderRecent() {
   var sec = document.getElementById("recent");
