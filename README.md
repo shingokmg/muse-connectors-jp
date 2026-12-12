@@ -16,6 +16,45 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 
 機械可読データは [connectors.json](connectors.json) にあります。AI向けのテキスト版は [llms.txt](llms.txt)、タグから探す場合は [TAGS.md](TAGS.md) にあります。
 
+日次更新を追う場合は、このリポジトリへの Star / Watch をどうぞ。
+
+## データの使い方
+
+connectors.json はそのまま取得して使えます（CC0）。各コネクタは `id` / `name` / `description_ja` / `tags` / `url` / `first_seen`（初回確認日）/ `regions`（対象地域、該当する場合のみ）を持ちます。
+
+```bash
+curl -s https://shingokmg.github.io/muse-connectors-jp/connectors.json | head -c 500
+```
+
+```python
+import json, urllib.request
+data = json.load(urllib.request.urlopen("https://shingokmg.github.io/muse-connectors-jp/connectors.json"))
+print(data["meta"]["last_checked"], len(data["connectors"]))
+new = [c for c in data["connectors"] if c["first_seen"] == data["meta"]["last_checked"]]
+print("最新確認日に追加:", [c["name"] for c in new])
+```
+
+AIエージェント向けには [llms.txt](llms.txt)（プレーンテキスト版）もあります。
+
+### 引用について
+
+記事・動画・レポートで件数や追加日を引用する場合は、出典としてこのリポジトリへのリンクを添えていただけると助かります。例：
+
+> 出典：Muse コネクタ一覧（非公式・観測記録）https://github.com/shingokmg/muse-connectors-jp （343件）
+
+> Source: Muse Connectors Catalog (unofficial, daily observation) https://github.com/shingokmg/muse-connectors-jp (343 connectors)
+
+## English summary
+
+An unofficial, daily-updated catalog of the connectors shown in Meta's Muse app, recorded from a single user account in Japan since November 15, 2026. Meta does not publish a complete public list, so this repository tracks what actually appears in the in-app directory, day by day, including when each connector was first seen.
+
+- Not affiliated with Meta or any listed service. A listing means the connector was seen in the catalog from Japan; it does not guarantee that the service works in Japan or anywhere else, and availability may differ by account, region, and app version.
+- Descriptions are short original summaries in Japanese, not reproductions of official text. Test-only connectors are excluded.
+- Data files: [connectors.json](connectors.json) (machine-readable; fields: `id`, `name`, `description_ja`, `tags`, `url`, `first_seen`, `regions`), [llms.txt](llms.txt) (plain text for AI agents), [TAGS.md](TAGS.md) (grouped by tag). A searchable page is at https://shingokmg.github.io/muse-connectors-jp/
+- License: CC0 1.0 for the data and text in this repository. Service names and trademarks belong to their owners.
+- Corrections and takedown requests: please open a [GitHub Issue](https://github.com/shingokmg/muse-connectors-jp/issues).
+- If this catalog is useful, a GitHub Star or Watch helps others find it and signals that the daily tracking is worth continuing.
+
 ## 更新履歴
 
 | 日付 | 掲載件数 | 追加されたコネクタ |

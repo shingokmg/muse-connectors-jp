@@ -41,6 +41,9 @@
   }
   body { font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", sans-serif; max-width: 860px; margin: 0 auto; padding: 24px 16px 64px; line-height: 1.6; color: var(--fg); background: var(--bg); }
   h1 { font-size: 1.4em; margin-bottom: 4px; }
+  .head-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .star-btn { flex: none; margin-top: 8px; border: 1px solid var(--border-strong); border-radius: 8px; padding: 6px 12px; color: var(--fg); text-decoration: none; font-size: 0.9em; font-weight: bold; background: var(--bg); white-space: nowrap; }
+  .star-btn:hover { background: var(--hover); }
   .fresh { display: inline-block; background: var(--badge-bg); color: var(--badge-fg); border: 1px solid var(--badge-border); border-radius: 999px; padding: 2px 12px; font-size: 0.9em; margin: 4px 0 8px; }
   .note { font-size: 0.9em; color: var(--muted); }
   .note ul { margin: 4px 0 0; padding-left: 1.2em; }
@@ -76,7 +79,7 @@
   #list .meta { font-size: 0.85em; color: var(--muted2); margin-top: 2px; }
   #list .mini { display: inline-block; border: 1px solid var(--border-strong); background: var(--bg); border-radius: 999px; padding: 3px 10px; margin-right: 4px; font-size: 0.85em; color: var(--muted); cursor: pointer; font-family: inherit; min-height: 24px; }
   #list .mini.on { background: var(--fg); color: var(--bg); border-color: var(--fg); }
-  #recent { border: 1px solid var(--badge-border); background: var(--badge-bg); border-radius: 8px; padding: 10px 14px; margin: 14px 0 4px; font-size: 0.95em; }
+  #recent { border: 1px solid var(--badge-border); background: var(--badge-bg); border-radius: 8px; padding: 10px 14px; margin: 10px 0 12px; font-size: 0.95em; }
   #recent .r-title { font-weight: bold; color: var(--badge-fg); }
   #recent a { color: var(--link); }
   #recent .r-note { font-size: 0.85em; color: var(--muted2); }
@@ -105,14 +108,18 @@
 </head>
 <body>
 <header>
+<div class="head-row">
 <h1>Muse コネクタ一覧（非公式・観測記録）</h1>
+<a class="star-btn" href="https://github.com/shingokmg/muse-connectors-jp" target="_blank" rel="noopener noreferrer">★ Star on GitHub</a>
+</div>
 <p class="fresh">掲載 <span id="total-badge">—</span> 件／最終確認日：<span id="checked-badge">—</span>／<a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md#更新履歴">更新履歴を見る</a></p>
+<section id="recent" hidden aria-label="直近7日の新規確認"></section>
 <div class="note">
-  <p>MetaのAIエージェント「Muse」に表示されたコネクタを、日本の1ユーザーの環境で継続的に記録した、非公式の観測記録です。<strong>掲載はカタログへの表示を確認したものであり、接続・動作・日本での利用可否を保証するものではありません。</strong></p>
-  <p>カテゴリは設けず、全件をアルファベット順に並べ、タグで整理しています。タグは複数選ぶと絞り込み（AND）になります。</p>
+  <p>MetaのAIエージェント「Muse」に表示されたコネクタを、日本の1ユーザーの環境で毎日記録した、非公式の観測記録です。<strong>掲載はカタログへの表示を確認したものであり、接続・動作・日本での利用可否を保証するものではありません。</strong>日次更新を追う場合は GitHub の Star / Watch をどうぞ。</p>
   <details class="note">
     <summary>この一覧について（注意事項）</summary>
     <ul>
+      <li>カテゴリは設けず、全件をアルファベット順に並べ、タグで整理しています。タグは複数選ぶと絞り込み（AND）になります</li>
       <li>Meta公式のものではなく、掲載している各サービスとも無関係です</li>
       <li>表示内容はアカウント・地域・アプリのバージョンによって異なる場合があります</li>
       <li>説明は公式の説明文の転載ではなく、内容を要約した日本語の短い説明です</li>
@@ -133,7 +140,6 @@
 <p class="hint">「海外市場向け」は対象市場に基づく分類です。日本からの利用可否を示すものではありません。</p>
 <div id="tags" aria-label="タグ一覧"></div>
 <button id="tags-toggle" type="button" aria-expanded="false" aria-controls="tags" hidden>すべてのタグを表示</button>
-<section id="recent" hidden aria-label="直近7日の新規確認"></section>
 <ul id="list"></ul>
 <p id="empty" role="status" aria-live="polite" hidden>条件に合うコネクタがありません。タグを減らすか、検索語を変えてみてください。</p>
 <p id="error" hidden>データを読み込めませんでした。ページを再読み込みしてください。解消しない場合は <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md">GitHub版の一覧</a> をご利用ください。</p>
