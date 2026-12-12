@@ -20,7 +20,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 
 ## データの使い方
 
-connectors.json はそのまま取得して使えます（CC0）。各コネクタは `id` / `name` / `description_ja` / `tags` / `url` / `first_seen`（初回確認日）/ `regions`（対象地域、該当する場合のみ）を持ちます。
+connectors.json はそのまま取得して使えます（CC0）。各コネクタは `id` / `name` / `description_ja` / `description_en`（英語要約）/ `tags` / `url` / `first_seen`（初回確認日）/ `regions`（対象地域、該当する場合のみ）を持ちます。
 
 ```bash
 curl -s https://shingokmg.github.io/muse-connectors-jp/connectors.json | head -c 500
@@ -49,8 +49,8 @@ AIエージェント向けには [llms.txt](llms.txt)（プレーンテキスト
 An unofficial, daily-updated catalog of the connectors shown in Meta's Muse app, recorded from a single user account in Japan since November 15, 2026. Meta does not publish a complete public list, so this repository tracks what actually appears in the in-app directory, day by day, including when each connector was first seen.
 
 - Not affiliated with Meta or any listed service. A listing means the connector was seen in the catalog from Japan; it does not guarantee that the service works in Japan or anywhere else, and availability may differ by account, region, and app version.
-- Descriptions are short original summaries in Japanese, not reproductions of official text. Test-only connectors are excluded.
-- Data files: [connectors.json](connectors.json) (machine-readable; fields: `id`, `name`, `description_ja`, `tags`, `url`, `first_seen`, `regions`), [llms.txt](llms.txt) (plain text for AI agents), [TAGS.md](TAGS.md) (grouped by tag). A searchable page is at https://shingokmg.github.io/muse-connectors-jp/
+- Descriptions are short original summaries in Japanese and English, not reproductions of official text. Test-only connectors are excluded. The website has an English UI (EN button, top right; or add `#lang=en` to the URL), and updates are available via [RSS](feed.xml).
+- Data files: [connectors.json](connectors.json) (machine-readable; fields: `id`, `name`, `description_ja`, `description_en`, `tags`, `url`, `first_seen`, `regions`), [llms.txt](llms.txt) (plain text for AI agents), [TAGS.md](TAGS.md) (grouped by tag). A searchable page is at https://shingokmg.github.io/muse-connectors-jp/
 - License: CC0 1.0 for the data and text in this repository. Service names and trademarks belong to their owners.
 - Corrections and takedown requests: please open a [GitHub Issue](https://github.com/shingokmg/muse-connectors-jp/issues).
 - If this catalog is useful, a GitHub Star or Watch helps others find it and signals that the daily tracking is worth continuing.

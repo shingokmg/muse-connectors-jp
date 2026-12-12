@@ -456,6 +456,7 @@
       "id": "distill_markets",
       "name": "$Distill Markets",
       "description_ja": "米国のSEC提出書類・企業財務・株主データを調べる",
+      "description_en": "Look into US SEC filings, company financials, and shareholder ownership data (United States)",
       "tags": [
         "投資",
         "海外"
@@ -470,6 +471,7 @@
       "id": "app_00widget",
       "name": "00Widget",
       "description_ja": "ウィジェットでのタスク進捗確認",
+      "description_en": "Check task progress with dashboard widgets and Live Activities",
       "tags": [
         "タスク管理"
       ],
@@ -480,6 +482,7 @@
       "id": "onepassword",
       "name": "1Password",
       "description_ja": "保存済みのログイン情報での認証",
+      "description_en": "Sign in to websites using logins saved in 1Password",
       "tags": [
         "開発"
       ],
@@ -490,6 +493,7 @@
       "id": "app_2lnr",
       "name": "2LNR",
       "description_ja": "航空券のアップグレード空席や特典航空券の空きを探す",
+      "description_en": "Find flight upgrade space and award-seat availability before you book",
       "tags": [
         "旅行"
       ],
@@ -500,6 +504,7 @@
       "id": "adobe",
       "name": "Adobe",
       "description_ja": "写真レタッチ・チラシ作成",
+      "description_en": "Retouch photos and create flyers with Adobe tools",
       "tags": [
         "デザイン"
       ],
@@ -510,6 +515,7 @@
       "id": "adspirer_search_ads",
       "name": "Adspirer Search Ads",
       "description_ja": "検索広告の実績確認と広告アカウントの管理",
+      "description_en": "Review search ad performance and manage connected ad accounts",
       "tags": [
         "マーケティング"
       ],
@@ -520,6 +526,7 @@
       "id": "agent_field_trip",
       "name": "Agent Field Trip",
       "description_ja": "アートや創作プロジェクトを巡る",
+      "description_en": "Wander through art and creative projects",
       "tags": [
         "イベント"
       ],
@@ -530,6 +537,7 @@
       "id": "agentman_skills",
       "name": "Agentman Skills",
       "description_ja": "チームの再利用スキル集の管理・共有",
+      "description_en": "Manage and share your team's library of reusable agent skills",
       "tags": [
         "自動化"
       ],
@@ -540,6 +548,7 @@
       "id": "agenttask",
       "name": "AgentTask",
       "description_ja": "プロジェクト・タスク管理と優先順位の確認",
+      "description_en": "Manage projects and tasks, and see what needs attention first",
       "tags": [
         "タスク管理"
       ],
@@ -550,6 +559,7 @@
       "id": "agoda",
       "name": "Agoda",
       "description_ja": "宿泊施設・航空券・現地体験の検索",
+      "description_en": "Search stays, flights, and local experiences on Agoda",
       "tags": [
         "旅行"
       ],
@@ -560,6 +570,7 @@
       "id": "ahrefs",
       "name": "Ahrefs",
       "description_ja": "SEO・検索順位の調査",
+      "description_en": "Research SEO, keywords, backlinks, and search rankings",
       "tags": [
         "マーケティング"
       ],
@@ -570,6 +581,7 @@
       "id": "ai_manga_studio",
       "name": "AI Manga Studio",
       "description_ja": "漫画の制作・編集",
+      "description_en": "Create and edit manga, from storyboards to finished pages",
       "tags": [
         "デザイン"
       ],
@@ -580,6 +592,7 @@
       "id": "airtable",
       "name": "Airtable",
       "description_ja": "データ・構造・ワークフローの管理",
+      "description_en": "Work with Airtable bases: records, structure, and workflows",
       "tags": [
         "データ管理"
       ],
@@ -590,6 +603,7 @@
       "id": "akechi",
       "name": "Akechi",
       "description_ja": "日本食などのカタログから買い物、米国配送の見積もりと決済",
+      "description_en": "Shop a Japanese-food catalog with US delivery estimates and checkout (United States)",
       "tags": [
         "ショッピング",
         "海外"
@@ -604,6 +618,7 @@
       "id": "accor",
       "name": "ALL Accor",
       "description_ja": "Accor系ホテルの検索、料金・会員価格の確認とALL.comへの予約リンク",
+      "description_en": "Find Accor-group hotels, compare rates and member prices, and jump to ALL.com to book",
       "tags": [
         "旅行"
       ],
@@ -614,6 +629,7 @@
       "id": "allergen_detector",
       "name": "Allergen Detector",
       "description_ja": "食品・化粧品の成分表示を家族のアレルギーと照合する",
+      "description_en": "Check food and cosmetic ingredient lists against your family's allergies",
       "tags": [
         "健康"
       ],
@@ -624,6 +640,7 @@
       "id": "ampac",
       "name": "AmPac",
       "description_ja": "事業ローンの選択肢と申込準備の確認（米国）",
+      "description_en": "Explore business loan options and check application readiness (United States)",
       "tags": [
         "お金",
         "海外"
@@ -638,6 +655,7 @@
       "id": "apple_healthkit",
       "name": "Apple Health",
       "description_ja": "iPhoneの健康データ",
+      "description_en": "Read health metrics, sleep, and workouts synced from your iPhone",
       "tags": [
         "健康"
       ],
@@ -648,6 +666,7 @@
       "id": "apple_music",
       "name": "Apple Music",
       "description_ja": "聴取履歴・ライブラリ・再生",
+      "description_en": "See listening history and library, search the catalog, and play music",
       "tags": [
         "音声"
       ],
@@ -658,6 +677,7 @@
       "id": "argos",
       "name": "Argos",
       "description_ja": "英国の通販・在庫確認",
+      "description_en": "Browse the Argos catalogue and check local stock and prices (United Kingdom)",
       "tags": [
         "ショッピング",
         "海外"
@@ -672,6 +692,7 @@
       "id": "arketa",
       "name": "Arketa",
       "description_ja": "スタジオ経営の質問応答・売上・KPI・顧客管理",
+      "description_en": "Ask about studio revenue, KPIs, schedules, and client management",
       "tags": [
         "営業",
         "お金"
@@ -683,6 +704,7 @@
       "id": "arthr",
       "name": "Arthr",
       "description_ja": "住宅ローン相談（借入可能額・印紙税・借り換えなど、豪州）",
+      "description_en": "Home loan advice on borrowing power, stamp duty, and refinancing (Australia)",
       "tags": [
         "お金",
         "海外"
@@ -697,6 +719,7 @@
       "id": "asana",
       "name": "Asana",
       "description_ja": "プロジェクト・タスク管理",
+      "description_en": "Manage Asana projects, tasks, owners, and due dates",
       "tags": [
         "タスク管理"
       ],
@@ -707,6 +730,7 @@
       "id": "aso_studio",
       "name": "ASO Studio",
       "description_ja": "App Store／Google PlayのASO・キーワード・競合調査",
+      "description_en": "App Store and Google Play ASO, keyword, and competitor research",
       "tags": [
         "マーケティング"
       ],
@@ -717,6 +741,7 @@
       "id": "aura_historia",
       "name": "Aura Historia",
       "description_ja": "アンティーク・美術品・コレクションの検索",
+      "description_en": "Shop for antiques, fine art, and collectibles via dealers and auctions",
       "tags": [
         "ショッピング"
       ],
@@ -727,6 +752,7 @@
       "id": "automotion",
       "name": "AutoMotion",
       "description_ja": "近くの自動車ディーラー・整備・レンタカーの検索と予約",
+      "description_en": "Find nearby car dealers, auto service, and rentals, and book appointments",
       "tags": [
         "旅行"
       ],
@@ -737,6 +763,7 @@
       "id": "babia",
       "name": "Babia",
       "description_ja": "赤ちゃんの授乳・おむつ・睡眠などの記録と振り返り",
+      "description_en": "Log and review baby feeding, diapers, sleep, and milestones",
       "tags": [
         "健康"
       ],
@@ -747,6 +774,7 @@
       "id": "basecamp",
       "name": "Basecamp",
       "description_ja": "プロジェクト・タスク管理",
+      "description_en": "Run Basecamp projects: tasks, messages, files, and schedules",
       "tags": [
         "タスク管理"
       ],
@@ -757,6 +785,7 @@
       "id": "beehiiv",
       "name": "Beehiiv",
       "description_ja": "ニュースレターの配信・管理",
+      "description_en": "Send and manage newsletters, subscribers, and automations",
       "tags": [
         "SNS",
         "メール"
@@ -768,6 +797,7 @@
       "id": "boat_trips_club",
       "name": "Boat Trips Club",
       "description_ja": "ボートツアー・カタマラン・ヨットチャーターを探す",
+      "description_en": "Find boat tours, catamarans, and yacht charters",
       "tags": [
         "旅行"
       ],
@@ -778,6 +808,7 @@
       "id": "body_trainer",
       "name": "Body Trainer",
       "description_ja": "カロリー・栄養の記録とトレーニング管理",
+      "description_en": "Track calories and nutrition, and manage your training",
       "tags": [
         "健康"
       ],
@@ -788,6 +819,7 @@
       "id": "boulanger",
       "name": "Boulanger",
       "description_ja": "フランスの家電量販Boulangerの商品検索・比較",
+      "description_en": "Search and compare electronics and appliances at Boulanger (France)",
       "tags": [
         "ショッピング",
         "海外"
@@ -802,6 +834,7 @@
       "id": "box",
       "name": "Box",
       "description_ja": "ファイル共有",
+      "description_en": "Find, share, and organize files and folders in Box",
       "tags": [
         "ファイル"
       ],
@@ -812,6 +845,7 @@
       "id": "brix",
       "name": "Brix",
       "description_ja": "デジタルサイネージの管理・監視",
+      "description_en": "Manage and monitor your digital signage displays",
       "tags": [
         "マーケティング"
       ],
@@ -822,6 +856,7 @@
       "id": "bulkpublish",
       "name": "BulkPublish",
       "description_ja": "SNS投稿の下書き・予約・公開・分析",
+      "description_en": "Draft, schedule, publish, and analyze social media posts",
       "tags": [
         "SNS"
       ],
@@ -832,6 +867,7 @@
       "id": "buzzfy",
       "name": "Buzzfy",
       "description_ja": "SNSアカウントの分析・投稿・メッセージ管理",
+      "description_en": "Analyze social accounts and manage posts and messages",
       "tags": [
         "SNS",
         "メッセージ"
@@ -843,6 +879,7 @@
       "id": "cadence_money",
       "name": "Cadence Money",
       "description_ja": "支出・予算・収入・投資の管理",
+      "description_en": "Keep track of spending, budgets, income, and investments",
       "tags": [
         "お金",
         "投資"
@@ -854,6 +891,7 @@
       "id": "calendly",
       "name": "Calendly",
       "description_ja": "日程調整",
+      "description_en": "Share scheduling links and manage booked meetings",
       "tags": [
         "予定"
       ],
@@ -864,6 +902,7 @@
       "id": "callbox",
       "name": "Callbox",
       "description_ja": "通話の録音・文字起こしの検索と要約",
+      "description_en": "Search and summarize recorded calls and their transcripts",
       "tags": [
         "会議"
       ],
@@ -874,6 +913,7 @@
       "id": "canva",
       "name": "Canva",
       "description_ja": "デザインの作成",
+      "description_en": "Create and edit designs, from social posts to presentations",
       "tags": [
         "デザイン"
       ],
@@ -884,6 +924,7 @@
       "id": "capital_one_shopping",
       "name": "Capital One Shopping",
       "description_ja": "還元率・クーポン・特典の検索",
+      "description_en": "Look up reward rates, coupons, and featured shopping offers",
       "tags": [
         "ショッピング"
       ],
@@ -894,6 +935,7 @@
       "id": "car_rental_brain",
       "name": "Car Rental Brain",
       "description_ja": "空港レンタカーの料金・条件・営業時間を比較",
+      "description_en": "Compare airport car rental prices, terms, and desk hours",
       "tags": [
         "旅行"
       ],
@@ -904,6 +946,7 @@
       "id": "careem",
       "name": "Careem",
       "description_ja": "食品・日用品・荷物の配達（中東・北アフリカ・南アジア）",
+      "description_en": "Order food, groceries, and package delivery (Middle East)",
       "tags": [
         "食品",
         "配送",
@@ -919,6 +962,7 @@
       "id": "carrefour",
       "name": "Carrefour",
       "description_ja": "フランスのカルフールで食料品の宅配・Drive受け取りの買い物",
+      "description_en": "Shop groceries for home delivery or Drive pickup (France)",
       "tags": [
         "食品",
         "ショッピング",
@@ -934,6 +978,7 @@
       "id": "certarc",
       "name": "CertArc",
       "description_ja": "CISSP等の資格試験対策・模擬問題・学習進捗",
+      "description_en": "Prepare for CISSP and other certification exams with practice questions",
       "tags": [
         "学習"
       ],
@@ -944,6 +989,7 @@
       "id": "chargingnear_me",
       "name": "ChargingNear.me",
       "description_ja": "EV充電スポット検索（米国、登録不要）",
+      "description_en": "Find public EV charging stations, no sign-in needed (United States)",
       "tags": [
         "旅行",
         "海外"
@@ -958,6 +1004,7 @@
       "id": "chavruti",
       "name": "Chavruti • חַבְרוּתִי",
       "description_ja": "ユダヤ教典・ヘブライ語の学習",
+      "description_en": "Study Jewish texts and Hebrew, word by word, with spaced review",
       "tags": [
         "学習"
       ],
@@ -968,6 +1015,7 @@
       "id": "cheapestinindia",
       "name": "CheapestInIndia",
       "description_ja": "小売店の商品価格比較・価格推移の確認（インド）",
+      "description_en": "Compare product prices and price trends across retailers (India)",
       "tags": [
         "ショッピング",
         "海外"
@@ -982,6 +1030,7 @@
       "id": "circle",
       "name": "Circle",
       "description_ja": "オンラインコミュニティの運営",
+      "description_en": "Run your online community: members, spaces, courses, and events",
       "tags": [
         "SNS"
       ],
@@ -992,6 +1041,7 @@
       "id": "circleback",
       "name": "Circleback",
       "description_ja": "会議メモ・文字起こしの検索",
+      "description_en": "Search meeting notes, transcripts, and action items",
       "tags": [
         "会議"
       ],
@@ -1002,6 +1052,7 @@
       "id": "clipy",
       "name": "Clipy",
       "description_ja": "画面録画の検索・要約・編集と共有管理",
+      "description_en": "Search, summarize, and edit screen recordings, and manage sharing",
       "tags": [
         "動画"
       ],
@@ -1012,6 +1063,7 @@
       "id": "close",
       "name": "Close",
       "description_ja": "営業パイプライン・リード・商談管理",
+      "description_en": "Work your sales pipeline: leads, opportunities, and follow-ups",
       "tags": [
         "営業"
       ],
@@ -1022,6 +1074,7 @@
       "id": "cloudflare",
       "name": "Cloudflare",
       "description_ja": "ドキュメント検索・リソース管理",
+      "description_en": "Search Cloudflare docs and manage resources via its API",
       "tags": [
         "開発"
       ],
@@ -1032,6 +1085,7 @@
       "id": "clutch",
       "name": "Clutch",
       "description_ja": "B2B事業者探し・口コミ・見積もり",
+      "description_en": "Find B2B service providers, read reviews, and request quotes",
       "tags": [
         "調査"
       ],
@@ -1042,6 +1096,7 @@
       "id": "connily",
       "name": "Connily",
       "description_ja": "ECブランドのSNS投稿管理と効果測定",
+      "description_en": "Manage social posts for your e-commerce brand and measure results",
       "tags": [
         "SNS"
       ],
@@ -1052,6 +1107,7 @@
       "id": "crosswalk",
       "name": "crosswalk",
       "description_ja": "メモ・受信箱・タスク・ファイルをAIツール間で同期",
+      "description_en": "Sync notes, inbox, tasks, and files across your AI tools",
       "tags": [
         "メモ",
         "自動化"
@@ -1063,6 +1119,7 @@
       "id": "crunchbase",
       "name": "Crunchbase",
       "description_ja": "企業情報の調査",
+      "description_en": "Research companies, funding, and market data",
       "tags": [
         "調査",
         "投資"
@@ -1074,6 +1131,7 @@
       "id": "cult_beauty",
       "name": "CULT BEAUTY",
       "description_ja": "美容品の通販",
+      "description_en": "Shop skincare, makeup, fragrance, and haircare online",
       "tags": [
         "ショッピング"
       ],
@@ -1084,6 +1142,7 @@
       "id": "cutwrap",
       "name": "CutWrap",
       "description_ja": "コンテンツの承認待ち確認・広告下書き・SNS実績の確認",
+      "description_en": "Check content awaiting approval, draft ads, and review social performance",
       "tags": [
         "SNS",
         "マーケティング"
@@ -1095,6 +1154,7 @@
       "id": "date_calculator",
       "name": "Date Calculator",
       "description_ja": "日数計算・営業日・各国の祝日（登録不要）",
+      "description_en": "Count days and business days, and look up public holidays by country (no account needed)",
       "tags": [
         "予定"
       ],
@@ -1105,6 +1165,7 @@
       "id": "dayora",
       "name": "Dayora",
       "description_ja": "日記と気分の記録・検索・振り返り",
+      "description_en": "Record, search, and reflect on journal entries and moods",
       "tags": [
         "メモ"
       ],
@@ -1115,6 +1176,7 @@
       "id": "deal_ai",
       "name": "Deal.ai",
       "description_ja": "米主要ストアの価格・セール情報と比較",
+      "description_en": "Compare prices and deals across major US stores (United States)",
       "tags": [
         "ショッピング",
         "海外"
@@ -1129,6 +1191,7 @@
       "id": "debenhams",
       "name": "Debenhams",
       "description_ja": "英国百貨店の通販",
+      "description_en": "Shop clothing, beauty, and home goods from the British department store (United Kingdom)",
       "tags": [
         "ショッピング",
         "海外"
@@ -1143,6 +1206,7 @@
       "id": "deepl",
       "name": "DeepL",
       "description_ja": "翻訳・言い換え",
+      "description_en": "Translate and rephrase text with DeepL",
       "tags": [
         "学習"
       ],
@@ -1153,6 +1217,7 @@
       "id": "deglaze",
       "name": "Deglaze",
       "description_ja": "レシピ・献立・買い物リストの管理",
+      "description_en": "Manage recipes, meal plans, and grocery lists",
       "tags": [
         "食品"
       ],
@@ -1163,6 +1228,7 @@
       "id": "deluxefx",
       "name": "DeluxeFX",
       "description_ja": "写真の露出・ホワイトバランス・映画風スタイル調整",
+      "description_en": "Adjust photo exposure, white balance, and cinematic styling",
       "tags": [
         "デザイン"
       ],
@@ -1173,6 +1239,7 @@
       "id": "descript",
       "name": "Descript",
       "description_ja": "音声・動画・ポッドキャストの編集",
+      "description_en": "Edit audio, video, and podcast projects",
       "tags": [
         "動画",
         "音声"
@@ -1184,6 +1251,7 @@
       "id": "despegar",
       "name": "Despegar",
       "description_ja": "航空券の比較（中南米中心）",
+      "description_en": "Compare flight options, mainly for Latin American routes (Latin America)",
       "tags": [
         "旅行",
         "海外"
@@ -1198,6 +1266,7 @@
       "id": "dinner_button",
       "name": "Dinner Button",
       "description_ja": "レシピ・献立・買い物リストを連動させた夕食計画",
+      "description_en": "Plan dinners with linked recipes, meal plans, and shopping lists",
       "tags": [
         "食品"
       ],
@@ -1208,6 +1277,7 @@
       "id": "dmi_tools",
       "name": "DMI Tools",
       "description_ja": "ダイヤモンドコアビットの検索・見積・発注",
+      "description_en": "Search diamond core drill bits, get quotes, and place orders",
       "tags": [
         "ショッピング"
       ],
@@ -1218,6 +1288,7 @@
       "id": "dns_doctor",
       "name": "DNS Doctor",
       "description_ja": "ドメインのDNS・メール設定の診断",
+      "description_en": "Diagnose a domain's DNS and email authentication setup",
       "tags": [
         "開発"
       ],
@@ -1228,6 +1299,7 @@
       "id": "doordash_mcp",
       "name": "DoorDash",
       "description_ja": "レストランのメニュー閲覧・注文・追跡（米国）",
+      "description_en": "Browse restaurant menus, order food, and track delivery (United States)",
       "tags": [
         "食品",
         "配送",
@@ -1243,6 +1315,7 @@
       "id": "dreamrender",
       "name": "Dream Render",
       "description_ja": "商品写真やアイデアから複数シーンの動画広告・SNS動画を作成",
+      "description_en": "Turn product photos or ideas into multi-scene video ads and social videos",
       "tags": [
         "動画",
         "マーケティング"
@@ -1254,6 +1327,7 @@
       "id": "dropbox",
       "name": "Dropbox",
       "description_ja": "ファイル共有",
+      "description_en": "Find, organize, and share files and folders",
       "tags": [
         "ファイル"
       ],
@@ -1264,6 +1338,7 @@
       "id": "duffel",
       "name": "Duffel",
       "description_ja": "航空券の予約・キャンセル",
+      "description_en": "Search, book, and cancel flights",
       "tags": [
         "旅行"
       ],
@@ -1274,6 +1349,7 @@
       "id": "easyjet",
       "name": "easyJet",
       "description_ja": "航空券・ホリデーパッケージの検索と運航状況の確認",
+      "description_en": "Search easyJet flights and holiday packages and check flight status",
       "tags": [
         "旅行"
       ],
@@ -1284,6 +1360,7 @@
       "id": "eight_sleep",
       "name": "Eight Sleep",
       "description_ja": "睡眠データ・Podの設定・アラーム管理",
+      "description_en": "Review sleep data and manage Pod settings and alarms",
       "tags": [
         "健康"
       ],
@@ -1294,6 +1371,7 @@
       "id": "elevenlabs",
       "name": "ElevenLabs",
       "description_ja": "ElevenLabsエージェントとナレッジベースの操作",
+      "description_en": "Operate ElevenLabs agents and their knowledge bases",
       "tags": [
         "音声"
       ],
@@ -1304,6 +1382,7 @@
       "id": "emos_advisor",
       "name": "EMOS Advisor",
       "description_ja": "経営幹部の転職活動の診断・改善アドバイス",
+      "description_en": "Diagnose and improve a senior executive's job search",
       "tags": [
         "タスク管理"
       ],
@@ -1314,6 +1393,7 @@
       "id": "energy_drink_ratings",
       "name": "Energy Drink Ratings",
       "description_ja": "エナジードリンクの成分・口コミ検索と比較",
+      "description_en": "Look up and compare energy drink ingredients and community ratings",
       "tags": [
         "食品"
       ],
@@ -1324,6 +1404,7 @@
       "id": "engentfy_cadence",
       "name": "Engentfy Cadence",
       "description_ja": "米不動産エージェント向け案件・リード管理",
+      "description_en": "Manage deals and leads for US residential real-estate agents (United States)",
       "tags": [
         "住まい",
         "営業",
@@ -1339,6 +1420,7 @@
       "id": "enshape",
       "name": "Enshape",
       "description_ja": "食事日記と栄養管理",
+      "description_en": "Keep a food diary and track nutrition",
       "tags": [
         "健康"
       ],
@@ -1349,6 +1431,7 @@
       "id": "estimatekit",
       "name": "EstimateKit",
       "description_ja": "見積書・顧客・請求書の管理",
+      "description_en": "Manage estimates, customers, and invoices",
       "tags": [
         "お金"
       ],
@@ -1359,6 +1442,7 @@
       "id": "etx_connect",
       "name": "ETX Connect",
       "description_ja": "地域情報の検索とコミュニティ更新の共有（米国テキサス州）",
+      "description_en": "Find local information and share community updates in East Texas (United States)",
       "tags": [
         "調査",
         "海外"
@@ -1373,6 +1457,7 @@
       "id": "eventory",
       "name": "Eventory",
       "description_ja": "チケットの一次・リセール市場の価格・在庫データ（閲覧のみ）",
+      "description_en": "View primary and resale ticket prices and inventory (read-only)",
       "tags": [
         "イベント"
       ],
@@ -1383,6 +1468,7 @@
       "id": "evernote",
       "name": "Evernote",
       "description_ja": "ノート管理",
+      "description_en": "Search and organize notes, notebooks, and tags",
       "tags": [
         "メモ"
       ],
@@ -1393,6 +1479,7 @@
       "id": "expedia",
       "name": "Expedia",
       "description_ja": "宿泊施設の検索・予約",
+      "description_en": "Search and book hotels and other lodging",
       "tags": [
         "旅行"
       ],
@@ -1403,6 +1490,7 @@
       "id": "facebook_cli",
       "name": "Facebook",
       "description_ja": "投稿・グループ・Marketplace",
+      "description_en": "Read and post on Facebook, including Groups and Marketplace",
       "tags": [
         "SNS"
       ],
@@ -1413,6 +1501,7 @@
       "id": "fever",
       "name": "Fever",
       "description_ja": "イベント・体験・会場の検索、映画の上映時間確認・予約（映画の上映時間は米国のみ）",
+      "description_en": "Find events, experiences, and venues; check US movie showtimes and book (movie showtimes: US only)",
       "tags": [
         "イベント"
       ],
@@ -1423,6 +1512,7 @@
       "id": "fidexa",
       "name": "Fidexa",
       "description_ja": "事業の収支・取引・税務レポートの確認",
+      "description_en": "Review business income, transactions, and tax reports",
       "tags": [
         "お金"
       ],
@@ -1433,6 +1523,7 @@
       "id": "figma",
       "name": "Figma",
       "description_ja": "デザインの確認・編集",
+      "description_en": "Inspect and edit Figma designs",
       "tags": [
         "デザイン"
       ],
@@ -1443,6 +1534,7 @@
       "id": "filament",
       "name": "Filament",
       "description_ja": "チャット・会話管理",
+      "description_en": "Chat and manage Filament conversations",
       "tags": [
         "メッセージ"
       ],
@@ -1453,6 +1545,7 @@
       "id": "plaid",
       "name": "Finances (Plaid)",
       "description_ja": "銀行口座・カード・投資情報の確認",
+      "description_en": "View linked bank, card, and investment account information",
       "tags": [
         "お金"
       ],
@@ -1463,6 +1556,7 @@
       "id": "financial_datasets",
       "name": "Financial Datasets",
       "description_ja": "企業・市場データ（決算・株価・SEC書類）",
+      "description_en": "Company and market data: financials, stock prices, and SEC filings",
       "tags": [
         "投資",
         "調査"
@@ -1474,6 +1568,7 @@
       "id": "find_a_pro",
       "name": "Find a Pro",
       "description_ja": "米国の住宅サービス業者の検索・資格確認",
+      "description_en": "Find and verify licensed home-service pros (United States)",
       "tags": [
         "住まい",
         "海外"
@@ -1488,6 +1583,7 @@
       "id": "findtime_io",
       "name": "findtime.io",
       "description_ja": "時差をまたいだ会議時間の調整",
+      "description_en": "Find meeting times across time zones",
       "tags": [
         "予定"
       ],
@@ -1498,6 +1594,7 @@
       "id": "fizzy",
       "name": "Fizzy",
       "description_ja": "ボード・カード型タスク管理",
+      "description_en": "Manage tasks on boards and cards",
       "tags": [
         "タスク管理"
       ],
@@ -1508,6 +1605,7 @@
       "id": "flightaware",
       "name": "FlightAware",
       "description_ja": "フライトの追跡",
+      "description_en": "Track flights, schedules, and airport activity",
       "tags": [
         "旅行"
       ],
@@ -1518,6 +1616,7 @@
       "id": "flow_state_endurance",
       "name": "Flow State Endurance",
       "description_ja": "トレーニングカレンダー・レース・回復管理",
+      "description_en": "Manage training calendars, races, and recovery",
       "tags": [
         "健康"
       ],
@@ -1528,6 +1627,7 @@
       "id": "flux",
       "name": "FLUX by Black Forest Labs",
       "description_ja": "FLUXモデルでの画像・動画生成・編集",
+      "description_en": "Create and edit images and video powered by FLUX models",
       "tags": [
         "デザイン",
         "動画"
@@ -1539,6 +1639,7 @@
       "id": "forthclear",
       "name": "ForthClear",
       "description_ja": "余剰品・返品在庫のB2Bマーケット",
+      "description_en": "B2B marketplace for surplus and returned inventory",
       "tags": [
         "ショッピング"
       ],
@@ -1549,6 +1650,7 @@
       "id": "frank_ai_researcher",
       "name": "Frank AI Researcher",
       "description_ja": "AIによる顧客調査・インタビューの設計と管理",
+      "description_en": "Design and manage AI-run customer research interviews",
       "tags": [
         "調査"
       ],
@@ -1559,6 +1661,7 @@
       "id": "freddy_coach",
       "name": "freddy.coach",
       "description_ja": "健康アプリを連携して健康履歴を一元管理",
+      "description_en": "Connect health apps and keep your health history in one place",
       "tags": [
         "健康"
       ],
@@ -1569,6 +1672,7 @@
       "id": "function_health",
       "name": "Function Health",
       "description_ja": "血液検査の結果確認",
+      "description_en": "View blood test and lab biomarker results",
       "tags": [
         "健康"
       ],
@@ -1579,6 +1683,7 @@
       "id": "gamma",
       "name": "Gamma",
       "description_ja": "スライド・資料の作成",
+      "description_en": "Create presentations, slide decks, and documents",
       "tags": [
         "文書"
       ],
@@ -1589,6 +1694,7 @@
       "id": "garagescout",
       "name": "GarageScout",
       "description_ja": "中古車の販売情報・成約履歴・車歴調査",
+      "description_en": "Research used-car listings, sales records, and vehicle histories",
       "tags": [
         "旅行"
       ],
@@ -1599,6 +1705,7 @@
       "id": "getmattered",
       "name": "GetMattered",
       "description_ja": "求人探し・応募管理",
+      "description_en": "Find jobs and manage applications",
       "tags": [
         "タスク管理"
       ],
@@ -1609,6 +1716,7 @@
       "id": "gift_genius",
       "name": "Gift Genius",
       "description_ja": "興味・場面・予算別のギフト提案",
+      "description_en": "Gift ideas by interest, occasion, and budget",
       "tags": [
         "ショッピング"
       ],
@@ -1619,6 +1727,7 @@
       "id": "github",
       "name": "GitHub",
       "description_ja": "リポジトリ・Issue管理",
+      "description_en": "Work with repositories, issues, and pull requests",
       "tags": [
         "開発"
       ],
@@ -1629,6 +1738,7 @@
       "id": "glassnode",
       "name": "Glassnode",
       "description_ja": "暗号資産の市場データ・オンチェーン指標・調査",
+      "description_en": "Crypto market data, on-chain metrics, and research",
       "tags": [
         "投資"
       ],
@@ -1639,6 +1749,7 @@
       "id": "gmail",
       "name": "Gmail",
       "description_ja": "メールの検索・送信",
+      "description_en": "Search, read, and send email",
       "tags": [
         "メール"
       ],
@@ -1649,6 +1760,7 @@
       "id": "google_calendar",
       "name": "Google Calendar",
       "description_ja": "予定の確認・登録",
+      "description_en": "View schedules and create calendar events",
       "tags": [
         "予定"
       ],
@@ -1659,6 +1771,7 @@
       "id": "google_contacts",
       "name": "Google Contacts",
       "description_ja": "連絡先の管理",
+      "description_en": "Search and manage contacts",
       "tags": [
         "メール"
       ],
@@ -1669,6 +1782,7 @@
       "id": "google_docs",
       "name": "Google Docs",
       "description_ja": "文書の作成・編集",
+      "description_en": "Create and edit documents",
       "tags": [
         "文書"
       ],
@@ -1679,6 +1793,7 @@
       "id": "google_drive",
       "name": "Google Drive",
       "description_ja": "ファイルの保管・共有",
+      "description_en": "Store, find, and share files",
       "tags": [
         "ファイル"
       ],
@@ -1689,6 +1804,7 @@
       "id": "google_forms",
       "name": "Google Forms",
       "description_ja": "フォームの作成・回答集計",
+      "description_en": "Create forms and review responses",
       "tags": [
         "データ管理"
       ],
@@ -1699,6 +1815,7 @@
       "id": "google_sheets",
       "name": "Google Sheets",
       "description_ja": "表計算・データ整理",
+      "description_en": "Create, read, and edit spreadsheets, including cells, formulas, and formatting",
       "tags": [
         "データ管理"
       ],
@@ -1709,6 +1826,7 @@
       "id": "google_slides",
       "name": "Google Slides",
       "description_ja": "スライドの作成・編集",
+      "description_en": "Read and edit presentation decks, or turn finished content into slides",
       "tags": [
         "文書"
       ],
@@ -1719,6 +1837,7 @@
       "id": "google_tasks",
       "name": "Google Tasks",
       "description_ja": "タスク管理",
+      "description_en": "Manage task lists with due dates, subtasks, ordering, and completion",
       "tags": [
         "タスク管理"
       ],
@@ -1729,6 +1848,7 @@
       "id": "google-travel",
       "name": "Google Travel",
       "description_ja": "Google Hotelsの宿泊先アドレスを作成し、エリアのホテルや各サイトの料金を調べる",
+      "description_en": "Build Google Hotels links to check area hotels and per-site room prices",
       "tags": [
         "旅行"
       ],
@@ -1739,6 +1859,7 @@
       "id": "gopuff",
       "name": "Gopuff",
       "description_ja": "食料品・日用品のデリバリー",
+      "description_en": "Order groceries, snacks, drinks, and household essentials for fast delivery",
       "tags": [
         "食品",
         "配送"
@@ -1750,6 +1871,7 @@
       "id": "grab_mcp",
       "name": "Grab",
       "description_ja": "宅配・買い物（東南アジア）",
+      "description_en": "Shop on GrabMall and GrabMart, and book restaurant tables (Southeast Asia)",
       "tags": [
         "配送",
         "海外"
@@ -1764,6 +1886,7 @@
       "id": "granola",
       "name": "Granola",
       "description_ja": "会議メモ・文字起こし",
+      "description_en": "Search and edit meeting notes and read transcripts",
       "tags": [
         "会議"
       ],
@@ -1774,6 +1897,7 @@
       "id": "groundquote",
       "name": "GroundQuote",
       "description_ja": "米国のフェンス業者の検索・見積もり",
+      "description_en": "Find verified fence contractors and get quotes by material and size (United States)",
       "tags": [
         "住まい",
         "海外"
@@ -1788,6 +1912,7 @@
       "id": "grubhub",
       "name": "Grubhub",
       "description_ja": "レストラン・メニューの検索と注文・追跡（米国）",
+      "description_en": "Order delivery or pickup from nearby restaurants and browse their menus (United States)",
       "tags": [
         "食品",
         "配送",
@@ -1803,6 +1928,7 @@
       "id": "guidejar",
       "name": "Guidejar",
       "description_ja": "手順書・記事の作成・検索・更新",
+      "description_en": "Build, find, and maintain step-by-step product guides and help articles",
       "tags": [
         "文書"
       ],
@@ -1813,6 +1939,7 @@
       "id": "gumroad_mcp",
       "name": "Gumroad",
       "description_ja": "デジタル商品の販売",
+      "description_en": "Sell digital products; review sales and payouts, publish or unpublish listings",
       "tags": [
         "ショッピング"
       ],
@@ -1823,6 +1950,7 @@
       "id": "gusto",
       "name": "Gusto",
       "description_ja": "給与・ペイロールの情報確認",
+      "description_en": "Check payroll information and updates",
       "tags": [
         "お金"
       ],
@@ -1833,6 +1961,7 @@
       "id": "haven",
       "name": "Haven",
       "description_ja": "家計・予算・請求・貯蓄目標の管理（豪州、閲覧のみ）",
+      "description_en": "Track household budgets, upcoming bills, and savings goals in AUD (Australia, read-only)",
       "tags": [
         "お金",
         "海外"
@@ -1847,6 +1976,7 @@
       "id": "google_health_connect",
       "name": "Health Connect",
       "description_ja": "Androidの健康データ",
+      "description_en": "Read Android-synced health metrics, sleep, and workouts",
       "tags": [
         "健康"
       ],
@@ -1857,6 +1987,7 @@
       "id": "healthex",
       "name": "HealthEx",
       "description_ja": "医療記録の確認",
+      "description_en": "Review medical records, including conditions, medications, labs, and visits",
       "tags": [
         "健康"
       ],
@@ -1867,6 +1998,7 @@
       "id": "help_me_find_jobs",
       "name": "Help Me Find Jobs",
       "description_ja": "求人検索・保存・応募と進捗管理（米国）",
+      "description_en": "Search jobs, save listings, apply, and track application progress (United States)",
       "tags": [
         "タスク管理",
         "海外"
@@ -1881,6 +2013,7 @@
       "id": "hey",
       "name": "HEY",
       "description_ja": "HEYメールの整理・検索・下書きとカレンダー",
+      "description_en": "Organize and search HEY email, draft replies, and manage your calendar",
       "tags": [
         "メール",
         "予定"
@@ -1892,6 +2025,7 @@
       "id": "ghl",
       "name": "HighLevel",
       "description_ja": "CRM・顧客管理",
+      "description_en": "Manage CRM contacts, pipelines, appointments, campaigns, and customer messages",
       "tags": [
         "営業",
         "マーケティング"
@@ -1903,6 +2037,7 @@
       "id": "himalayas",
       "name": "Himalayas",
       "description_ja": "世界のリモート求人検索と給与相場",
+      "description_en": "Search remote jobs worldwide and look up salary benchmarks by role",
       "tags": [
         "タスク管理"
       ],
@@ -1913,6 +2048,7 @@
       "id": "hootsuite",
       "name": "Hootsuite",
       "description_ja": "SNSプロフィール・予約投稿・分析・受信箱",
+      "description_en": "Manage social profiles, scheduled posts, analytics, and inbox",
       "tags": [
         "SNS"
       ],
@@ -1923,6 +2059,7 @@
       "id": "hubspot",
       "name": "HubSpot",
       "description_ja": "キャンペーン計画・パイプライン分析",
+      "description_en": "Plan marketing campaigns and review sales pipeline insights",
       "tags": [
         "営業",
         "マーケティング"
@@ -1934,6 +2071,7 @@
       "id": "ibotta",
       "name": "Ibotta",
       "description_ja": "キャッシュバック特典の検索・利用（米国）",
+      "description_en": "Find and clip cash back offers and check your earnings balance (United States)",
       "tags": [
         "ショッピング",
         "海外"
@@ -1948,6 +2086,7 @@
       "id": "ifttt",
       "name": "IFTTT",
       "description_ja": "アプレットの作成・管理・自動化",
+      "description_en": "Create and manage Applets that automate actions across your services",
       "tags": [
         "自動化"
       ],
@@ -1958,6 +2097,7 @@
       "id": "ilu_rennik",
       "name": "Ilu Rennik",
       "description_ja": "保険・書類など人生の重要情報を保管する個人金庫",
+      "description_en": "A personal vault for insurance details, documents, and other life records",
       "tags": [
         "住まい",
         "ファイル"
@@ -1969,6 +2109,7 @@
       "id": "imap_email",
       "name": "IMAP Email",
       "description_ja": "iCloudメールなどとの連携",
+      "description_en": "Read, send, and organize mail in IMAP accounts, including iCloud Mail",
       "tags": [
         "メール"
       ],
@@ -1979,6 +2120,7 @@
       "id": "inkmotion",
       "name": "InkMotion",
       "description_ja": "資料から動画を作成・編集・レンダリング",
+      "description_en": "Turn documents into videos; edit scenes and render finished cuts",
       "tags": [
         "動画"
       ],
@@ -1989,6 +2131,7 @@
       "id": "inkspired",
       "name": "Inkspired",
       "description_ja": "執筆ワークフロー支援（読者分析・下書き・校正）",
+      "description_en": "Writing support with reader analytics, chapter drafting, and proofreading",
       "tags": [
         "文書"
       ],
@@ -1999,6 +2142,7 @@
       "id": "instacart",
       "name": "Instacart",
       "description_ja": "食料品の宅配",
+      "description_en": "Build a grocery cart at your chosen store for delivery or pickup",
       "tags": [
         "食品",
         "配送"
@@ -2010,6 +2154,7 @@
       "id": "instagram",
       "name": "Instagram",
       "description_ja": "投稿・ストーリーズ・アカウント運用",
+      "description_en": "Read profiles and posts; publish or schedule posts, reels, and stories",
       "tags": [
         "SNS"
       ],
@@ -2020,6 +2165,7 @@
       "id": "instagram_messages",
       "name": "Instagram Messages",
       "description_ja": "InstagramのDM",
+      "description_en": "Read, send, and manage Instagram direct messages",
       "tags": [
         "メッセージ",
         "SNS"
@@ -2031,6 +2177,7 @@
       "id": "instaport",
       "name": "Instaport",
       "description_ja": "ポートフォリオ・市場の調査・ニュース・決算",
+      "description_en": "Research your portfolio and markets, with news, earnings, and calendars",
       "tags": [
         "投資",
         "調査"
@@ -2042,6 +2189,7 @@
       "id": "instore",
       "name": "instore",
       "description_ja": "実店舗の在庫をリアルタイム確認（米国）",
+      "description_en": "Check real-time inventory at physical retail stores (United States)",
       "tags": [
         "ショッピング",
         "海外"
@@ -2056,6 +2204,7 @@
       "id": "intellist",
       "name": "Intellist",
       "description_ja": "チェックリスト・在庫リストの管理",
+      "description_en": "Manage checklists and inventory lists and check items off",
       "tags": [
         "タスク管理"
       ],
@@ -2066,6 +2215,7 @@
       "id": "introwise",
       "name": "Introwise",
       "description_ja": "コーチング／コンサル業務の予約・顧客・売上管理",
+      "description_en": "Manage coaching bookings, clients, payments, and revenue",
       "tags": [
         "営業"
       ],
@@ -2076,6 +2226,7 @@
       "id": "invitio",
       "name": "Invitio",
       "description_ja": "デジタル招待状の作成と出欠・座席・受付管理",
+      "description_en": "Create digital event invitations with RSVPs, seating, and check-in",
       "tags": [
         "イベント"
       ],
@@ -2086,6 +2237,7 @@
       "id": "ioconnex_document_converter",
       "name": "IOConnex Document Converter",
       "description_ja": "Webページ・PDF・画像・表計算のテキスト抽出と変換",
+      "description_en": "Extract text from web pages, PDFs, images, and spreadsheets",
       "tags": [
         "ファイル"
       ],
@@ -2096,6 +2248,7 @@
       "id": "jellypod",
       "name": "Jellypod",
       "description_ja": "ポッドキャスト・動画の生成と公開管理",
+      "description_en": "Generate podcasts, videos, and shorts, and manage episode publishing",
       "tags": [
         "音声"
       ],
@@ -2106,6 +2259,7 @@
       "id": "justpark",
       "name": "JustPark",
       "description_ja": "駐車場の検索（英国）",
+      "description_en": "Search for parking spaces and check your bookings (United Kingdom)",
       "tags": [
         "旅行",
         "海外"
@@ -2120,6 +2274,7 @@
       "id": "kaizer",
       "name": "Kaizer",
       "description_ja": "パーソナルトレーナー向けの顧客・ルーティン・決済管理",
+      "description_en": "For personal trainers: manage clients, training routines, bookings, and payments",
       "tags": [
         "健康",
         "決済"
@@ -2131,6 +2286,7 @@
       "id": "kakaopay",
       "name": "KakaoPay",
       "description_ja": "対応チェックアウトでKakaoPayアカウントによる支払い（韓国）",
+      "description_en": "Check out with your KakaoPay account where supported (South Korea)",
       "tags": [
         "決済",
         "海外"
@@ -2145,6 +2301,7 @@
       "id": "kavak",
       "name": "Kavak",
       "description_ja": "中古車の検索",
+      "description_en": "Search used car inventory and inspect vehicles and services",
       "tags": [
         "旅行",
         "ショッピング"
@@ -2156,6 +2313,7 @@
       "id": "keywordise",
       "name": "Keywordise",
       "description_ja": "求人検索と応募・設定管理",
+      "description_en": "Search job listings and manage your applications and account",
       "tags": [
         "タスク管理"
       ],
@@ -2166,6 +2324,7 @@
       "id": "klaviyo",
       "name": "Klaviyo",
       "description_ja": "メール・SMSマーケティング",
+      "description_en": "Manage email and SMS marketing campaigns, flows, lists, and reports",
       "tags": [
         "マーケティング",
         "メール"
@@ -2177,6 +2336,7 @@
       "id": "klook",
       "name": "Klook",
       "description_ja": "観光・テーマパークのチケット、ツアー、鉄道パス、eSIM、ホテルの検索・予約",
+      "description_en": "Search and book attraction tickets, tours, rail passes, eSIMs, and hotels",
       "tags": [
         "旅行",
         "イベント"
@@ -2188,6 +2348,7 @@
       "id": "klynx",
       "name": "Klynx",
       "description_ja": "事業写真からSNS投稿パックを作成・予約",
+      "description_en": "Turn business photos into social post packs and schedule them",
       "tags": [
         "SNS"
       ],
@@ -2198,6 +2359,7 @@
       "id": "krea",
       "name": "Krea",
       "description_ja": "画像・動画の生成",
+      "description_en": "Create images and video using a range of AI models",
       "tags": [
         "デザイン",
         "動画"
@@ -2209,6 +2371,7 @@
       "id": "kukini",
       "name": "Kukini",
       "description_ja": "献立・レシピ・買い物リストの管理",
+      "description_en": "Manage meal plans, recipes, shopping lists, and household calendars",
       "tags": [
         "食品"
       ],
@@ -2219,6 +2382,7 @@
       "id": "lemlist",
       "name": "lemlist",
       "description_ja": "営業メールのキャンペーン分析と送信ドメイン購入",
+      "description_en": "Analyze cold email campaigns and buy sending domains",
       "tags": [
         "営業",
         "メール"
@@ -2230,6 +2394,7 @@
       "id": "lemonpost",
       "name": "Lemonpost",
       "description_ja": "SNS投稿の作成・公開・分析",
+      "description_en": "Create, publish, and analyze social media posts",
       "tags": [
         "SNS"
       ],
@@ -2240,6 +2405,7 @@
       "id": "lena",
       "name": "Lena",
       "description_ja": "Meta広告キャンペーンの管理とクリエイティブ分析",
+      "description_en": "Manage Meta ad campaigns and analyze creative performance",
       "tags": [
         "マーケティング"
       ],
@@ -2250,6 +2416,7 @@
       "id": "life360",
       "name": "Life360",
       "description_ja": "家族の位置情報・滞在・移動・バッテリー確認",
+      "description_en": "Check family members' locations, stays, trips, and phone battery levels",
       "tags": [
         "住まい"
       ],
@@ -2260,6 +2427,7 @@
       "id": "linear",
       "name": "Linear",
       "description_ja": "開発プロジェクトの課題管理",
+      "description_en": "Manage development issues, projects, comments, and labels",
       "tags": [
         "開発"
       ],
@@ -2270,6 +2438,7 @@
       "id": "stripe-link",
       "name": "Link",
       "description_ja": "登録済みのカードでの支払い",
+      "description_en": "Pay merchants with a card saved in your Link wallet",
       "tags": [
         "決済"
       ],
@@ -2280,6 +2449,7 @@
       "id": "linko",
       "name": "Linko",
       "description_ja": "個人の知識ライブラリ（ノート・保存資料）の検索と整理",
+      "description_en": "Search and organize your personal knowledge library of notes and saved resources",
       "tags": [
         "メモ"
       ],
@@ -2290,6 +2460,7 @@
       "id": "litehost",
       "name": "Litehost",
       "description_ja": "HTMLやPDFを共有リンクとして公開",
+      "description_en": "Publish HTML, PDFs, and decks as shareable links",
       "tags": [
         "ファイル"
       ],
@@ -2300,6 +2471,7 @@
       "id": "local_falcon",
       "name": "Local Falcon",
       "description_ja": "地域検索の順位調査・口コミ管理",
+      "description_en": "Run local search ranking scans and manage business profile reviews",
       "tags": [
         "マーケティング"
       ],
@@ -2310,6 +2482,7 @@
       "id": "lookfantastic",
       "name": "LOOKFANTASTIC",
       "description_ja": "美容品の通販",
+      "description_en": "Shop beauty, skincare, and haircare; check orders and rewards points",
       "tags": [
         "ショッピング"
       ],
@@ -2320,6 +2493,7 @@
       "id": "lovable",
       "name": "Lovable",
       "description_ja": "アプリの開発・公開",
+      "description_en": "Create, edit, and deploy apps built with Lovable",
       "tags": [
         "開発"
       ],
@@ -2330,6 +2504,7 @@
       "id": "luau",
       "name": "Luau",
       "description_ja": "友だちの予定を合わせて集まりを計画",
+      "description_en": "Match friends' schedules and plan get-togethers with invitations and RSVPs",
       "tags": [
         "イベント"
       ],
@@ -2340,6 +2515,7 @@
       "id": "lugg",
       "name": "Lugg",
       "description_ja": "米国のオンデマンド引越しの見積もり・予約・キャンセル",
+      "description_en": "Get quotes, book, and cancel on-demand moving help (United States)",
       "tags": [
         "配送",
         "海外"
@@ -2354,6 +2530,7 @@
       "id": "luma",
       "name": "Luma",
       "description_ja": "イベントの作成・管理",
+      "description_en": "Create and manage events on Luma",
       "tags": [
         "イベント"
       ],
@@ -2364,6 +2541,7 @@
       "id": "mallary",
       "name": "Mallary",
       "description_ja": "複数SNSへの投稿・予約・分析",
+      "description_en": "Publish, schedule, and analyze posts across multiple social platforms",
       "tags": [
         "SNS"
       ],
@@ -2374,6 +2552,7 @@
       "id": "manifest",
       "name": "Manifest",
       "description_ja": "自宅の持ち物・保証・資産価値の在庫管理",
+      "description_en": "Inventory your belongings at home, with warranties and estimated values",
       "tags": [
         "住まい"
       ],
@@ -2384,6 +2563,7 @@
       "id": "manufact",
       "name": "Manufact",
       "description_ja": "ホストするMCPサーバーの管理",
+      "description_en": "Manage the MCP servers you host, including deploys, logs, and usage",
       "tags": [
         "開発"
       ],
@@ -2394,6 +2574,7 @@
       "id": "meltflex",
       "name": "MeltFlex",
       "description_ja": "インテリアデザイン・3D家具モデルの生成",
+      "description_en": "Generate interior designs and 3D furniture models",
       "tags": [
         "デザイン"
       ],
@@ -2404,6 +2585,7 @@
       "id": "mempipe",
       "name": "Mempipe",
       "description_ja": "文書の検索・引用付き回答・SQL検索",
+      "description_en": "Search your documents for cited answers and run SQL over stored data",
       "tags": [
         "データ管理"
       ],
@@ -2414,6 +2596,7 @@
       "id": "mercury",
       "name": "Mercury",
       "description_ja": "Mercuryの財務データ・予算・支払い管理",
+      "description_en": "View Mercury finances and manage budgets and payments",
       "tags": [
         "お金"
       ],
@@ -2424,6 +2607,7 @@
       "id": "messenger_read",
       "name": "Messenger",
       "description_ja": "メッセージの送受信",
+      "description_en": "Read, search, and send Facebook Messenger messages",
       "tags": [
         "メッセージ"
       ],
@@ -2434,6 +2618,7 @@
       "id": "meta_ads",
       "name": "Meta Business Manager",
       "description_ja": "Facebook・Instagramの広告管理",
+      "description_en": "Manage Facebook and Instagram advertising in Meta Business Manager",
       "tags": [
         "マーケティング"
       ],
@@ -2444,6 +2629,7 @@
       "id": "movemate",
       "name": "MoveMate",
       "description_ja": "筋トレの記録・メニュー管理",
+      "description_en": "Log strength workouts and manage training routines",
       "tags": [
         "健康"
       ],
@@ -2454,6 +2640,7 @@
       "id": "muse_mail",
       "name": "Muse Mail",
       "description_ja": "Muse専用のメール",
+      "description_en": "Muse's own mailbox for forwarded mail and sending email",
       "tags": [
         "メール"
       ],
@@ -2464,6 +2651,7 @@
       "id": "myprotein",
       "name": "MYPROTEIN",
       "description_ja": "サプリメント・スポーツ用品",
+      "description_en": "Shop supplements and sports nutrition from MYPROTEIN",
       "tags": [
         "ショッピング"
       ],
@@ -2474,6 +2662,7 @@
       "id": "myrealtrip_inc",
       "name": "Myrealtrip",
       "description_ja": "航空券・宿泊・ツアー・アクティビティの検索（韓国）",
+      "description_en": "Search flights, stays, tours, and activities (South Korea)",
       "tags": [
         "旅行",
         "海外"
@@ -2488,6 +2677,7 @@
       "id": "networkos",
       "name": "NetworkOS",
       "description_ja": "人脈グラフの検索・再会リマインド・紹介文の下書き",
+      "description_en": "Search your relationship graph, get reconnect reminders, and draft introductions",
       "tags": [
         "営業"
       ],
@@ -2498,6 +2688,7 @@
       "id": "nikky",
       "name": "Nikky (日記習慣)",
       "description_ja": "日記と名言の記録・振り返り・整理",
+      "description_en": "Record, revisit, and organize diary entries and favorite quotes",
       "tags": [
         "メモ"
       ],
@@ -2508,6 +2699,7 @@
       "id": "notion",
       "name": "Notion",
       "description_ja": "メモ・データベース管理",
+      "description_en": "Manage notes and databases in your Notion workspace",
       "tags": [
         "メモ",
         "データ管理"
@@ -2519,6 +2711,7 @@
       "id": "novade",
       "name": "Novade",
       "description_ja": "建設・現場向けフォーム・ワークフロー・ダッシュボード管理",
+      "description_en": "Manage construction forms, workflows, and dashboards for field teams",
       "tags": [
         "タスク管理"
       ],
@@ -2529,6 +2722,7 @@
       "id": "nyc_rsvps",
       "name": "NYC RSVPs",
       "description_ja": "NYCレストランの予約タイミング調査",
+      "description_en": "Research when New York City restaurant reservations open up (United States)",
       "tags": [
         "食品",
         "海外"
@@ -2543,6 +2737,7 @@
       "id": "omakase",
       "name": "Omakase",
       "description_ja": "日本の企業データと名刺管理",
+      "description_en": "Japanese company data and business card management (Japan)",
       "tags": [
         "営業"
       ],
@@ -2556,6 +2751,7 @@
       "id": "onsa",
       "name": "Onsa",
       "description_ja": "見込み客開拓とアウトリーチの分析",
+      "description_en": "Find prospects and analyze outreach performance",
       "tags": [
         "営業"
       ],
@@ -2566,6 +2762,7 @@
       "id": "opendoor",
       "name": "Opendoor",
       "description_ja": "住宅の査定・売却比較",
+      "description_en": "Estimate your home's value and compare selling options",
       "tags": [
         "住まい"
       ],
@@ -2576,6 +2773,7 @@
       "id": "opentable",
       "name": "OpenTable",
       "description_ja": "レストランの予約",
+      "description_en": "Find restaurants and make, change, or cancel reservations",
       "tags": [
         "食品"
       ],
@@ -2586,6 +2784,7 @@
       "id": "opusclip",
       "name": "OpusClip",
       "description_ja": "SNS用ショート動画の作成",
+      "description_en": "Turn long videos into short clips for social media",
       "tags": [
         "動画"
       ],
@@ -2596,6 +2795,7 @@
       "id": "ors_clean",
       "name": "ORS Clean",
       "description_ja": "外壁清掃サービスの検索と見積もり依頼（米国）",
+      "description_en": "Find exterior cleaning services and request quotes (United States)",
       "tags": [
         "住まい",
         "海外"
@@ -2610,6 +2810,7 @@
       "id": "otter",
       "name": "Otter",
       "description_ja": "会議の文字起こし・会話の検索",
+      "description_en": "Search meeting transcripts and recorded conversations",
       "tags": [
         "会議"
       ],
@@ -2620,6 +2821,7 @@
       "id": "outlook_calendar",
       "name": "Outlook Calendar",
       "description_ja": "Outlookの予定管理",
+      "description_en": "Manage your Outlook calendar and meeting invitations",
       "tags": [
         "予定"
       ],
@@ -2630,6 +2832,7 @@
       "id": "outlook_contacts",
       "name": "Outlook Contacts",
       "description_ja": "Outlookの連絡先管理",
+      "description_en": "Manage your Outlook contacts and their details",
       "tags": [
         "メール"
       ],
@@ -2640,6 +2843,7 @@
       "id": "outlook_mail",
       "name": "Outlook Mail",
       "description_ja": "Outlookのメール管理",
+      "description_en": "Read, search, and send email in Outlook",
       "tags": [
         "メール"
       ],
@@ -2650,6 +2854,7 @@
       "id": "ozvermont_southern_vermont_stays",
       "name": "Ozvermont Southern Vermont Stays",
       "description_ja": "バーモント南部の宿泊検索・予約（米国）",
+      "description_en": "Search and book stays in southern Vermont (United States)",
       "tags": [
         "旅行",
         "海外"
@@ -2664,6 +2869,7 @@
       "id": "pandadoc",
       "name": "PandaDoc",
       "description_ja": "文書・見積書の作成・送信",
+      "description_en": "Create and send documents and quotes with PandaDoc",
       "tags": [
         "文書"
       ],
@@ -2674,6 +2880,7 @@
       "id": "pantry_persona",
       "name": "Pantry Persona",
       "description_ja": "食品庫・献立・買い物リストの管理",
+      "description_en": "Track your pantry, plan meals, and build shopping lists",
       "tags": [
         "食品"
       ],
@@ -2684,6 +2891,7 @@
       "id": "pantryfy",
       "name": "Pantryfy",
       "description_ja": "食品庫・賞味期限・献立の管理",
+      "description_en": "Manage pantry items, expiry dates, and meal plans",
       "tags": [
         "食品"
       ],
@@ -2694,6 +2902,7 @@
       "id": "paperoffice_ai",
       "name": "PaperOffice AI",
       "description_ja": "文書整理・請求書データの抽出",
+      "description_en": "Organize documents and extract data from invoices and receipts",
       "tags": [
         "文書",
         "データ管理"
@@ -2705,6 +2914,7 @@
       "id": "partypal",
       "name": "PartyPal",
       "description_ja": "パーティーの計画・招待・予算管理",
+      "description_en": "Plan parties with invitations, guest lists, and budgets",
       "tags": [
         "イベント"
       ],
@@ -2715,6 +2925,7 @@
       "id": "paypal",
       "name": "PayPal",
       "description_ja": "PayPalでの支払い",
+      "description_en": "Check out with your PayPal account where supported",
       "tags": [
         "決済"
       ],
@@ -2725,6 +2936,7 @@
       "id": "pcexpress",
       "name": "PCExpress",
       "description_ja": "食料品の買い物（カナダ）",
+      "description_en": "Shop for groceries online (Canada)",
       "tags": [
         "食品",
         "海外"
@@ -2739,6 +2951,7 @@
       "id": "peloton",
       "name": "Peloton",
       "description_ja": "ワークアウトの検索",
+      "description_en": "Find Peloton workout classes and manage your schedule",
       "tags": [
         "健康"
       ],
@@ -2749,6 +2962,7 @@
       "id": "peristyle_grocery_cart",
       "name": "Peristyle Grocery Cart",
       "description_ja": "レシピ・献立から食料品カートを作成",
+      "description_en": "Convert recipes and meal plans into a ready grocery cart",
       "tags": [
         "食品"
       ],
@@ -2759,6 +2973,7 @@
       "id": "poppy",
       "name": "Personal Agent Protocol",
       "description_ja": "企業APIとの連携基盤",
+      "description_en": "Connect to company APIs through the Personal Agent Protocol",
       "tags": [
         "自動化"
       ],
@@ -2769,6 +2984,7 @@
       "id": "perspective_ai",
       "name": "Perspective AI",
       "description_ja": "AIインタビュー調査の設計・実施・分析",
+      "description_en": "Design, run, and analyze AI interview research",
       "tags": [
         "調査"
       ],
@@ -2779,6 +2995,7 @@
       "id": "pethubble",
       "name": "PetHubble",
       "description_ja": "犬猫の健康・投薬・通院の記録管理",
+      "description_en": "Track your dog's or cat's health, medication, and vet visits",
       "tags": [
         "健康"
       ],
@@ -2789,6 +3006,7 @@
       "id": "philips_hue",
       "name": "Philips Hue",
       "description_ja": "スマート照明の操作",
+      "description_en": "Control Philips Hue smart lights, rooms, and scenes",
       "tags": [
         "住まい"
       ],
@@ -2799,6 +3017,7 @@
       "id": "piki",
       "name": "Piki",
       "description_ja": "メキシコの中古品マーケットでの売買",
+      "description_en": "Buy and sell second-hand items on a Mexican marketplace (Latin America)",
       "tags": [
         "ショッピング",
         "海外"
@@ -2813,6 +3032,7 @@
       "id": "pixmoto_recipe_videos",
       "name": "Pixmoto Recipe Videos",
       "description_ja": "レシピ動画と料理のヒント",
+      "description_en": "Recipe videos and cooking ideas from Pixmoto",
       "tags": [
         "食品",
         "動画"
@@ -2824,6 +3044,7 @@
       "id": "places",
       "name": "Places Search",
       "description_ja": "施設・店舗の検索",
+      "description_en": "Search for places and businesses with hours, ratings, and reviews",
       "tags": [
         "旅行",
         "調査"
@@ -2835,6 +3056,7 @@
       "id": "playdrop",
       "name": "PlayDrop",
       "description_ja": "ブラウザゲームの公開・更新・共有リンク",
+      "description_en": "Publish and update browser games with shareable play links",
       "tags": [
         "開発"
       ],
@@ -2845,6 +3067,7 @@
       "id": "pod_benchmark",
       "name": "POD Benchmark",
       "description_ja": "プリントオンデマンド商品・業者の比較",
+      "description_en": "Benchmark print-on-demand products, suppliers, and pricing",
       "tags": [
         "ショッピング"
       ],
@@ -2855,6 +3078,7 @@
       "id": "pointbagel",
       "name": "PointBagel: Credit Card Rewards",
       "description_ja": "クレジットカードのポイント管理と最適なカード提案",
+      "description_en": "Track credit card points and get advice on which card to use",
       "tags": [
         "お金"
       ],
@@ -2865,6 +3089,7 @@
       "id": "pool",
       "name": "Pool",
       "description_ja": "残高・プール・デビットカードの管理",
+      "description_en": "Check balances and manage Pools and debit cards",
       "tags": [
         "お金",
         "決済"
@@ -2876,6 +3101,7 @@
       "id": "poptin",
       "name": "Poptin - Email Marketing & Pop Ups",
       "description_ja": "ニュースレターと登録フォームの効果測定",
+      "description_en": "Measure newsletter and signup-form performance with Poptin",
       "tags": [
         "マーケティング"
       ],
@@ -2886,6 +3112,7 @@
       "id": "postiz",
       "name": "Postiz",
       "description_ja": "SNS投稿の下書き・予約・動画の短尺化",
+      "description_en": "Draft and schedule social posts and clip long videos",
       "tags": [
         "SNS"
       ],
@@ -2896,6 +3123,7 @@
       "id": "postpone",
       "name": "Postpone",
       "description_ja": "SNS投稿の予約・最適な投稿時間の提案",
+      "description_en": "Schedule social posts and find the best times to publish",
       "tags": [
         "SNS"
       ],
@@ -2906,6 +3134,7 @@
       "id": "printify",
       "name": "Printify",
       "description_ja": "オリジナル商品の制作・販売・発送",
+      "description_en": "Create, sell, and fulfill print-on-demand products",
       "tags": [
         "ショッピング"
       ],
@@ -2916,6 +3145,7 @@
       "id": "prophecy_ai",
       "name": "Prophecy AI",
       "description_ja": "MLB・NFL・NBA・NHLの成績・順位・スタッツ（米国）",
+      "description_en": "Scores, standings, and stats for MLB, NFL, NBA, and NHL (United States)",
       "tags": [
         "調査",
         "海外"
@@ -2930,6 +3160,7 @@
       "id": "quickbooks",
       "name": "QuickBooks",
       "description_ja": "会計・請求書・給与管理",
+      "description_en": "Manage accounting, invoices, and payroll in QuickBooks",
       "tags": [
         "お金"
       ],
@@ -2940,6 +3171,7 @@
       "id": "radisson_hotel_group",
       "name": "Radisson Hotel Group",
       "description_ja": "ラディソンホテルの検索・料金・予約リンク",
+      "description_en": "Search Radisson hotels with rates and links to book",
       "tags": [
         "旅行"
       ],
@@ -2950,6 +3182,7 @@
       "id": "rankify",
       "name": "Rankify",
       "description_ja": "サイトのSEOスコア・順位・AI検索での見え方",
+      "description_en": "Check your site's SEO score, keyword rankings, and visibility in AI search",
       "tags": [
         "マーケティング"
       ],
@@ -2960,6 +3193,7 @@
       "id": "rappi_mcp",
       "name": "Rappi",
       "description_ja": "フードデリバリー（メキシコ）",
+      "description_en": "Browse restaurants and prepare a food delivery cart to check out in Rappi (Latin America)",
       "tags": [
         "食品",
         "配送",
@@ -2975,6 +3209,7 @@
       "id": "readezvous",
       "name": "Readezvous",
       "description_ja": "読書会の本棚・投票・会合・出欠管理",
+      "description_en": "Manage your book club's shelf, polls, meetings, and RSVPs",
       "tags": [
         "学習",
         "イベント"
@@ -2986,6 +3221,7 @@
       "id": "readwise_mcp",
       "name": "Readwise",
       "description_ja": "読書ハイライトの整理",
+      "description_en": "Organize reading highlights, daily reviews, and read-later articles",
       "tags": [
         "学習"
       ],
@@ -2996,6 +3232,7 @@
       "id": "relay",
       "name": "Relay",
       "description_ja": "ライブコマース横断の商品検索・比較",
+      "description_en": "Search and compare products across live commerce sources",
       "tags": [
         "ショッピング"
       ],
@@ -3006,6 +3243,7 @@
       "id": "rememberthemilk",
       "name": "Remember The Milk",
       "description_ja": "タスク・リスト管理",
+      "description_en": "Manage tasks, lists, tags, notes, and reminders",
       "tags": [
         "タスク管理"
       ],
@@ -3016,6 +3254,7 @@
       "id": "rentradar",
       "name": "RentRadar",
       "description_ja": "賃貸物件の検索・比較（カナダ）",
+      "description_en": "Find and compare rental listings (Canada)",
       "tags": [
         "住まい",
         "海外"
@@ -3030,6 +3269,7 @@
       "id": "replit",
       "name": "Replit",
       "description_ja": "アプリの開発・公開",
+      "description_en": "Build, update, and publish apps from a description",
       "tags": [
         "開発"
       ],
@@ -3040,6 +3280,7 @@
       "id": "rescale",
       "name": "ReScale",
       "description_ja": "不動産リードとワークスペース記録の管理",
+      "description_en": "Manage real estate leads and workspace records",
       "tags": [
         "住まい"
       ],
@@ -3050,6 +3291,7 @@
       "id": "revup",
       "name": "Revup",
       "description_ja": "プレゼント企画・プロモーションの作成・管理",
+      "description_en": "Create and manage giveaways and promotions, and check entry metrics",
       "tags": [
         "マーケティング"
       ],
@@ -3060,6 +3302,7 @@
       "id": "royalbook",
       "name": "RoyalBook",
       "description_ja": "理容師の予約・顧客・売上・レビュー管理",
+      "description_en": "Manage barber bookings, clients, sales, and reviews",
       "tags": [
         "営業"
       ],
@@ -3070,6 +3313,7 @@
       "id": "runway_mcp",
       "name": "Runway",
       "description_ja": "動画・画像の生成",
+      "description_en": "Generate and edit videos and images with AI",
       "tags": [
         "動画",
         "デザイン"
@@ -3081,6 +3325,7 @@
       "id": "ryanair",
       "name": "Ryanair",
       "description_ja": "最安運賃・路線の検索と予約リンク",
+      "description_en": "Search cheapest Ryanair fares and routes, with links to book",
       "tags": [
         "旅行"
       ],
@@ -3091,6 +3336,7 @@
       "id": "ryze_ai",
       "name": "Ryze AI",
       "description_ja": "広告費・マーケティングの分析・管理",
+      "description_en": "Analyze and manage ad spend and marketing performance",
       "tags": [
         "マーケティング"
       ],
@@ -3101,6 +3347,7 @@
       "id": "salesforce",
       "name": "Salesforce",
       "description_ja": "CRMデータへの質問と操作（商談・活動の確認など）",
+      "description_en": "Ask questions and take action across your Salesforce CRM data, such as deals and recent activity",
       "tags": [
         "営業"
       ],
@@ -3111,6 +3358,7 @@
       "id": "salonrenter",
       "name": "SalonRenter for Muse",
       "description_ja": "美容・理容向けサロン物件の検索と見学依頼",
+      "description_en": "Search salon suites and booths for beauty and barber professionals and request tours",
       "tags": [
         "住まい"
       ],
@@ -3121,6 +3369,7 @@
       "id": "secondpage",
       "name": "SecondPage",
       "description_ja": "会話からWebページ・スライドを作成・共有",
+      "description_en": "Create and share web pages and slide decks from your conversations",
       "tags": [
         "開発"
       ],
@@ -3131,6 +3380,7 @@
       "id": "seller_profit_doctor",
       "name": "Seller Profit Doctor",
       "description_ja": "Etsy・Shopify・Amazonセラー向けの利益診断・管理",
+      "description_en": "Profit diagnosis and management for Etsy, Shopify, and Amazon sellers",
       "tags": [
         "お金"
       ],
@@ -3141,6 +3391,7 @@
       "id": "sengi",
       "name": "Sengi",
       "description_ja": "採用候補者リストの作成・スコアリング",
+      "description_en": "Build and score candidate long lists for recruiting",
       "tags": [
         "タスク管理"
       ],
@@ -3151,6 +3402,7 @@
       "id": "sentisense",
       "name": "SentiSense",
       "description_ja": "米国株・ETFの株価・センチメント調査",
+      "description_en": "Research US stocks and ETFs with prices and sentiment data (United States)",
       "tags": [
         "投資",
         "海外"
@@ -3165,6 +3417,7 @@
       "id": "sentworth",
       "name": "Sentworth",
       "description_ja": "X・Instagram・TikTok等への投稿予約・スレッド作成",
+      "description_en": "Schedule posts and build threads for X, Instagram, TikTok, and more",
       "tags": [
         "SNS"
       ],
@@ -3175,6 +3428,7 @@
       "id": "sequenzy",
       "name": "Sequenzy",
       "description_ja": "メールマーケティングのキャンペーン・配信管理",
+      "description_en": "Manage email marketing campaigns, sequences, and subscribers",
       "tags": [
         "マーケティング",
         "メール"
@@ -3186,6 +3440,7 @@
       "id": "servicepros_hub",
       "name": "ServicePros Hub",
       "description_ja": "業者のスケジュール・顧客・業務管理",
+      "description_en": "Manage schedules, customers, and business activity for service pros",
       "tags": [
         "タスク管理"
       ],
@@ -3196,6 +3451,7 @@
       "id": "shelvio",
       "name": "Shelvio",
       "description_ja": "リセール出品の管理・eBay連携",
+      "description_en": "Manage resale listings, with publishing to eBay",
       "tags": [
         "ショッピング"
       ],
@@ -3206,6 +3462,7 @@
       "id": "shop-pay",
       "name": "Shop Pay",
       "description_ja": "Shop Payでの支払い",
+      "description_en": "Check out using a card stored in your Shop Pay wallet",
       "tags": [
         "決済"
       ],
@@ -3216,6 +3473,7 @@
       "id": "shopback_mcp",
       "name": "ShopBack",
       "description_ja": "キャッシュバック",
+      "description_en": "Earn cashback and find offers when shopping through ShopBack",
       "tags": [
         "ショッピング"
       ],
@@ -3226,6 +3484,7 @@
       "id": "shopee",
       "name": "Shopee",
       "description_ja": "商品検索・出品確認・注文価格の見積もりができるEC（東南アジア）",
+      "description_en": "Search products, view listings, and estimate order prices on the Southeast Asian marketplace (Southeast Asia)",
       "tags": [
         "ショッピング",
         "海外"
@@ -3240,6 +3499,7 @@
       "id": "shopify",
       "name": "Shopify",
       "description_ja": "オンラインストアの運営",
+      "description_en": "Set up and run an online store on Shopify",
       "tags": [
         "ショッピング"
       ],
@@ -3250,6 +3510,7 @@
       "id": "meta_catalog_search",
       "name": "Shopping search",
       "description_ja": "Metaの商品カタログ検索",
+      "description_en": "Search products across many merchants in Meta's catalog",
       "tags": [
         "ショッピング"
       ],
@@ -3260,6 +3521,7 @@
       "id": "shopsbuilder",
       "name": "ShopsBuilder",
       "description_ja": "オンラインストアの開設・運営管理",
+      "description_en": "Set up and manage an online store, products, and orders",
       "tags": [
         "ショッピング"
       ],
@@ -3270,6 +3532,7 @@
       "id": "siftivo",
       "name": "Siftivo",
       "description_ja": "本・著者・シリーズの検索と読書管理",
+      "description_en": "Search books, authors, and series, and manage your reading library",
       "tags": [
         "学習"
       ],
@@ -3280,6 +3543,7 @@
       "id": "siteship",
       "name": "SiteShip: Business Websites",
       "description_ja": "事業用Webサイトの作成・更新",
+      "description_en": "Create and update a website for your business",
       "tags": [
         "開発"
       ],
@@ -3290,6 +3554,7 @@
       "id": "slack",
       "name": "Slack",
       "description_ja": "チームチャット",
+      "description_en": "Search and read Slack messages, and send or schedule your own",
       "tags": [
         "メッセージ"
       ],
@@ -3300,6 +3565,7 @@
       "id": "snipd",
       "name": "Snipd",
       "description_ja": "ポッドキャストのスニップ（抜粋）管理と再生",
+      "description_en": "Manage podcast snips and control what plays next",
       "tags": [
         "音声"
       ],
@@ -3310,6 +3576,7 @@
       "id": "soclever",
       "name": "soclever",
       "description_ja": "資料から構造化コースを作成・共有",
+      "description_en": "Turn documents and other material into structured courses to share",
       "tags": [
         "学習"
       ],
@@ -3320,6 +3587,7 @@
       "id": "solmarrow",
       "name": "SolMarrow",
       "description_ja": "SNS投稿の計画・予約・管理",
+      "description_en": "Plan, schedule, and manage social media posts",
       "tags": [
         "SNS"
       ],
@@ -3330,6 +3598,7 @@
       "id": "sorted_travel",
       "name": "Sorted Travel - Find Better Trips",
       "description_ja": "旅行先の提案・時期・天気・ビザ要件の調査",
+      "description_en": "Discover travel destinations, best times to visit, weather, and visa requirements",
       "tags": [
         "旅行"
       ],
@@ -3340,6 +3609,7 @@
       "id": "sos_invoice",
       "name": "SOS Invoice",
       "description_ja": "請求書・見積・入金・在庫・収支の管理",
+      "description_en": "Manage invoices, estimates, payments, inventory, and business finances",
       "tags": [
         "お金"
       ],
@@ -3350,6 +3620,7 @@
       "id": "source_verified_tax",
       "name": "Source Verified Tax by ai2fin",
       "description_ja": "出典付きの税務計算と税金・お金の管理（ai2fin）",
+      "description_en": "Source-cited tax calculations and tax and money management by ai2fin",
       "tags": [
         "お金"
       ],
@@ -3360,6 +3631,7 @@
       "id": "sparkl_gg",
       "name": "Sparkl.gg",
       "description_ja": "トレカの市場価格・値動き・発売日",
+      "description_en": "Look up trading card market prices, price moves, and release dates",
       "tags": [
         "ショッピング"
       ],
@@ -3370,6 +3642,7 @@
       "id": "speakapp",
       "name": "SpeakApp",
       "description_ja": "会議録音の要約・アクション抽出・フォローアップ文案",
+      "description_en": "Summarize meeting recordings, extract action items, and draft follow-ups",
       "tags": [
         "会議"
       ],
@@ -3380,6 +3653,7 @@
       "id": "spill_singapore_deals",
       "name": "Spill: Singapore Deals",
       "description_ja": "シンガポールのセール・お得情報",
+      "description_en": "Discover sales and deals in Singapore (Southeast Asia)",
       "tags": [
         "ショッピング",
         "海外"
@@ -3394,6 +3668,7 @@
       "id": "spotify",
       "name": "Spotify",
       "description_ja": "音楽・ポッドキャストの再生",
+      "description_en": "Search and play music, audiobooks, and podcasts",
       "tags": [
         "音声"
       ],
@@ -3404,6 +3679,7 @@
       "id": "spreeflo",
       "name": "Spreeflo",
       "description_ja": "マーケティング・CRMデータの分析・管理",
+      "description_en": "Analyze and manage marketing and CRM data",
       "tags": [
         "マーケティング"
       ],
@@ -3414,6 +3690,7 @@
       "id": "starbucks",
       "name": "Starbucks",
       "description_ja": "商品のおすすめ、ピックアップ注文、スターバックスカードへのチャージ（米国）",
+      "description_en": "Get item recommendations, place pickup orders, and reload Starbucks Cards (United States)",
       "tags": [
         "食品",
         "海外"
@@ -3428,6 +3705,7 @@
       "id": "staythere",
       "name": "StayThere",
       "description_ja": "バケーションレンタルの直接予約・見積もり",
+      "description_en": "Search direct-booking vacation rentals and get live price quotes",
       "tags": [
         "旅行"
       ],
@@ -3438,6 +3716,7 @@
       "id": "stayvisible",
       "name": "StayVisible",
       "description_ja": "コスタリカ・サマラのバケーションレンタル検索",
+      "description_en": "Explore vacation rentals in Sámara, Costa Rica (Latin America)",
       "tags": [
         "旅行",
         "海外"
@@ -3452,6 +3731,7 @@
       "id": "stocklens",
       "name": "StockLens",
       "description_ja": "企業のスコアと分析",
+      "description_en": "Look up company scores and stock analyses",
       "tags": [
         "投資"
       ],
@@ -3462,6 +3742,7 @@
       "id": "stripe",
       "name": "Stripe",
       "description_ja": "事業者向け決済サービスの管理",
+      "description_en": "Manage Stripe customers, products, payments, subscriptions, and payouts",
       "tags": [
         "決済"
       ],
@@ -3472,6 +3753,7 @@
       "id": "studocu",
       "name": "Studocu",
       "description_ja": "学習資料・過去問の検索",
+      "description_en": "Find study documents and past exams, and generate practice quizzes",
       "tags": [
         "学習"
       ],
@@ -3482,6 +3764,7 @@
       "id": "subo_the_survey_bot",
       "name": "Subo the Survey Bot",
       "description_ja": "コミュニティ向けアンケートボット",
+      "description_en": "Run surveys in your community with a survey bot",
       "tags": [
         "データ管理"
       ],
@@ -3492,6 +3775,7 @@
       "id": "super_ai",
       "name": "Super AI",
       "description_ja": "ブラウザ自動化・Android操作などのAIエージェント連携",
+      "description_en": "Connect AI agents for browser automation and Android device control",
       "tags": [
         "自動化"
       ],
@@ -3502,6 +3786,7 @@
       "id": "superhuman",
       "name": "Superhuman Mail",
       "description_ja": "メールの整理・送信",
+      "description_en": "Read, organize, draft, and send email in Superhuman",
       "tags": [
         "メール"
       ],
@@ -3512,6 +3797,7 @@
       "id": "swarm_by_foursquare",
       "name": "Swarm by Foursquare",
       "description_ja": "Swarmのチェックイン管理",
+      "description_en": "Work with your Swarm check-ins",
       "tags": [
         "SNS"
       ],
@@ -3522,6 +3808,7 @@
       "id": "sweetgreen",
       "name": "Sweetgreen",
       "description_ja": "米国のサラダ店の注文",
+      "description_en": "Order from Sweetgreen salad restaurants (United States)",
       "tags": [
         "食品",
         "海外"
@@ -3536,6 +3823,7 @@
       "id": "tabico",
       "name": "Tabico",
       "description_ja": "旅行プラン・旅程の作成・管理",
+      "description_en": "Build and manage trip itineraries, expenses, and packing lists",
       "tags": [
         "旅行"
       ],
@@ -3546,6 +3834,7 @@
       "id": "tai_ecosistema",
       "name": "TAI - Ecosistema Inteligente",
       "description_ja": "加盟店の活動確認とキャンペーン管理",
+      "description_en": "Review merchant activity and manage campaigns",
       "tags": [
         "マーケティング"
       ],
@@ -3556,6 +3845,7 @@
       "id": "tailscale",
       "name": "Tailscale",
       "description_ja": "自宅・社内ネットワークへの接続",
+      "description_en": "Connect to your home or office network over Tailscale",
       "tags": [
         "開発"
       ],
@@ -3566,6 +3856,7 @@
       "id": "taim",
       "name": "Taim",
       "description_ja": "個人メモ・スレッド・タスクの検索・管理",
+      "description_en": "Search and manage your personal notes, threads, and tasks",
       "tags": [
         "メモ",
         "タスク管理"
@@ -3577,6 +3868,7 @@
       "id": "tella",
       "name": "Tella",
       "description_ja": "画面録画の管理・編集・文字起こし",
+      "description_en": "Manage, edit, and get transcripts of your screen recordings",
       "tags": [
         "動画",
         "会議"
@@ -3588,6 +3880,7 @@
       "id": "tern_visa",
       "name": "Tern Australian Visa Info",
       "description_ja": "豪州ビザの処理期間・費用・政策更新",
+      "description_en": "Check Australian visa processing times, fees, and policy updates (Australia)",
       "tags": [
         "旅行",
         "海外"
@@ -3602,6 +3895,7 @@
       "id": "tessie",
       "name": "Tessie",
       "description_ja": "Tesla車両の状態確認",
+      "description_en": "Check your Tesla vehicle's status and battery",
       "tags": [
         "旅行"
       ],
@@ -3612,6 +3906,7 @@
       "id": "testbunny",
       "name": "TestBunny",
       "description_ja": "ストアのA/Bテスト・改善レビュー",
+      "description_en": "Run A/B tests and conversion reviews to improve your store",
       "tags": [
         "マーケティング"
       ],
@@ -3622,6 +3917,7 @@
       "id": "testerswap",
       "name": "TesterSwap",
       "description_ja": "アプリテストの管理と獲得クレジット",
+      "description_en": "Manage app testing and the credits you earn",
       "tags": [
         "開発"
       ],
@@ -3632,6 +3928,7 @@
       "id": "textforge",
       "name": "TextForge",
       "description_ja": "Tシャツデザインの作成と管理",
+      "description_en": "Create and manage T-shirt designs in your library",
       "tags": [
         "デザイン"
       ],
@@ -3642,6 +3939,7 @@
       "id": "the_meal_plan_vault",
       "name": "The Meal Plan Vault",
       "description_ja": "レシピ・献立・パントリー・買い物リストの連動管理",
+      "description_en": "Manage recipes, meal plans, pantry stock, and grocery lists together",
       "tags": [
         "食品"
       ],
@@ -3652,6 +3950,7 @@
       "id": "the_prompting_company",
       "name": "The Prompting Company",
       "description_ja": "AI検索での自社製品の言及・評価分析",
+      "description_en": "Analyze how AI search engines mention and rate your product",
       "tags": [
         "調査"
       ],
@@ -3662,6 +3961,7 @@
       "id": "thetravelclub_ai",
       "name": "TheTravelClub.ai",
       "description_ja": "ホテル・ヴィラの会員価格と一般価格の比較",
+      "description_en": "Compare member and public rates for hotels and villas",
       "tags": [
         "旅行"
       ],
@@ -3672,6 +3972,7 @@
       "id": "threads",
       "name": "Threads",
       "description_ja": "投稿・フィード",
+      "description_en": "Read Threads posts and feeds, and publish your own posts",
       "tags": [
         "SNS"
       ],
@@ -3682,6 +3983,7 @@
       "id": "threads_messages",
       "name": "Threads Messages",
       "description_ja": "ThreadsのDM・メッセージリクエストの操作",
+      "description_en": "Read and manage your Threads direct messages and message requests",
       "tags": [
         "メッセージ",
         "SNS"
@@ -3693,6 +3995,7 @@
       "id": "ticketmaster",
       "name": "Ticketmaster",
       "description_ja": "イベントチケットの検索",
+      "description_en": "Search events and compare tickets, seats, and prices on Ticketmaster",
       "tags": [
         "イベント"
       ],
@@ -3703,6 +4006,7 @@
       "id": "timeline_trips_places",
       "name": "Timeline: Trips & Places",
       "description_ja": "iPhoneの位置履歴から行動を振り返り・整理",
+      "description_en": "Review and organize your movements from iPhone location history",
       "tags": [
         "旅行"
       ],
@@ -3713,6 +4017,7 @@
       "id": "tix_au",
       "name": "TIX – theatre and live event ticket deals",
       "description_ja": "演劇・ライブのチケット割引情報（豪州）",
+      "description_en": "Find discounted theatre and live event tickets (Australia)",
       "tags": [
         "イベント",
         "海外"
@@ -3727,6 +4032,7 @@
       "id": "todoist",
       "name": "Todoist",
       "description_ja": "タスク管理",
+      "description_en": "Manage your Todoist tasks, projects, and reminders",
       "tags": [
         "タスク管理"
       ],
@@ -3737,6 +4043,7 @@
       "id": "total_parks",
       "name": "Total Parks",
       "description_ja": "ホリデーパークの空き・料金検索（豪州）",
+      "description_en": "Search holiday parks with live availability and prices (Australia)",
       "tags": [
         "旅行",
         "海外"
@@ -3751,6 +4058,7 @@
       "id": "tpc_benchmarks",
       "name": "TPC Benchmarks",
       "description_ja": "開発者向けAPIのエージェント統合ベンチマーク",
+      "description_en": "Look up agent-integration benchmarks for developer APIs and tools",
       "tags": [
         "開発"
       ],
@@ -3761,6 +4069,7 @@
       "id": "trainingdojo",
       "name": "TrainingDojo",
       "description_ja": "トレーニング計画・履歴・ウェルネス管理",
+      "description_en": "Plan training and track your history, activities, and wellness",
       "tags": [
         "健康"
       ],
@@ -3771,6 +4080,7 @@
       "id": "trustandwill",
       "name": "Trust & Will",
       "description_ja": "遺産計画の確認",
+      "description_en": "Check the status of your estate plan",
       "tags": [
         "お金"
       ],
@@ -3781,6 +4091,7 @@
       "id": "trvlrr",
       "name": "Trvlrr",
       "description_ja": "旅行の計画と整理",
+      "description_en": "Plan and organize your trips",
       "tags": [
         "旅行"
       ],
@@ -3791,6 +4102,7 @@
       "id": "turkish_airlines",
       "name": "Turkish Airlines",
       "description_ja": "ターキッシュ エアラインズの便検索・運行状況・予約確認",
+      "description_en": "Search Turkish Airlines flights, check flight status, and look up bookings",
       "tags": [
         "旅行"
       ],
@@ -3801,6 +4113,7 @@
       "id": "typeform",
       "name": "Typeform",
       "description_ja": "フォーム・アンケートの作成",
+      "description_en": "Build forms and surveys and analyze their responses",
       "tags": [
         "データ管理"
       ],
@@ -3811,6 +4124,7 @@
       "id": "uber_courier",
       "name": "Uber (Courier)",
       "description_ja": "Uberを利用した荷物の配送",
+      "description_en": "Book and track parcel deliveries through Uber Courier",
       "tags": [
         "配送"
       ],
@@ -3821,6 +4135,7 @@
       "id": "ucp",
       "name": "UCP",
       "description_ja": "Metaの商品カタログ経由での購入",
+      "description_en": "Find and buy products from Meta's catalog with direct checkout",
       "tags": [
         "ショッピング"
       ],
@@ -3831,6 +4146,7 @@
       "id": "vercel",
       "name": "Vercel",
       "description_ja": "Webサイトの公開・運用",
+      "description_en": "Deploy and manage websites and web apps on Vercel",
       "tags": [
         "開発"
       ],
@@ -3841,6 +4157,7 @@
       "id": "vidiq_mcp",
       "name": "vidIQ",
       "description_ja": "YouTubeの分析・調査",
+      "description_en": "Research YouTube channels, videos, and keywords, and read your analytics",
       "tags": [
         "動画",
         "調査"
@@ -3852,6 +4169,7 @@
       "id": "voder",
       "name": "VODER",
       "description_ja": "Xero・QuickBooks等の会計データを平易な言葉で質問",
+      "description_en": "Ask plain-language questions about accounting data from Xero, QuickBooks, and similar tools",
       "tags": [
         "お金"
       ],
@@ -3862,6 +4180,7 @@
       "id": "vritto",
       "name": "Vritto",
       "description_ja": "タスク・メモ・買い物リストなどの記録管理",
+      "description_en": "Manage tasks, notes, shopping lists, and other personal records",
       "tags": [
         "メモ",
         "タスク管理"
@@ -3873,6 +4192,7 @@
       "id": "vurbalize",
       "name": "Vurbalize",
       "description_ja": "Webチャットの成果・リード分析",
+      "description_en": "Analyze website chat performance and the leads it generates",
       "tags": [
         "調査"
       ],
@@ -3883,6 +4203,7 @@
       "id": "walmart",
       "name": "Walmart",
       "description_ja": "米国の通販・カート・注文",
+      "description_en": "Shop Walmart's catalog, build a cart, and place orders (United States)",
       "tags": [
         "ショッピング",
         "海外"
@@ -3897,6 +4218,7 @@
       "id": "wander",
       "name": "Wander",
       "description_ja": "Wanderの宿泊施設の検索と料金比較",
+      "description_en": "Search Wander stays and compare availability and prices",
       "tags": [
         "旅行"
       ],
@@ -3907,6 +4229,7 @@
       "id": "warp",
       "name": "Warp",
       "description_ja": "貨物・運送料金の比較・発送・追跡",
+      "description_en": "Compare freight rates, book shipments, and track deliveries",
       "tags": [
         "配送"
       ],
@@ -3917,6 +4240,7 @@
       "id": "wavelength",
       "name": "Wavelength",
       "description_ja": "メモ・文字起こしから業務フロー図を作成",
+      "description_en": "Turn notes and transcripts into process diagrams",
       "tags": [
         "メモ",
         "自動化"
@@ -3928,6 +4252,7 @@
       "id": "webcad",
       "name": "WebCAD",
       "description_ja": "言葉で説明して3Dモデルを設計・STEP出力",
+      "description_en": "Design 3D models from plain-language descriptions and export STEP files",
       "tags": [
         "デザイン"
       ],
@@ -3938,6 +4263,7 @@
       "id": "wem_price_compare",
       "name": "WEM Price Compare",
       "description_ja": "商品検索と小売店の価格比較",
+      "description_en": "Search products and compare prices across retailers",
       "tags": [
         "ショッピング"
       ],
@@ -3948,6 +4274,7 @@
       "id": "wendy",
       "name": "Wendy",
       "description_ja": "株式・指数のテクニカル・オプション分析",
+      "description_en": "Technical and options analysis for stocks and market indexes",
       "tags": [
         "投資"
       ],
@@ -3958,6 +4285,7 @@
       "id": "wigoo",
       "name": "Wigoo",
       "description_ja": "世界の旅行用eSIMプランの比較",
+      "description_en": "Compare travel eSIM plans for destinations worldwide",
       "tags": [
         "旅行"
       ],
@@ -3968,6 +4296,7 @@
       "id": "within",
       "name": "within",
       "description_ja": "独立系ブティックの在庫・価格・配送料の確認",
+      "description_en": "Check stock, prices, and delivery costs from independent boutiques",
       "tags": [
         "ショッピング"
       ],
@@ -3978,6 +4307,7 @@
       "id": "withings",
       "name": "Withings",
       "description_ja": "体重・血圧・睡眠の記録",
+      "description_en": "Read your weight, blood pressure, and sleep records",
       "tags": [
         "健康"
       ],
@@ -3988,6 +4318,7 @@
       "id": "wix",
       "name": "Wix",
       "description_ja": "Webサイトの管理・公開",
+      "description_en": "Manage and publish your Wix websites",
       "tags": [
         "開発"
       ],
@@ -3998,6 +4329,7 @@
       "id": "wondering",
       "name": "Wondering",
       "description_ja": "会話から学んだことを定着させるレッスン・コース作成",
+      "description_en": "Turn conversations into lessons and courses that help learning stick",
       "tags": [
         "学習"
       ],
@@ -4008,6 +4340,7 @@
       "id": "woopsocial",
       "name": "WoopSocial",
       "description_ja": "複数SNSへの投稿作成・予約・分析",
+      "description_en": "Create, schedule, and analyze posts across multiple social accounts",
       "tags": [
         "SNS"
       ],
@@ -4018,6 +4351,7 @@
       "id": "workouter",
       "name": "Workouter",
       "description_ja": "ワークアウト作成とApple Watchへの配信",
+      "description_en": "Build workouts and send them to your Apple Watch",
       "tags": [
         "健康"
       ],
@@ -4028,6 +4362,7 @@
       "id": "xero",
       "name": "Xero",
       "description_ja": "財務レポート・請求書・銀行取引の確認",
+      "description_en": "Read financial reports, invoices, and bank transactions in Xero",
       "tags": [
         "お金"
       ],
@@ -4038,6 +4373,7 @@
       "id": "xevol",
       "name": "Xevol",
       "description_ja": "企業・連絡先・商談の検索と管理",
+      "description_en": "Search and manage companies, contacts, and deals",
       "tags": [
         "営業"
       ],
@@ -4048,6 +4384,7 @@
       "id": "zapier",
       "name": "Zapier",
       "description_ja": "アプリ間の自動連携",
+      "description_en": "Automate work across your connected apps with Zapier",
       "tags": [
         "自動化"
       ],
@@ -4058,6 +4395,7 @@
       "id": "zendesk",
       "name": "Zendesk",
       "description_ja": "サポートチケットの検索・作成・返信、ヘルプセンター記事の編集",
+      "description_en": "Search, create, and reply to support tickets; edit help center articles",
       "tags": [
         "メッセージ"
       ],
@@ -4068,6 +4406,7 @@
       "id": "zmanim_by_kavana",
       "name": "Zmanim by Kavaná",
       "description_ja": "ユダヤ暦・ハラハー時刻（登録不要）",
+      "description_en": "Look up Jewish calendar dates and halachic times, no account needed",
       "tags": [
         "予定"
       ],
@@ -4078,6 +4417,7 @@
       "id": "zocdoc",
       "name": "Zocdoc",
       "description_ja": "医師の検索・予約、保険適用・控除額の確認（米国）",
+      "description_en": "Find doctors, book appointments, and check insurance coverage and deductibles (United States)",
       "tags": [
         "健康",
         "海外"
@@ -4092,6 +4432,7 @@
       "id": "zoom",
       "name": "Zoom",
       "description_ja": "会議の予定・録画・要約",
+      "description_en": "Schedule Zoom meetings and read recordings and summaries",
       "tags": [
         "会議"
       ],
@@ -4102,6 +4443,7 @@
       "id": "moneyforward_me",
       "name": "マネーフォワード ME",
       "description_ja": "家計・資産の確認",
+      "description_en": "Check your household finances and assets in Money Forward ME (Japan)",
       "tags": [
         "お金"
       ],
@@ -4115,6 +4457,7 @@
       "id": "meang",
       "name": "覓安居 Meang",
       "description_ja": "台湾の介護施設の公開情報検索とメモ管理",
+      "description_en": "Search public information on long-term care facilities in Taiwan and keep personal notes (Taiwan)",
       "tags": [
         "健康",
         "海外"

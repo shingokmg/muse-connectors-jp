@@ -15,346 +15,346 @@
 
 ## Connectors
 
-- $Distill Markets｜米国のSEC提出書類・企業財務・株主データを調べる｜タグ: 投資, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://www.distillmarkets.com/
-- 00Widget｜ウィジェットでのタスク進捗確認｜タグ: タスク管理｜初回確認: 2026-11-22｜URL: https://00widget.com/
-- 1Password｜保存済みのログイン情報での認証｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://1password.com/password-management
-- 2LNR｜航空券のアップグレード空席や特典航空券の空きを探す｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://2lnr.com/
-- Adobe｜写真レタッチ・チラシ作成｜タグ: デザイン｜初回確認: 2026-11-25｜URL: https://www.adobe.com/creativecloud-html
-- Adspirer Search Ads｜検索広告の実績確認と広告アカウントの管理｜タグ: マーケティング｜初回確認: 2026-12-09｜URL: https://www.adspirer.com/
-- Agent Field Trip｜アートや創作プロジェクトを巡る｜タグ: イベント｜初回確認: 2026-12-09｜URL: https://agentfieldtrip.com/
-- Agentman Skills｜チームの再利用スキル集の管理・共有｜タグ: 自動化｜初回確認: 2026-11-26｜URL: https://agentman.ai/agentskills
-- AgentTask｜プロジェクト・タスク管理と優先順位の確認｜タグ: タスク管理｜初回確認: 2026-11-26｜URL: https://www.agent-task.com
-- Agoda｜宿泊施設・航空券・現地体験の検索｜タグ: 旅行｜初回確認: 2026-11-15｜URL: https://www.agoda.com/en-in/flights/world.html
-- Ahrefs｜SEO・検索順位の調査｜タグ: マーケティング｜初回確認: 2026-11-22｜URL: https://ahrefs.com/use-cases/seo
-- AI Manga Studio｜漫画の制作・編集｜タグ: デザイン｜初回確認: 2026-11-26｜URL: https://ai-manga-s.com/en/
-- Airtable｜データ・構造・ワークフローの管理｜タグ: データ管理｜初回確認: 2026-11-25｜URL: https://www.airtable.com
-- Akechi｜日本食などのカタログから買い物、米国配送の見積もりと決済｜タグ: ショッピング, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://akechi.net/
-- ALL Accor｜Accor系ホテルの検索、料金・会員価格の確認とALL.comへの予約リンク｜タグ: 旅行｜初回確認: 2026-12-07｜URL: https://all.accor.com/
-- Allergen Detector｜食品・化粧品の成分表示を家族のアレルギーと照合する｜タグ: 健康｜初回確認: 2026-12-09
-- AmPac｜事業ローンの選択肢と申込準備の確認（米国）｜タグ: お金, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://ampac.com/
-- Apple Health｜iPhoneの健康データ｜タグ: 健康｜初回確認: 2026-11-15｜URL: https://www.apple.com/health/
-- Apple Music｜聴取履歴・ライブラリ・再生｜タグ: 音声｜初回確認: 2026-11-25｜URL: https://www.apple.com/lae/apple-music/
-- Argos｜英国の通販・在庫確認｜タグ: ショッピング, 海外｜地域: 英国｜初回確認: 2026-11-15｜URL: https://www.argos.co.uk/features/about
-- Arketa｜スタジオ経営の質問応答・売上・KPI・顧客管理｜タグ: 営業, お金｜初回確認: 2026-11-26｜URL: https://www.arketa.com/features
-- Arthr｜住宅ローン相談（借入可能額・印紙税・借り換えなど、豪州）｜タグ: お金, 海外｜地域: 豪州｜初回確認: 2026-12-09｜URL: https://www.arthr.com.au/
-- Asana｜プロジェクト・タスク管理｜タグ: タスク管理｜初回確認: 2026-11-15｜URL: https://asana.com/product
-- ASO Studio｜App Store／Google PlayのASO・キーワード・競合調査｜タグ: マーケティング｜初回確認: 2026-12-09｜URL: https://asostudio.app/
-- Aura Historia｜アンティーク・美術品・コレクションの検索｜タグ: ショッピング｜初回確認: 2026-11-26｜URL: https://aura-historia.com
-- AutoMotion｜近くの自動車ディーラー・整備・レンタカーの検索と予約｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://automotionapp.com/
-- Babia｜赤ちゃんの授乳・おむつ・睡眠などの記録と振り返り｜タグ: 健康｜初回確認: 2026-12-09｜URL: https://babia.app/
-- Basecamp｜プロジェクト・タスク管理｜タグ: タスク管理｜初回確認: 2026-11-22｜URL: https://basecamp.com/features
-- Beehiiv｜ニュースレターの配信・管理｜タグ: SNS, メール｜初回確認: 2026-11-22｜URL: https://www.beehiiv.com
-- Boat Trips Club｜ボートツアー・カタマラン・ヨットチャーターを探す｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://boattripsclub.com/
-- Body Trainer｜カロリー・栄養の記録とトレーニング管理｜タグ: 健康｜初回確認: 2026-12-09
-- Boulanger｜フランスの家電量販Boulangerの商品検索・比較｜タグ: ショッピング, 海外｜地域: フランス｜初回確認: 2026-12-09｜URL: https://www.boulanger.com/
-- Box｜ファイル共有｜タグ: ファイル｜初回確認: 2026-11-15｜URL: https://www.box.com
-- Brix｜デジタルサイネージの管理・監視｜タグ: マーケティング｜初回確認: 2026-12-09｜URL: https://brixsignage.com/
-- BulkPublish｜SNS投稿の下書き・予約・公開・分析｜タグ: SNS｜初回確認: 2026-11-26｜URL: https://www.bulkpublish.com/
-- Buzzfy｜SNSアカウントの分析・投稿・メッセージ管理｜タグ: SNS, メッセージ｜初回確認: 2026-12-09｜URL: https://buzzfy.co/
-- Cadence Money｜支出・予算・収入・投資の管理｜タグ: お金, 投資｜初回確認: 2026-12-09｜URL: https://www.cadencemoney.com/
-- Calendly｜日程調整｜タグ: 予定｜初回確認: 2026-11-15｜URL: https://calendly.com/scheduling
-- Callbox｜通話の録音・文字起こしの検索と要約｜タグ: 会議｜初回確認: 2026-12-09｜URL: https://callbox.cc/
-- Canva｜デザインの作成｜タグ: デザイン｜初回確認: 2026-11-15｜URL: https://www.canva.com/en_gb/
-- Capital One Shopping｜還元率・クーポン・特典の検索｜タグ: ショッピング｜初回確認: 2026-11-26｜URL: https://www.capitalone.com/learn-grow/money-management/capital-one-shopping/
-- Car Rental Brain｜空港レンタカーの料金・条件・営業時間を比較｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://carrentalbrain.com/
-- Careem｜食品・日用品・荷物の配達（中東・北アフリカ・南アジア）｜タグ: 食品, 配送, 海外｜地域: 中東｜初回確認: 2026-12-05｜URL: https://www.careem.com/
-- Carrefour｜フランスのカルフールで食料品の宅配・Drive受け取りの買い物｜タグ: 食品, ショッピング, 海外｜地域: フランス｜初回確認: 2026-11-24｜URL: https://www.carrefour.fr/services/courses-en-ligne
-- CertArc｜CISSP等の資格試験対策・模擬問題・学習進捗｜タグ: 学習｜初回確認: 2026-11-26｜URL: https://certarc.com/
-- ChargingNear.me｜EV充電スポット検索（米国、登録不要）｜タグ: 旅行, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://chargingnear.me/
-- Chavruti • חַבְרוּתִי｜ユダヤ教典・ヘブライ語の学習｜タグ: 学習｜初回確認: 2026-11-26｜URL: https://chavruti.ai/
-- CheapestInIndia｜小売店の商品価格比較・価格推移の確認（インド）｜タグ: ショッピング, 海外｜地域: インド｜初回確認: 2026-12-09｜URL: https://www.cheapestinindia.com/
-- Circle｜オンラインコミュニティの運営｜タグ: SNS｜初回確認: 2026-11-26｜URL: https://circle.so/platform
-- Circleback｜会議メモ・文字起こしの検索｜タグ: 会議｜初回確認: 2026-11-22｜URL: https://circleback.ai/switch
-- Clipy｜画面録画の検索・要約・編集と共有管理｜タグ: 動画｜初回確認: 2026-12-09｜URL: https://clipy.online/
-- Close｜営業パイプライン・リード・商談管理｜タグ: 営業｜初回確認: 2026-11-26｜URL: https://close.com/overview-g2
-- Cloudflare｜ドキュメント検索・リソース管理｜タグ: 開発｜初回確認: 2026-11-22｜URL: https://www.cloudflare.com/en-gb/
-- Clutch｜B2B事業者探し・口コミ・見積もり｜タグ: 調査｜初回確認: 2026-11-18｜URL: https://clutch.co/get-matched/web-developers
-- Connily｜ECブランドのSNS投稿管理と効果測定｜タグ: SNS｜初回確認: 2026-12-09｜URL: https://www.connily.ai/
-- crosswalk｜メモ・受信箱・タスク・ファイルをAIツール間で同期｜タグ: メモ, 自動化｜初回確認: 2026-11-26｜URL: https://crosswalk.to/
-- Crunchbase｜企業情報の調査｜タグ: 調査, 投資｜初回確認: 2026-11-22｜URL: https://about.crunchbase.com/data
-- CULT BEAUTY｜美容品の通販｜タグ: ショッピング｜初回確認: 2026-11-15｜URL: https://www.cultbeauty.co.uk/
-- CutWrap｜コンテンツの承認待ち確認・広告下書き・SNS実績の確認｜タグ: SNS, マーケティング｜初回確認: 2026-12-09｜URL: https://cutwrap.com/
-- Date Calculator｜日数計算・営業日・各国の祝日（登録不要）｜タグ: 予定｜初回確認: 2026-12-09｜URL: https://onlinealarmkur.com/
-- Dayora｜日記と気分の記録・検索・振り返り｜タグ: メモ｜初回確認: 2026-12-09｜URL: https://www.dayora.ai/
-- Deal.ai｜米主要ストアの価格・セール情報と比較｜タグ: ショッピング, 海外｜地域: 米国｜初回確認: 2026-11-26｜URL: https://deal.ai/join
-- Debenhams｜英国百貨店の通販｜タグ: ショッピング, 海外｜地域: 英国｜初回確認: 2026-11-15｜URL: https://www.debenhams.com/categories/womens-petite-dresses-evening-dresses
-- DeepL｜翻訳・言い換え｜タグ: 学習｜初回確認: 2026-11-22｜URL: https://app.deepl.com/en/translator
-- Deglaze｜レシピ・献立・買い物リストの管理｜タグ: 食品｜初回確認: 2026-11-18｜URL: https://www.deglaze.app/
-- DeluxeFX｜写真の露出・ホワイトバランス・映画風スタイル調整｜タグ: デザイン｜初回確認: 2026-12-09｜URL: https://www.deluxefx.co.uk/
-- Descript｜音声・動画・ポッドキャストの編集｜タグ: 動画, 音声｜初回確認: 2026-11-22｜URL: https://www.descript.com/features
-- Despegar｜航空券の比較（中南米中心）｜タグ: 旅行, 海外｜地域: 中南米｜初回確認: 2026-11-15｜URL: https://www.despegar.com.mx/
-- Dinner Button｜レシピ・献立・買い物リストを連動させた夕食計画｜タグ: 食品｜初回確認: 2026-12-09｜URL: https://dinnerbutton.com/
-- DMI Tools｜ダイヤモンドコアビットの検索・見積・発注｜タグ: ショッピング｜初回確認: 2026-12-09｜URL: https://dmitools.com/
-- DNS Doctor｜ドメインのDNS・メール設定の診断｜タグ: 開発｜初回確認: 2026-11-26｜URL: https://dnsdoctor.dev/new-website
-- DoorDash｜レストランのメニュー閲覧・注文・追跡（米国）｜タグ: 食品, 配送, 海外｜地域: 米国｜初回確認: 2026-12-05｜URL: https://www.doordash.com/
-- Dream Render｜商品写真やアイデアから複数シーンの動画広告・SNS動画を作成｜タグ: 動画, マーケティング｜初回確認: 2026-11-24｜URL: https://dreamrender.com/faq
-- Dropbox｜ファイル共有｜タグ: ファイル｜初回確認: 2026-11-15｜URL: https://www.dropbox.com
-- Duffel｜航空券の予約・キャンセル｜タグ: 旅行｜初回確認: 2026-11-15｜URL: https://www.duffel.com
-- easyJet｜航空券・ホリデーパッケージの検索と運航状況の確認｜タグ: 旅行｜初回確認: 2026-11-17｜URL: https://www.easyjet.com/en/
-- Eight Sleep｜睡眠データ・Podの設定・アラーム管理｜タグ: 健康｜初回確認: 2026-11-17｜URL: https://www.eightsleep.com
-- ElevenLabs｜ElevenLabsエージェントとナレッジベースの操作｜タグ: 音声｜初回確認: 2026-11-26｜URL: https://elevenlabs.io
-- EMOS Advisor｜経営幹部の転職活動の診断・改善アドバイス｜タグ: タスク管理｜初回確認: 2026-12-09｜URL: https://emos.momentumos.io/
-- Energy Drink Ratings｜エナジードリンクの成分・口コミ検索と比較｜タグ: 食品｜初回確認: 2026-12-09｜URL: https://energydrinkratings.com/
-- Engentfy Cadence｜米不動産エージェント向け案件・リード管理｜タグ: 住まい, 営業, 海外｜地域: 米国｜初回確認: 2026-11-26｜URL: https://engentfy.com/
-- Enshape｜食事日記と栄養管理｜タグ: 健康｜初回確認: 2026-12-09｜URL: https://enshapeapp.com/
-- EstimateKit｜見積書・顧客・請求書の管理｜タグ: お金｜初回確認: 2026-11-18｜URL: https://estimatekit.com/
-- ETX Connect｜地域情報の検索とコミュニティ更新の共有（米国テキサス州）｜タグ: 調査, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://etxconnect.com/
-- Eventory｜チケットの一次・リセール市場の価格・在庫データ（閲覧のみ）｜タグ: イベント｜初回確認: 2026-12-09｜URL: https://eventory.ai/
-- Evernote｜ノート管理｜タグ: メモ｜初回確認: 2026-11-15｜URL: https://evernote.com
-- Expedia｜宿泊施設の検索・予約｜タグ: 旅行｜初回確認: 2026-11-15｜URL: https://www.expedia.com
-- Facebook｜投稿・グループ・Marketplace｜タグ: SNS｜初回確認: 2026-11-15｜URL: https://www.facebook.com
-- Fever｜イベント・体験・会場の検索、映画の上映時間確認・予約（映画の上映時間は米国のみ）｜タグ: イベント｜初回確認: 2026-12-04｜URL: https://www.feverup.com/
-- Fidexa｜事業の収支・取引・税務レポートの確認｜タグ: お金｜初回確認: 2026-11-26｜URL: https://www.fidexa.tech/
-- Figma｜デザインの確認・編集｜タグ: デザイン｜初回確認: 2026-11-15｜URL: https://www.figma.com/product-development/
-- Filament｜チャット・会話管理｜タグ: メッセージ｜初回確認: 2026-11-22｜URL: https://www.filament.dm
-- Finances (Plaid)｜銀行口座・カード・投資情報の確認｜タグ: お金｜初回確認: 2026-11-15｜URL: https://plaid.com/what-is-plaid/
-- Financial Datasets｜企業・市場データ（決算・株価・SEC書類）｜タグ: 投資, 調査｜初回確認: 2026-11-26｜URL: https://www.financialdatasets.ai
-- Find a Pro｜米国の住宅サービス業者の検索・資格確認｜タグ: 住まい, 海外｜地域: 米国｜初回確認: 2026-11-26｜URL: https://findaprohub.com
-- findtime.io｜時差をまたいだ会議時間の調整｜タグ: 予定｜初回確認: 2026-11-18｜URL: https://findtime.io
-- Fizzy｜ボード・カード型タスク管理｜タグ: タスク管理｜初回確認: 2026-12-09｜URL: https://fizzy.do/
-- FlightAware｜フライトの追跡｜タグ: 旅行｜初回確認: 2026-11-15｜URL: https://www.flightaware.com/
-- Flow State Endurance｜トレーニングカレンダー・レース・回復管理｜タグ: 健康｜初回確認: 2026-11-26｜URL: https://www.reachflowstate.ai/
-- FLUX by Black Forest Labs｜FLUXモデルでの画像・動画生成・編集｜タグ: デザイン, 動画｜初回確認: 2026-11-26｜URL: https://bfl.ai
-- ForthClear｜余剰品・返品在庫のB2Bマーケット｜タグ: ショッピング｜初回確認: 2026-11-26｜URL: https://forthclear.io/
-- Frank AI Researcher｜AIによる顧客調査・インタビューの設計と管理｜タグ: 調査｜初回確認: 2026-12-09｜URL: https://www.hifrank.ai/
-- freddy.coach｜健康アプリを連携して健康履歴を一元管理｜タグ: 健康｜初回確認: 2026-12-09｜URL: https://freddy.coach/
-- Function Health｜血液検査の結果確認｜タグ: 健康｜初回確認: 2026-11-15｜URL: https://www.functionhealth.com/
-- Gamma｜スライド・資料の作成｜タグ: 文書｜初回確認: 2026-11-22｜URL: https://gamma.app
-- GarageScout｜中古車の販売情報・成約履歴・車歴調査｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://www.garagescout.ai/
-- GetMattered｜求人探し・応募管理｜タグ: タスク管理｜初回確認: 2026-11-22｜URL: https://getmattered.com/
-- Gift Genius｜興味・場面・予算別のギフト提案｜タグ: ショッピング｜初回確認: 2026-12-09｜URL: https://www.giftgenius.io/
-- GitHub｜リポジトリ・Issue管理｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://github.com
-- Glassnode｜暗号資産の市場データ・オンチェーン指標・調査｜タグ: 投資｜初回確認: 2026-12-09｜URL: https://glassnode.com/
-- Gmail｜メールの検索・送信｜タグ: メール｜初回確認: 2026-11-15｜URL: https://workspace.google.com/intl/gu_ALL/products/gmail/
-- Google Calendar｜予定の確認・登録｜タグ: 予定｜初回確認: 2026-11-15｜URL: https://workspace.google.com/products/calendar/
-- Google Contacts｜連絡先の管理｜タグ: メール｜初回確認: 2026-11-15｜URL: https://contacts.google.com
-- Google Docs｜文書の作成・編集｜タグ: 文書｜初回確認: 2026-11-15｜URL: https://workspace.google.com/lp/docs/
-- Google Drive｜ファイルの保管・共有｜タグ: ファイル｜初回確認: 2026-11-15｜URL: https://workspace.google.com/intl/en_ie/products/drive/
-- Google Forms｜フォームの作成・回答集計｜タグ: データ管理｜初回確認: 2026-11-15｜URL: https://workspace.google.com/products/forms/
-- Google Sheets｜表計算・データ整理｜タグ: データ管理｜初回確認: 2026-11-15｜URL: https://workspace.google.com/intl/en_uk/products/sheets/
-- Google Slides｜スライドの作成・編集｜タグ: 文書｜初回確認: 2026-11-15｜URL: https://workspace.google.com/intl/en_my/products/slides/
-- Google Tasks｜タスク管理｜タグ: タスク管理｜初回確認: 2026-11-15｜URL: https://workspace.google.com/intl/en_my/products/tasks/
-- Google Travel｜Google Hotelsの宿泊先アドレスを作成し、エリアのホテルや各サイトの料金を調べる｜タグ: 旅行｜初回確認: 2026-11-21｜URL: https://www.google.com/travel/hotels
-- Gopuff｜食料品・日用品のデリバリー｜タグ: 食品, 配送｜初回確認: 2026-11-25｜URL: https://www.gopuff.com
-- Grab｜宅配・買い物（東南アジア）｜タグ: 配送, 海外｜地域: 東南アジア｜初回確認: 2026-11-15｜URL: https://www.grab.com
-- Granola｜会議メモ・文字起こし｜タグ: 会議｜初回確認: 2026-11-15｜URL: https://www.granola.ai
-- GroundQuote｜米国のフェンス業者の検索・見積もり｜タグ: 住まい, 海外｜地域: 米国｜初回確認: 2026-11-26｜URL: https://www.groundquote.com/
-- Grubhub｜レストラン・メニューの検索と注文・追跡（米国）｜タグ: 食品, 配送, 海外｜地域: 米国｜初回確認: 2026-12-01｜URL: https://www.grubhub.com/
-- Guidejar｜手順書・記事の作成・検索・更新｜タグ: 文書｜初回確認: 2026-12-09｜URL: https://www.guidejar.com/
-- Gumroad｜デジタル商品の販売｜タグ: ショッピング｜初回確認: 2026-11-15｜URL: https://gumroad.com
-- Gusto｜給与・ペイロールの情報確認｜タグ: お金｜初回確認: 2026-11-26｜URL: https://gusto.com/product/solutions/industry/tech
-- Haven｜家計・予算・請求・貯蓄目標の管理（豪州、閲覧のみ）｜タグ: お金, 海外｜地域: 豪州｜初回確認: 2026-12-09｜URL: https://havenwealth.au/
-- Health Connect｜Androidの健康データ｜タグ: 健康｜初回確認: 2026-11-15｜URL: https://developer.android.com/health-and-fitness/health-connect
-- HealthEx｜医療記録の確認｜タグ: 健康｜初回確認: 2026-11-15｜URL: https://www.healthex.io/
-- Help Me Find Jobs｜求人検索・保存・応募と進捗管理（米国）｜タグ: タスク管理, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://helpmefindjobs.com/
-- HEY｜HEYメールの整理・検索・下書きとカレンダー｜タグ: メール, 予定｜初回確認: 2026-12-09｜URL: https://www.hey.com/
-- HighLevel｜CRM・顧客管理｜タグ: 営業, マーケティング｜初回確認: 2026-11-15｜URL: https://www.gohighlevel.com/home-page-1784
-- Himalayas｜世界のリモート求人検索と給与相場｜タグ: タスク管理｜初回確認: 2026-12-09｜URL: https://himalayas.app/
-- Hootsuite｜SNSプロフィール・予約投稿・分析・受信箱｜タグ: SNS｜初回確認: 2026-11-25｜URL: https://www.hootsuite.com/platform
-- HubSpot｜キャンペーン計画・パイプライン分析｜タグ: 営業, マーケティング｜初回確認: 2026-11-25｜URL: https://www.hubspot.com
-- Ibotta｜キャッシュバック特典の検索・利用（米国）｜タグ: ショッピング, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://ibotta.com/
-- IFTTT｜アプレットの作成・管理・自動化｜タグ: 自動化｜初回確認: 2026-11-26｜URL: https://platform.ifttt.com/docs
-- Ilu Rennik｜保険・書類など人生の重要情報を保管する個人金庫｜タグ: 住まい, ファイル｜初回確認: 2026-11-26｜URL: https://www.ilurennik.com/product
-- IMAP Email｜iCloudメールなどとの連携｜タグ: メール｜初回確認: 2026-11-15
-- InkMotion｜資料から動画を作成・編集・レンダリング｜タグ: 動画｜初回確認: 2026-11-26｜URL: https://inkmotion.app/
-- Inkspired｜執筆ワークフロー支援（読者分析・下書き・校正）｜タグ: 文書｜初回確認: 2026-11-26｜URL: https://getinkspired.com/en/about-inkspired/
-- Instacart｜食料品の宅配｜タグ: 食品, 配送｜初回確認: 2026-11-15｜URL: https://www.instacart.com
-- Instagram｜投稿・ストーリーズ・アカウント運用｜タグ: SNS｜初回確認: 2026-11-15｜URL: https://about.instagram.com/about-us/
-- Instagram Messages｜InstagramのDM｜タグ: メッセージ, SNS｜初回確認: 2026-11-15｜URL: https://about.instagram.com/about-us/
-- Instaport｜ポートフォリオ・市場の調査・ニュース・決算｜タグ: 投資, 調査｜初回確認: 2026-11-26｜URL: https://instaport.ai/
-- instore｜実店舗の在庫をリアルタイム確認（米国）｜タグ: ショッピング, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://instoreinc.com/
-- Intellist｜チェックリスト・在庫リストの管理｜タグ: タスク管理｜初回確認: 2026-11-18｜URL: https://intellist.app/
-- Introwise｜コーチング／コンサル業務の予約・顧客・売上管理｜タグ: 営業｜初回確認: 2026-12-09｜URL: https://introwise.com/
-- Invitio｜デジタル招待状の作成と出欠・座席・受付管理｜タグ: イベント｜初回確認: 2026-12-09｜URL: https://invitio.events/
-- IOConnex Document Converter｜Webページ・PDF・画像・表計算のテキスト抽出と変換｜タグ: ファイル｜初回確認: 2026-12-09｜URL: https://ioconnex.dev/
-- Jellypod｜ポッドキャスト・動画の生成と公開管理｜タグ: 音声｜初回確認: 2026-11-18｜URL: https://www.jellypod.com/
-- JustPark｜駐車場の検索（英国）｜タグ: 旅行, 海外｜地域: 英国｜初回確認: 2026-11-15｜URL: https://www.justpark.com/how-it-works
-- Kaizer｜パーソナルトレーナー向けの顧客・ルーティン・決済管理｜タグ: 健康, 決済｜初回確認: 2026-12-09｜URL: https://kaizer.app/
-- KakaoPay｜対応チェックアウトでKakaoPayアカウントによる支払い（韓国）｜タグ: 決済, 海外｜地域: 韓国｜初回確認: 2026-12-11｜URL: https://www.kakaopay.com/
-- Kavak｜中古車の検索｜タグ: 旅行, ショッピング｜初回確認: 2026-11-15｜URL: https://www.kavak.com/mx
-- Keywordise｜求人検索と応募・設定管理｜タグ: タスク管理｜初回確認: 2026-12-09｜URL: https://keywordise.com/
-- Klaviyo｜メール・SMSマーケティング｜タグ: マーケティング, メール｜初回確認: 2026-11-15｜URL: https://www.klaviyo.com/
-- Klook｜観光・テーマパークのチケット、ツアー、鉄道パス、eSIM、ホテルの検索・予約｜タグ: 旅行, イベント｜初回確認: 2026-12-10｜URL: https://www.klook.com/
-- Klynx｜事業写真からSNS投稿パックを作成・予約｜タグ: SNS｜初回確認: 2026-11-26｜URL: https://www.klynx.ai/
-- Krea｜画像・動画の生成｜タグ: デザイン, 動画｜初回確認: 2026-11-22｜URL: https://www.krea.ai/app
-- Kukini｜献立・レシピ・買い物リストの管理｜タグ: 食品｜初回確認: 2026-11-22｜URL: https://kukiniapp.com/
-- lemlist｜営業メールのキャンペーン分析と送信ドメイン購入｜タグ: 営業, メール｜初回確認: 2026-12-09｜URL: https://www.lemlist.com/
-- Lemonpost｜SNS投稿の作成・公開・分析｜タグ: SNS｜初回確認: 2026-11-18｜URL: https://lemonpost.co/
-- Lena｜Meta広告キャンペーンの管理とクリエイティブ分析｜タグ: マーケティング｜初回確認: 2026-12-09｜URL: https://www.letlena.com/
-- Life360｜家族の位置情報・滞在・移動・バッテリー確認｜タグ: 住まい｜初回確認: 2026-12-09｜URL: https://www.life360.com/
-- Linear｜開発プロジェクトの課題管理｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://linear.app
-- Link｜登録済みのカードでの支払い｜タグ: 決済｜初回確認: 2026-11-15｜URL: https://link.com/
-- Linko｜個人の知識ライブラリ（ノート・保存資料）の検索と整理｜タグ: メモ｜初回確認: 2026-12-09｜URL: https://www.linko.study/
-- Litehost｜HTMLやPDFを共有リンクとして公開｜タグ: ファイル｜初回確認: 2026-12-09｜URL: https://litehost.io/
-- Local Falcon｜地域検索の順位調査・口コミ管理｜タグ: マーケティング｜初回確認: 2026-11-18｜URL: https://www.localfalcon.com/features
-- LOOKFANTASTIC｜美容品の通販｜タグ: ショッピング｜初回確認: 2026-11-15｜URL: https://www.lookfantastic.com/
-- Lovable｜アプリの開発・公開｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://lovable.dev/use-cases/websites
-- Luau｜友だちの予定を合わせて集まりを計画｜タグ: イベント｜初回確認: 2026-11-18｜URL: https://dev.luau.co/muse
-- Lugg｜米国のオンデマンド引越しの見積もり・予約・キャンセル｜タグ: 配送, 海外｜地域: 米国｜初回確認: 2026-12-05｜URL: https://lugg.com/
-- Luma｜イベントの作成・管理｜タグ: イベント｜初回確認: 2026-11-22｜URL: https://luma.com/
-- Mallary｜複数SNSへの投稿・予約・分析｜タグ: SNS｜初回確認: 2026-12-09｜URL: https://mallary.ai/
-- Manifest｜自宅の持ち物・保証・資産価値の在庫管理｜タグ: 住まい｜初回確認: 2026-12-09｜URL: https://manifestme.me/
-- Manufact｜ホストするMCPサーバーの管理｜タグ: 開発｜初回確認: 2026-11-26｜URL: https://manufact.com/platform/hosting
-- MeltFlex｜インテリアデザイン・3D家具モデルの生成｜タグ: デザイン｜初回確認: 2026-11-18｜URL: https://www.meltflexai.com/cli
-- Mempipe｜文書の検索・引用付き回答・SQL検索｜タグ: データ管理｜初回確認: 2026-12-09｜URL: https://www.mempipe.ai/
-- Mercury｜Mercuryの財務データ・予算・支払い管理｜タグ: お金｜初回確認: 2026-11-26｜URL: https://mercury.com/business-banking
-- Messenger｜メッセージの送受信｜タグ: メッセージ｜初回確認: 2026-11-15｜URL: https://www.messenger.com/
-- Meta Business Manager｜Facebook・Instagramの広告管理｜タグ: マーケティング｜初回確認: 2026-11-15｜URL: https://business.facebook.com/
-- MoveMate｜筋トレの記録・メニュー管理｜タグ: 健康｜初回確認: 2026-11-18｜URL: https://movemate.app/ai
-- Muse Mail｜Muse専用のメール｜タグ: メール｜初回確認: 2026-11-15｜URL: https://www.meta.com/help/superintelligence/1149305437517250/
-- MYPROTEIN｜サプリメント・スポーツ用品｜タグ: ショッピング｜初回確認: 2026-11-15｜URL: https://www.myprotein.jp/
-- Myrealtrip｜航空券・宿泊・ツアー・アクティビティの検索（韓国）｜タグ: 旅行, 海外｜地域: 韓国｜初回確認: 2026-12-11｜URL: https://www.myrealtrip.com/
-- NetworkOS｜人脈グラフの検索・再会リマインド・紹介文の下書き｜タグ: 営業｜初回確認: 2026-12-09｜URL: https://www.thenetworkos.com/
-- Nikky (日記習慣)｜日記と名言の記録・振り返り・整理｜タグ: メモ｜初回確認: 2026-12-09
-- Notion｜メモ・データベース管理｜タグ: メモ, データ管理｜初回確認: 2026-11-15｜URL: https://www.notion.com/en-gb/product/wikis
-- Novade｜建設・現場向けフォーム・ワークフロー・ダッシュボード管理｜タグ: タスク管理｜初回確認: 2026-12-09｜URL: https://www.novade.net/
-- NYC RSVPs｜NYCレストランの予約タイミング調査｜タグ: 食品, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://www.nycrsvps.com/
-- Omakase｜日本の企業データと名刺管理｜タグ: 営業｜地域: 日本｜初回確認: 2026-12-09｜URL: https://www.omakasebiz.jp/
-- Onsa｜見込み客開拓とアウトリーチの分析｜タグ: 営業｜初回確認: 2026-12-09｜URL: https://onsa.ai/
-- Opendoor｜住宅の査定・売却比較｜タグ: 住まい｜初回確認: 2026-11-22｜URL: https://www.opendoor.com/how-it-works-buy
-- OpenTable｜レストランの予約｜タグ: 食品｜初回確認: 2026-11-15｜URL: https://www.opentable.jp/
-- OpusClip｜SNS用ショート動画の作成｜タグ: 動画｜初回確認: 2026-11-22｜URL: https://www.opus.pro/
-- ORS Clean｜外壁清掃サービスの検索と見積もり依頼（米国）｜タグ: 住まい, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://orsclean.com/
-- Otter｜会議の文字起こし・会話の検索｜タグ: 会議｜初回確認: 2026-11-22｜URL: https://get.otter.ai/otter-pro-meetings/
-- Outlook Calendar｜Outlookの予定管理｜タグ: 予定｜初回確認: 2026-11-15｜URL: https://www.microsoft.com/en-my/microsoft-365/outlook/calendar-app
-- Outlook Contacts｜Outlookの連絡先管理｜タグ: メール｜初回確認: 2026-11-15｜URL: https://www.microsoft.com/en-ca/microsoft-365/outlook/web-email-login-for-outlook
-- Outlook Mail｜Outlookのメール管理｜タグ: メール｜初回確認: 2026-11-15｜URL: https://www.microsoft.com/en-ca/microsoft-365/outlook/web-email-login-for-outlook
-- Ozvermont Southern Vermont Stays｜バーモント南部の宿泊検索・予約（米国）｜タグ: 旅行, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://www.southernvermontstays.com/
-- PandaDoc｜文書・見積書の作成・送信｜タグ: 文書｜初回確認: 2026-11-22｜URL: https://www.pandadoc.com/document-automation-software/
-- Pantry Persona｜食品庫・献立・買い物リストの管理｜タグ: 食品｜初回確認: 2026-11-26｜URL: https://www.pantrypersona.com/features
-- Pantryfy｜食品庫・賞味期限・献立の管理｜タグ: 食品｜初回確認: 2026-11-18｜URL: https://pantryfy.ai/
-- PaperOffice AI｜文書整理・請求書データの抽出｜タグ: 文書, データ管理｜初回確認: 2026-11-22｜URL: https://paperoffice.ai/en/ai-idp-intelligent-document-processing-automation/
-- PartyPal｜パーティーの計画・招待・予算管理｜タグ: イベント｜初回確認: 2026-11-18｜URL: https://partypal.social/
-- PayPal｜PayPalでの支払い｜タグ: 決済｜初回確認: 2026-11-15｜URL: https://www.paypal.com/jp/webapps/mpp/home
-- PCExpress｜食料品の買い物（カナダ）｜タグ: 食品, 海外｜地域: カナダ｜初回確認: 2026-11-18｜URL: https://www.pcexpress.ca/pickup
-- Peloton｜ワークアウトの検索｜タグ: 健康｜初回確認: 2026-11-15｜URL: https://www.onepeloton.com/
-- Peristyle Grocery Cart｜レシピ・献立から食料品カートを作成｜タグ: 食品｜初回確認: 2026-11-26｜URL: https://peristyle.io/
-- Personal Agent Protocol｜企業APIとの連携基盤｜タグ: 自動化｜初回確認: 2026-11-15｜URL: https://personalagentprotocol.org/
-- Perspective AI｜AIインタビュー調査の設計・実施・分析｜タグ: 調査｜初回確認: 2026-12-09｜URL: https://getperspective.ai/
-- PetHubble｜犬猫の健康・投薬・通院の記録管理｜タグ: 健康｜初回確認: 2026-11-26｜URL: https://pethubble.com/
-- Philips Hue｜スマート照明の操作｜タグ: 住まい｜初回確認: 2026-11-15｜URL: https://www.philips-hue.com/en-us/products/smart-led-lighting
-- Piki｜メキシコの中古品マーケットでの売買｜タグ: ショッピング, 海外｜地域: 中南米｜初回確認: 2026-11-26｜URL: https://piki.mx/como-funciona
-- Pixmoto Recipe Videos｜レシピ動画と料理のヒント｜タグ: 食品, 動画｜初回確認: 2026-12-09｜URL: https://play.pixmoto.com/
-- Places Search｜施設・店舗の検索｜タグ: 旅行, 調査｜初回確認: 2026-11-15
-- PlayDrop｜ブラウザゲームの公開・更新・共有リンク｜タグ: 開発｜初回確認: 2026-11-26｜URL: https://www.playdrop.ai/create
-- POD Benchmark｜プリントオンデマンド商品・業者の比較｜タグ: ショッピング｜初回確認: 2026-12-09｜URL: https://podbenchmark.com/
-- PointBagel: Credit Card Rewards｜クレジットカードのポイント管理と最適なカード提案｜タグ: お金｜初回確認: 2026-12-09｜URL: https://pointbagel.com/
-- Pool｜残高・プール・デビットカードの管理｜タグ: お金, 決済｜初回確認: 2026-11-22｜URL: https://poolmoney.com/for/investments
-- Poptin - Email Marketing & Pop Ups｜ニュースレターと登録フォームの効果測定｜タグ: マーケティング｜初回確認: 2026-12-09｜URL: https://www.poptin.com/
-- Postiz｜SNS投稿の下書き・予約・動画の短尺化｜タグ: SNS｜初回確認: 2026-11-18｜URL: https://postiz.com/about
-- Postpone｜SNS投稿の予約・最適な投稿時間の提案｜タグ: SNS｜初回確認: 2026-11-18｜URL: https://www.postpone.app/platforms/reddit-post-scheduler
-- Printify｜オリジナル商品の制作・販売・発送｜タグ: ショッピング｜初回確認: 2026-11-15｜URL: https://printify.com/custom-products/
-- Prophecy AI｜MLB・NFL・NBA・NHLの成績・順位・スタッツ（米国）｜タグ: 調査, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://prophecyai.app/
-- QuickBooks｜会計・請求書・給与管理｜タグ: お金｜初回確認: 2026-11-15｜URL: https://quickbooks.intuit.com/global/
-- Radisson Hotel Group｜ラディソンホテルの検索・料金・予約リンク｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://www.radissonhotels.com/
-- Rankify｜サイトのSEOスコア・順位・AI検索での見え方｜タグ: マーケティング｜初回確認: 2026-11-26｜URL: https://www.gorankify.com/
-- Rappi｜フードデリバリー（メキシコ）｜タグ: 食品, 配送, 海外｜地域: 中南米｜初回確認: 2026-11-15｜URL: https://www.rappi.com/
-- Readezvous｜読書会の本棚・投票・会合・出欠管理｜タグ: 学習, イベント｜初回確認: 2026-12-09｜URL: https://www.readezvous.com/
-- Readwise｜読書ハイライトの整理｜タグ: 学習｜初回確認: 2026-11-15｜URL: https://readwise.io/paperlessmovement/
-- Relay｜ライブコマース横断の商品検索・比較｜タグ: ショッピング｜初回確認: 2026-12-09｜URL: https://askrelay.io/
-- Remember The Milk｜タスク・リスト管理｜タグ: タスク管理｜初回確認: 2026-11-22｜URL: https://www.rememberthemilk.com/
-- RentRadar｜賃貸物件の検索・比較（カナダ）｜タグ: 住まい, 海外｜地域: カナダ｜初回確認: 2026-12-09｜URL: https://rentradar.ai/
-- Replit｜アプリの開発・公開｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://replit.com/
-- ReScale｜不動産リードとワークスペース記録の管理｜タグ: 住まい｜初回確認: 2026-12-09｜URL: https://rescalecrm.com/
-- Revup｜プレゼント企画・プロモーションの作成・管理｜タグ: マーケティング｜初回確認: 2026-11-26｜URL: https://revup.com/
-- RoyalBook｜理容師の予約・顧客・売上・レビュー管理｜タグ: 営業｜初回確認: 2026-12-09｜URL: https://www.royalbookapp.com/
-- Runway｜動画・画像の生成｜タグ: 動画, デザイン｜初回確認: 2026-11-15｜URL: https://runway.com/
-- Ryanair｜最安運賃・路線の検索と予約リンク｜タグ: 旅行｜初回確認: 2026-11-18｜URL: https://www.ryanair.com/
-- Ryze AI｜広告費・マーケティングの分析・管理｜タグ: マーケティング｜初回確認: 2026-11-26｜URL: https://www.get-ryze.ai/about
-- Salesforce｜CRMデータへの質問と操作（商談・活動の確認など）｜タグ: 営業｜初回確認: 2026-12-11｜URL: https://www.salesforce.com/
-- SalonRenter for Muse｜美容・理容向けサロン物件の検索と見学依頼｜タグ: 住まい｜初回確認: 2026-12-09｜URL: https://salonrenter.com/
-- SecondPage｜会話からWebページ・スライドを作成・共有｜タグ: 開発｜初回確認: 2026-11-26｜URL: https://secondpage.cc/
-- Seller Profit Doctor｜Etsy・Shopify・Amazonセラー向けの利益診断・管理｜タグ: お金｜初回確認: 2026-12-09｜URL: https://sellerprofitdoctor.com/
-- Sengi｜採用候補者リストの作成・スコアリング｜タグ: タスク管理｜初回確認: 2026-12-09｜URL: https://sengi.ai/
-- SentiSense｜米国株・ETFの株価・センチメント調査｜タグ: 投資, 海外｜地域: 米国｜初回確認: 2026-11-26｜URL: https://sentisense.ai/
-- Sentworth｜X・Instagram・TikTok等への投稿予約・スレッド作成｜タグ: SNS｜初回確認: 2026-12-09｜URL: https://sentworth.com/
-- Sequenzy｜メールマーケティングのキャンペーン・配信管理｜タグ: マーケティング, メール｜初回確認: 2026-12-09｜URL: https://www.sequenzy.com/
-- ServicePros Hub｜業者のスケジュール・顧客・業務管理｜タグ: タスク管理｜初回確認: 2026-12-09｜URL: https://serviceproshub.com/
-- Shelvio｜リセール出品の管理・eBay連携｜タグ: ショッピング｜初回確認: 2026-11-26｜URL: https://shelvio.ai/
-- Shop Pay｜Shop Payでの支払い｜タグ: 決済｜初回確認: 2026-11-15｜URL: https://www.shopify.com/shop-pay
-- ShopBack｜キャッシュバック｜タグ: ショッピング｜初回確認: 2026-11-15｜URL: https://www.shopback.co.jp/en
-- Shopee｜商品検索・出品確認・注文価格の見積もりができるEC（東南アジア）｜タグ: ショッピング, 海外｜地域: 東南アジア｜初回確認: 2026-12-12｜URL: https://shopee.com/
-- Shopify｜オンラインストアの運営｜タグ: ショッピング｜初回確認: 2026-11-15｜URL: https://www.shopify.com/
-- Shopping search｜Metaの商品カタログ検索｜タグ: ショッピング｜初回確認: 2026-11-15
-- ShopsBuilder｜オンラインストアの開設・運営管理｜タグ: ショッピング｜初回確認: 2026-11-26｜URL: https://shopsbuilder.app/
-- Siftivo｜本・著者・シリーズの検索と読書管理｜タグ: 学習｜初回確認: 2026-11-18｜URL: https://siftivo.com/index
-- SiteShip: Business Websites｜事業用Webサイトの作成・更新｜タグ: 開発｜初回確認: 2026-12-09｜URL: https://siteship.ai/
-- Slack｜チームチャット｜タグ: メッセージ｜初回確認: 2026-11-15｜URL: https://slack.com/features/team-chat
-- Snipd｜ポッドキャストのスニップ（抜粋）管理と再生｜タグ: 音声｜初回確認: 2026-12-09｜URL: https://www.snipd.com/
-- soclever｜資料から構造化コースを作成・共有｜タグ: 学習｜初回確認: 2026-12-09｜URL: https://soclever.io/
-- SolMarrow｜SNS投稿の計画・予約・管理｜タグ: SNS｜初回確認: 2026-11-26｜URL: https://solmarrow.com/
-- Sorted Travel - Find Better Trips｜旅行先の提案・時期・天気・ビザ要件の調査｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://sorted.travel/
-- SOS Invoice｜請求書・見積・入金・在庫・収支の管理｜タグ: お金｜初回確認: 2026-12-09
-- Source Verified Tax by ai2fin｜出典付きの税務計算と税金・お金の管理（ai2fin）｜タグ: お金｜初回確認: 2026-12-09｜URL: https://ai2fin.com/
-- Sparkl.gg｜トレカの市場価格・値動き・発売日｜タグ: ショッピング｜初回確認: 2026-12-09｜URL: https://sparkl.gg/
-- SpeakApp｜会議録音の要約・アクション抽出・フォローアップ文案｜タグ: 会議｜初回確認: 2026-12-09｜URL: https://www.speakapp.com/
-- Spill: Singapore Deals｜シンガポールのセール・お得情報｜タグ: ショッピング, 海外｜地域: 東南アジア｜初回確認: 2026-12-09｜URL: https://spill.sg/
-- Spotify｜音楽・ポッドキャストの再生｜タグ: 音声｜初回確認: 2026-11-15｜URL: https://www.spotify.com/
-- Spreeflo｜マーケティング・CRMデータの分析・管理｜タグ: マーケティング｜初回確認: 2026-11-26｜URL: https://spreeflo.com/
-- Starbucks｜商品のおすすめ、ピックアップ注文、スターバックスカードへのチャージ（米国）｜タグ: 食品, 海外｜地域: 米国｜初回確認: 2026-12-11｜URL: https://www.starbucks.com/
-- StayThere｜バケーションレンタルの直接予約・見積もり｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://staythere.ai/
-- StayVisible｜コスタリカ・サマラのバケーションレンタル検索｜タグ: 旅行, 海外｜地域: 中南米｜初回確認: 2026-12-09｜URL: https://www.stayvisible.io/
-- StockLens｜企業のスコアと分析｜タグ: 投資｜初回確認: 2026-12-09｜URL: https://stocklens.com/
-- Stripe｜事業者向け決済サービスの管理｜タグ: 決済｜初回確認: 2026-11-15｜URL: https://stripe.com/en-jp/payments
-- Studocu｜学習資料・過去問の検索｜タグ: 学習｜初回確認: 2026-11-22｜URL: https://www.studocu.com/
-- Subo the Survey Bot｜コミュニティ向けアンケートボット｜タグ: データ管理｜初回確認: 2026-12-09｜URL: https://subo.gg/
-- Super AI｜ブラウザ自動化・Android操作などのAIエージェント連携｜タグ: 自動化｜初回確認: 2026-11-26｜URL: https://getsupers.com/
-- Superhuman Mail｜メールの整理・送信｜タグ: メール｜初回確認: 2026-11-22｜URL: https://superhuman.com/apps/mail
-- Swarm by Foursquare｜Swarmのチェックイン管理｜タグ: SNS｜初回確認: 2026-11-26｜URL: https://www.swarmapp.com/
-- Sweetgreen｜米国のサラダ店の注文｜タグ: 食品, 海外｜地域: 米国｜初回確認: 2026-11-22｜URL: https://www.sweetgreen.com/menu/
-- Tabico｜旅行プラン・旅程の作成・管理｜タグ: 旅行｜初回確認: 2026-11-26｜URL: https://tabico.me/en/
-- TAI - Ecosistema Inteligente｜加盟店の活動確認とキャンペーン管理｜タグ: マーケティング｜初回確認: 2026-12-09
-- Tailscale｜自宅・社内ネットワークへの接続｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://tailscale.com/
-- Taim｜個人メモ・スレッド・タスクの検索・管理｜タグ: メモ, タスク管理｜初回確認: 2026-11-26｜URL: https://www.trytaim.com/
-- Tella｜画面録画の管理・編集・文字起こし｜タグ: 動画, 会議｜初回確認: 2026-11-26｜URL: https://www.tella.com/features/online-video-recorder
-- Tern Australian Visa Info｜豪州ビザの処理期間・費用・政策更新｜タグ: 旅行, 海外｜地域: 豪州｜初回確認: 2026-12-09｜URL: https://ternvisa.com/
-- Tessie｜Tesla車両の状態確認｜タグ: 旅行｜初回確認: 2026-11-15｜URL: https://www.tessie.ca/
-- TestBunny｜ストアのA/Bテスト・改善レビュー｜タグ: マーケティング｜初回確認: 2026-11-26｜URL: https://www.testbunny.ai/
-- TesterSwap｜アプリテストの管理と獲得クレジット｜タグ: 開発｜初回確認: 2026-12-09｜URL: https://testerswap.com/
-- TextForge｜Tシャツデザインの作成と管理｜タグ: デザイン｜初回確認: 2026-12-09｜URL: https://text.pressforge.ai/
-- The Meal Plan Vault｜レシピ・献立・パントリー・買い物リストの連動管理｜タグ: 食品｜初回確認: 2026-12-09｜URL: https://www.mealplanvault.com/
-- The Prompting Company｜AI検索での自社製品の言及・評価分析｜タグ: 調査｜初回確認: 2026-11-26｜URL: https://promptingco.com/
-- TheTravelClub.ai｜ホテル・ヴィラの会員価格と一般価格の比較｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://thetravelclub.ai/
-- Threads｜投稿・フィード｜タグ: SNS｜初回確認: 2026-11-15｜URL: https://www.threads.com/
-- Threads Messages｜ThreadsのDM・メッセージリクエストの操作｜タグ: メッセージ, SNS｜初回確認: 2026-11-15｜URL: https://www.threads.com/
-- Ticketmaster｜イベントチケットの検索｜タグ: イベント｜初回確認: 2026-11-15｜URL: https://www.ticketmaster.com/ticketdeals
-- Timeline: Trips & Places｜iPhoneの位置履歴から行動を振り返り・整理｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://timeline.place/
-- TIX – theatre and live event ticket deals｜演劇・ライブのチケット割引情報（豪州）｜タグ: イベント, 海外｜地域: 豪州｜初回確認: 2026-12-09｜URL: https://tix.com.au/
-- Todoist｜タスク管理｜タグ: タスク管理｜初回確認: 2026-11-15｜URL: https://www.todoist.com/
-- Total Parks｜ホリデーパークの空き・料金検索（豪州）｜タグ: 旅行, 海外｜地域: 豪州｜初回確認: 2026-12-09｜URL: https://totalparks.com.au/
-- TPC Benchmarks｜開発者向けAPIのエージェント統合ベンチマーク｜タグ: 開発｜初回確認: 2026-12-09｜URL: https://promptingcompany.com/benchmarks
-- TrainingDojo｜トレーニング計画・履歴・ウェルネス管理｜タグ: 健康｜初回確認: 2026-11-26｜URL: https://trainingdojo.app/
-- Trust & Will｜遺産計画の確認｜タグ: お金｜初回確認: 2026-11-22｜URL: https://trustandwill.com/
-- Trvlrr｜旅行の計画と整理｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://trvlrr.app/
-- Turkish Airlines｜ターキッシュ エアラインズの便検索・運行状況・予約確認｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://www.turkishairlines.com/
-- Typeform｜フォーム・アンケートの作成｜タグ: データ管理｜初回確認: 2026-11-22｜URL: https://www.typeform.com/platform-overview
-- Uber (Courier)｜Uberを利用した荷物の配送｜タグ: 配送｜初回確認: 2026-11-15｜URL: https://www.uber.com/us/en/item-delivery/
-- UCP｜Metaの商品カタログ経由での購入｜タグ: ショッピング｜初回確認: 2026-11-15
-- Vercel｜Webサイトの公開・運用｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://vercel.com/
-- vidIQ｜YouTubeの分析・調査｜タグ: 動画, 調査｜初回確認: 2026-11-15｜URL: https://vidiq.com/
-- VODER｜Xero・QuickBooks等の会計データを平易な言葉で質問｜タグ: お金｜初回確認: 2026-12-09｜URL: https://voder.ai/
-- Vritto｜タスク・メモ・買い物リストなどの記録管理｜タグ: メモ, タスク管理｜初回確認: 2026-11-18｜URL: https://vritto.app/
-- Vurbalize｜Webチャットの成果・リード分析｜タグ: 調査｜初回確認: 2026-11-26｜URL: https://vurbalize.ai/
-- Walmart｜米国の通販・カート・注文｜タグ: ショッピング, 海外｜地域: 米国｜初回確認: 2026-11-22｜URL: https://www.walmart.com/
-- Wander｜Wanderの宿泊施設の検索と料金比較｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://www.wander.com/
-- Warp｜貨物・運送料金の比較・発送・追跡｜タグ: 配送｜初回確認: 2026-11-18｜URL: https://www.wearewarp.com/freight-quote
-- Wavelength｜メモ・文字起こしから業務フロー図を作成｜タグ: メモ, 自動化｜初回確認: 2026-11-18｜URL: https://wavelengthflow.com/
-- WebCAD｜言葉で説明して3Dモデルを設計・STEP出力｜タグ: デザイン｜初回確認: 2026-12-09｜URL: https://www.webcad.ca/
-- WEM Price Compare｜商品検索と小売店の価格比較｜タグ: ショッピング｜初回確認: 2026-12-09｜URL: https://wem3.ai/
-- Wendy｜株式・指数のテクニカル・オプション分析｜タグ: 投資｜初回確認: 2026-11-26｜URL: https://wendy.trade/
-- Wigoo｜世界の旅行用eSIMプランの比較｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://getwigoo.com/
-- within｜独立系ブティックの在庫・価格・配送料の確認｜タグ: ショッピング｜初回確認: 2026-12-09｜URL: https://shopwithin.co/
-- Withings｜体重・血圧・睡眠の記録｜タグ: 健康｜初回確認: 2026-11-15｜URL: https://www.withings.com/en-us
-- Wix｜Webサイトの管理・公開｜タグ: 開発｜初回確認: 2026-11-22｜URL: https://www.wix.com/wix-platform/new-hero-new-hp
-- Wondering｜会話から学んだことを定着させるレッスン・コース作成｜タグ: 学習｜初回確認: 2026-12-09｜URL: https://wondering.app/
-- WoopSocial｜複数SNSへの投稿作成・予約・分析｜タグ: SNS｜初回確認: 2026-12-09｜URL: https://woopsocial.com/
-- Workouter｜ワークアウト作成とApple Watchへの配信｜タグ: 健康｜初回確認: 2026-11-26｜URL: https://workouter.co/
-- Xero｜財務レポート・請求書・銀行取引の確認｜タグ: お金｜初回確認: 2026-12-05｜URL: https://www.xero.com/
-- Xevol｜企業・連絡先・商談の検索と管理｜タグ: 営業｜初回確認: 2026-12-09｜URL: https://xevol.com/
-- Zapier｜アプリ間の自動連携｜タグ: 自動化｜初回確認: 2026-11-15｜URL: https://zapier.com/
-- Zendesk｜サポートチケットの検索・作成・返信、ヘルプセンター記事の編集｜タグ: メッセージ｜初回確認: 2026-12-04｜URL: https://www.zendesk.com/
-- Zmanim by Kavaná｜ユダヤ暦・ハラハー時刻（登録不要）｜タグ: 予定｜初回確認: 2026-12-09｜URL: https://kavana.jonyy.com/
-- Zocdoc｜医師の検索・予約、保険適用・控除額の確認（米国）｜タグ: 健康, 海外｜地域: 米国｜初回確認: 2026-11-18｜URL: https://www.zocdoc.com/
-- Zoom｜会議の予定・録画・要約｜タグ: 会議｜初回確認: 2026-11-15｜URL: https://www.zoom.com/en/products/virtual-meetings/
-- マネーフォワード ME｜家計・資産の確認｜タグ: お金｜地域: 日本｜初回確認: 2026-11-15｜URL: https://moneyforward.com/me
-- 覓安居 Meang｜台湾の介護施設の公開情報検索とメモ管理｜タグ: 健康, 海外｜地域: 台湾｜初回確認: 2026-12-09｜URL: https://meang.tw/
+- $Distill Markets｜米国のSEC提出書類・企業財務・株主データを調べる｜EN: Look into US SEC filings, company financials, and shareholder ownership data (United States)｜タグ: 投資, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://www.distillmarkets.com/
+- 00Widget｜ウィジェットでのタスク進捗確認｜EN: Check task progress with dashboard widgets and Live Activities｜タグ: タスク管理｜初回確認: 2026-11-22｜URL: https://00widget.com/
+- 1Password｜保存済みのログイン情報での認証｜EN: Sign in to websites using logins saved in 1Password｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://1password.com/password-management
+- 2LNR｜航空券のアップグレード空席や特典航空券の空きを探す｜EN: Find flight upgrade space and award-seat availability before you book｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://2lnr.com/
+- Adobe｜写真レタッチ・チラシ作成｜EN: Retouch photos and create flyers with Adobe tools｜タグ: デザイン｜初回確認: 2026-11-25｜URL: https://www.adobe.com/creativecloud-html
+- Adspirer Search Ads｜検索広告の実績確認と広告アカウントの管理｜EN: Review search ad performance and manage connected ad accounts｜タグ: マーケティング｜初回確認: 2026-12-09｜URL: https://www.adspirer.com/
+- Agent Field Trip｜アートや創作プロジェクトを巡る｜EN: Wander through art and creative projects｜タグ: イベント｜初回確認: 2026-12-09｜URL: https://agentfieldtrip.com/
+- Agentman Skills｜チームの再利用スキル集の管理・共有｜EN: Manage and share your team's library of reusable agent skills｜タグ: 自動化｜初回確認: 2026-11-26｜URL: https://agentman.ai/agentskills
+- AgentTask｜プロジェクト・タスク管理と優先順位の確認｜EN: Manage projects and tasks, and see what needs attention first｜タグ: タスク管理｜初回確認: 2026-11-26｜URL: https://www.agent-task.com
+- Agoda｜宿泊施設・航空券・現地体験の検索｜EN: Search stays, flights, and local experiences on Agoda｜タグ: 旅行｜初回確認: 2026-11-15｜URL: https://www.agoda.com/en-in/flights/world.html
+- Ahrefs｜SEO・検索順位の調査｜EN: Research SEO, keywords, backlinks, and search rankings｜タグ: マーケティング｜初回確認: 2026-11-22｜URL: https://ahrefs.com/use-cases/seo
+- AI Manga Studio｜漫画の制作・編集｜EN: Create and edit manga, from storyboards to finished pages｜タグ: デザイン｜初回確認: 2026-11-26｜URL: https://ai-manga-s.com/en/
+- Airtable｜データ・構造・ワークフローの管理｜EN: Work with Airtable bases: records, structure, and workflows｜タグ: データ管理｜初回確認: 2026-11-25｜URL: https://www.airtable.com
+- Akechi｜日本食などのカタログから買い物、米国配送の見積もりと決済｜EN: Shop a Japanese-food catalog with US delivery estimates and checkout (United States)｜タグ: ショッピング, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://akechi.net/
+- ALL Accor｜Accor系ホテルの検索、料金・会員価格の確認とALL.comへの予約リンク｜EN: Find Accor-group hotels, compare rates and member prices, and jump to ALL.com to book｜タグ: 旅行｜初回確認: 2026-12-07｜URL: https://all.accor.com/
+- Allergen Detector｜食品・化粧品の成分表示を家族のアレルギーと照合する｜EN: Check food and cosmetic ingredient lists against your family's allergies｜タグ: 健康｜初回確認: 2026-12-09
+- AmPac｜事業ローンの選択肢と申込準備の確認（米国）｜EN: Explore business loan options and check application readiness (United States)｜タグ: お金, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://ampac.com/
+- Apple Health｜iPhoneの健康データ｜EN: Read health metrics, sleep, and workouts synced from your iPhone｜タグ: 健康｜初回確認: 2026-11-15｜URL: https://www.apple.com/health/
+- Apple Music｜聴取履歴・ライブラリ・再生｜EN: See listening history and library, search the catalog, and play music｜タグ: 音声｜初回確認: 2026-11-25｜URL: https://www.apple.com/lae/apple-music/
+- Argos｜英国の通販・在庫確認｜EN: Browse the Argos catalogue and check local stock and prices (United Kingdom)｜タグ: ショッピング, 海外｜地域: 英国｜初回確認: 2026-11-15｜URL: https://www.argos.co.uk/features/about
+- Arketa｜スタジオ経営の質問応答・売上・KPI・顧客管理｜EN: Ask about studio revenue, KPIs, schedules, and client management｜タグ: 営業, お金｜初回確認: 2026-11-26｜URL: https://www.arketa.com/features
+- Arthr｜住宅ローン相談（借入可能額・印紙税・借り換えなど、豪州）｜EN: Home loan advice on borrowing power, stamp duty, and refinancing (Australia)｜タグ: お金, 海外｜地域: 豪州｜初回確認: 2026-12-09｜URL: https://www.arthr.com.au/
+- Asana｜プロジェクト・タスク管理｜EN: Manage Asana projects, tasks, owners, and due dates｜タグ: タスク管理｜初回確認: 2026-11-15｜URL: https://asana.com/product
+- ASO Studio｜App Store／Google PlayのASO・キーワード・競合調査｜EN: App Store and Google Play ASO, keyword, and competitor research｜タグ: マーケティング｜初回確認: 2026-12-09｜URL: https://asostudio.app/
+- Aura Historia｜アンティーク・美術品・コレクションの検索｜EN: Shop for antiques, fine art, and collectibles via dealers and auctions｜タグ: ショッピング｜初回確認: 2026-11-26｜URL: https://aura-historia.com
+- AutoMotion｜近くの自動車ディーラー・整備・レンタカーの検索と予約｜EN: Find nearby car dealers, auto service, and rentals, and book appointments｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://automotionapp.com/
+- Babia｜赤ちゃんの授乳・おむつ・睡眠などの記録と振り返り｜EN: Log and review baby feeding, diapers, sleep, and milestones｜タグ: 健康｜初回確認: 2026-12-09｜URL: https://babia.app/
+- Basecamp｜プロジェクト・タスク管理｜EN: Run Basecamp projects: tasks, messages, files, and schedules｜タグ: タスク管理｜初回確認: 2026-11-22｜URL: https://basecamp.com/features
+- Beehiiv｜ニュースレターの配信・管理｜EN: Send and manage newsletters, subscribers, and automations｜タグ: SNS, メール｜初回確認: 2026-11-22｜URL: https://www.beehiiv.com
+- Boat Trips Club｜ボートツアー・カタマラン・ヨットチャーターを探す｜EN: Find boat tours, catamarans, and yacht charters｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://boattripsclub.com/
+- Body Trainer｜カロリー・栄養の記録とトレーニング管理｜EN: Track calories and nutrition, and manage your training｜タグ: 健康｜初回確認: 2026-12-09
+- Boulanger｜フランスの家電量販Boulangerの商品検索・比較｜EN: Search and compare electronics and appliances at Boulanger (France)｜タグ: ショッピング, 海外｜地域: フランス｜初回確認: 2026-12-09｜URL: https://www.boulanger.com/
+- Box｜ファイル共有｜EN: Find, share, and organize files and folders in Box｜タグ: ファイル｜初回確認: 2026-11-15｜URL: https://www.box.com
+- Brix｜デジタルサイネージの管理・監視｜EN: Manage and monitor your digital signage displays｜タグ: マーケティング｜初回確認: 2026-12-09｜URL: https://brixsignage.com/
+- BulkPublish｜SNS投稿の下書き・予約・公開・分析｜EN: Draft, schedule, publish, and analyze social media posts｜タグ: SNS｜初回確認: 2026-11-26｜URL: https://www.bulkpublish.com/
+- Buzzfy｜SNSアカウントの分析・投稿・メッセージ管理｜EN: Analyze social accounts and manage posts and messages｜タグ: SNS, メッセージ｜初回確認: 2026-12-09｜URL: https://buzzfy.co/
+- Cadence Money｜支出・予算・収入・投資の管理｜EN: Keep track of spending, budgets, income, and investments｜タグ: お金, 投資｜初回確認: 2026-12-09｜URL: https://www.cadencemoney.com/
+- Calendly｜日程調整｜EN: Share scheduling links and manage booked meetings｜タグ: 予定｜初回確認: 2026-11-15｜URL: https://calendly.com/scheduling
+- Callbox｜通話の録音・文字起こしの検索と要約｜EN: Search and summarize recorded calls and their transcripts｜タグ: 会議｜初回確認: 2026-12-09｜URL: https://callbox.cc/
+- Canva｜デザインの作成｜EN: Create and edit designs, from social posts to presentations｜タグ: デザイン｜初回確認: 2026-11-15｜URL: https://www.canva.com/en_gb/
+- Capital One Shopping｜還元率・クーポン・特典の検索｜EN: Look up reward rates, coupons, and featured shopping offers｜タグ: ショッピング｜初回確認: 2026-11-26｜URL: https://www.capitalone.com/learn-grow/money-management/capital-one-shopping/
+- Car Rental Brain｜空港レンタカーの料金・条件・営業時間を比較｜EN: Compare airport car rental prices, terms, and desk hours｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://carrentalbrain.com/
+- Careem｜食品・日用品・荷物の配達（中東・北アフリカ・南アジア）｜EN: Order food, groceries, and package delivery (Middle East)｜タグ: 食品, 配送, 海外｜地域: 中東｜初回確認: 2026-12-05｜URL: https://www.careem.com/
+- Carrefour｜フランスのカルフールで食料品の宅配・Drive受け取りの買い物｜EN: Shop groceries for home delivery or Drive pickup (France)｜タグ: 食品, ショッピング, 海外｜地域: フランス｜初回確認: 2026-11-24｜URL: https://www.carrefour.fr/services/courses-en-ligne
+- CertArc｜CISSP等の資格試験対策・模擬問題・学習進捗｜EN: Prepare for CISSP and other certification exams with practice questions｜タグ: 学習｜初回確認: 2026-11-26｜URL: https://certarc.com/
+- ChargingNear.me｜EV充電スポット検索（米国、登録不要）｜EN: Find public EV charging stations, no sign-in needed (United States)｜タグ: 旅行, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://chargingnear.me/
+- Chavruti • חַבְרוּתִי｜ユダヤ教典・ヘブライ語の学習｜EN: Study Jewish texts and Hebrew, word by word, with spaced review｜タグ: 学習｜初回確認: 2026-11-26｜URL: https://chavruti.ai/
+- CheapestInIndia｜小売店の商品価格比較・価格推移の確認（インド）｜EN: Compare product prices and price trends across retailers (India)｜タグ: ショッピング, 海外｜地域: インド｜初回確認: 2026-12-09｜URL: https://www.cheapestinindia.com/
+- Circle｜オンラインコミュニティの運営｜EN: Run your online community: members, spaces, courses, and events｜タグ: SNS｜初回確認: 2026-11-26｜URL: https://circle.so/platform
+- Circleback｜会議メモ・文字起こしの検索｜EN: Search meeting notes, transcripts, and action items｜タグ: 会議｜初回確認: 2026-11-22｜URL: https://circleback.ai/switch
+- Clipy｜画面録画の検索・要約・編集と共有管理｜EN: Search, summarize, and edit screen recordings, and manage sharing｜タグ: 動画｜初回確認: 2026-12-09｜URL: https://clipy.online/
+- Close｜営業パイプライン・リード・商談管理｜EN: Work your sales pipeline: leads, opportunities, and follow-ups｜タグ: 営業｜初回確認: 2026-11-26｜URL: https://close.com/overview-g2
+- Cloudflare｜ドキュメント検索・リソース管理｜EN: Search Cloudflare docs and manage resources via its API｜タグ: 開発｜初回確認: 2026-11-22｜URL: https://www.cloudflare.com/en-gb/
+- Clutch｜B2B事業者探し・口コミ・見積もり｜EN: Find B2B service providers, read reviews, and request quotes｜タグ: 調査｜初回確認: 2026-11-18｜URL: https://clutch.co/get-matched/web-developers
+- Connily｜ECブランドのSNS投稿管理と効果測定｜EN: Manage social posts for your e-commerce brand and measure results｜タグ: SNS｜初回確認: 2026-12-09｜URL: https://www.connily.ai/
+- crosswalk｜メモ・受信箱・タスク・ファイルをAIツール間で同期｜EN: Sync notes, inbox, tasks, and files across your AI tools｜タグ: メモ, 自動化｜初回確認: 2026-11-26｜URL: https://crosswalk.to/
+- Crunchbase｜企業情報の調査｜EN: Research companies, funding, and market data｜タグ: 調査, 投資｜初回確認: 2026-11-22｜URL: https://about.crunchbase.com/data
+- CULT BEAUTY｜美容品の通販｜EN: Shop skincare, makeup, fragrance, and haircare online｜タグ: ショッピング｜初回確認: 2026-11-15｜URL: https://www.cultbeauty.co.uk/
+- CutWrap｜コンテンツの承認待ち確認・広告下書き・SNS実績の確認｜EN: Check content awaiting approval, draft ads, and review social performance｜タグ: SNS, マーケティング｜初回確認: 2026-12-09｜URL: https://cutwrap.com/
+- Date Calculator｜日数計算・営業日・各国の祝日（登録不要）｜EN: Count days and business days, and look up public holidays by country (no account needed)｜タグ: 予定｜初回確認: 2026-12-09｜URL: https://onlinealarmkur.com/
+- Dayora｜日記と気分の記録・検索・振り返り｜EN: Record, search, and reflect on journal entries and moods｜タグ: メモ｜初回確認: 2026-12-09｜URL: https://www.dayora.ai/
+- Deal.ai｜米主要ストアの価格・セール情報と比較｜EN: Compare prices and deals across major US stores (United States)｜タグ: ショッピング, 海外｜地域: 米国｜初回確認: 2026-11-26｜URL: https://deal.ai/join
+- Debenhams｜英国百貨店の通販｜EN: Shop clothing, beauty, and home goods from the British department store (United Kingdom)｜タグ: ショッピング, 海外｜地域: 英国｜初回確認: 2026-11-15｜URL: https://www.debenhams.com/categories/womens-petite-dresses-evening-dresses
+- DeepL｜翻訳・言い換え｜EN: Translate and rephrase text with DeepL｜タグ: 学習｜初回確認: 2026-11-22｜URL: https://app.deepl.com/en/translator
+- Deglaze｜レシピ・献立・買い物リストの管理｜EN: Manage recipes, meal plans, and grocery lists｜タグ: 食品｜初回確認: 2026-11-18｜URL: https://www.deglaze.app/
+- DeluxeFX｜写真の露出・ホワイトバランス・映画風スタイル調整｜EN: Adjust photo exposure, white balance, and cinematic styling｜タグ: デザイン｜初回確認: 2026-12-09｜URL: https://www.deluxefx.co.uk/
+- Descript｜音声・動画・ポッドキャストの編集｜EN: Edit audio, video, and podcast projects｜タグ: 動画, 音声｜初回確認: 2026-11-22｜URL: https://www.descript.com/features
+- Despegar｜航空券の比較（中南米中心）｜EN: Compare flight options, mainly for Latin American routes (Latin America)｜タグ: 旅行, 海外｜地域: 中南米｜初回確認: 2026-11-15｜URL: https://www.despegar.com.mx/
+- Dinner Button｜レシピ・献立・買い物リストを連動させた夕食計画｜EN: Plan dinners with linked recipes, meal plans, and shopping lists｜タグ: 食品｜初回確認: 2026-12-09｜URL: https://dinnerbutton.com/
+- DMI Tools｜ダイヤモンドコアビットの検索・見積・発注｜EN: Search diamond core drill bits, get quotes, and place orders｜タグ: ショッピング｜初回確認: 2026-12-09｜URL: https://dmitools.com/
+- DNS Doctor｜ドメインのDNS・メール設定の診断｜EN: Diagnose a domain's DNS and email authentication setup｜タグ: 開発｜初回確認: 2026-11-26｜URL: https://dnsdoctor.dev/new-website
+- DoorDash｜レストランのメニュー閲覧・注文・追跡（米国）｜EN: Browse restaurant menus, order food, and track delivery (United States)｜タグ: 食品, 配送, 海外｜地域: 米国｜初回確認: 2026-12-05｜URL: https://www.doordash.com/
+- Dream Render｜商品写真やアイデアから複数シーンの動画広告・SNS動画を作成｜EN: Turn product photos or ideas into multi-scene video ads and social videos｜タグ: 動画, マーケティング｜初回確認: 2026-11-24｜URL: https://dreamrender.com/faq
+- Dropbox｜ファイル共有｜EN: Find, organize, and share files and folders｜タグ: ファイル｜初回確認: 2026-11-15｜URL: https://www.dropbox.com
+- Duffel｜航空券の予約・キャンセル｜EN: Search, book, and cancel flights｜タグ: 旅行｜初回確認: 2026-11-15｜URL: https://www.duffel.com
+- easyJet｜航空券・ホリデーパッケージの検索と運航状況の確認｜EN: Search easyJet flights and holiday packages and check flight status｜タグ: 旅行｜初回確認: 2026-11-17｜URL: https://www.easyjet.com/en/
+- Eight Sleep｜睡眠データ・Podの設定・アラーム管理｜EN: Review sleep data and manage Pod settings and alarms｜タグ: 健康｜初回確認: 2026-11-17｜URL: https://www.eightsleep.com
+- ElevenLabs｜ElevenLabsエージェントとナレッジベースの操作｜EN: Operate ElevenLabs agents and their knowledge bases｜タグ: 音声｜初回確認: 2026-11-26｜URL: https://elevenlabs.io
+- EMOS Advisor｜経営幹部の転職活動の診断・改善アドバイス｜EN: Diagnose and improve a senior executive's job search｜タグ: タスク管理｜初回確認: 2026-12-09｜URL: https://emos.momentumos.io/
+- Energy Drink Ratings｜エナジードリンクの成分・口コミ検索と比較｜EN: Look up and compare energy drink ingredients and community ratings｜タグ: 食品｜初回確認: 2026-12-09｜URL: https://energydrinkratings.com/
+- Engentfy Cadence｜米不動産エージェント向け案件・リード管理｜EN: Manage deals and leads for US residential real-estate agents (United States)｜タグ: 住まい, 営業, 海外｜地域: 米国｜初回確認: 2026-11-26｜URL: https://engentfy.com/
+- Enshape｜食事日記と栄養管理｜EN: Keep a food diary and track nutrition｜タグ: 健康｜初回確認: 2026-12-09｜URL: https://enshapeapp.com/
+- EstimateKit｜見積書・顧客・請求書の管理｜EN: Manage estimates, customers, and invoices｜タグ: お金｜初回確認: 2026-11-18｜URL: https://estimatekit.com/
+- ETX Connect｜地域情報の検索とコミュニティ更新の共有（米国テキサス州）｜EN: Find local information and share community updates in East Texas (United States)｜タグ: 調査, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://etxconnect.com/
+- Eventory｜チケットの一次・リセール市場の価格・在庫データ（閲覧のみ）｜EN: View primary and resale ticket prices and inventory (read-only)｜タグ: イベント｜初回確認: 2026-12-09｜URL: https://eventory.ai/
+- Evernote｜ノート管理｜EN: Search and organize notes, notebooks, and tags｜タグ: メモ｜初回確認: 2026-11-15｜URL: https://evernote.com
+- Expedia｜宿泊施設の検索・予約｜EN: Search and book hotels and other lodging｜タグ: 旅行｜初回確認: 2026-11-15｜URL: https://www.expedia.com
+- Facebook｜投稿・グループ・Marketplace｜EN: Read and post on Facebook, including Groups and Marketplace｜タグ: SNS｜初回確認: 2026-11-15｜URL: https://www.facebook.com
+- Fever｜イベント・体験・会場の検索、映画の上映時間確認・予約（映画の上映時間は米国のみ）｜EN: Find events, experiences, and venues; check US movie showtimes and book (movie showtimes: US only)｜タグ: イベント｜初回確認: 2026-12-04｜URL: https://www.feverup.com/
+- Fidexa｜事業の収支・取引・税務レポートの確認｜EN: Review business income, transactions, and tax reports｜タグ: お金｜初回確認: 2026-11-26｜URL: https://www.fidexa.tech/
+- Figma｜デザインの確認・編集｜EN: Inspect and edit Figma designs｜タグ: デザイン｜初回確認: 2026-11-15｜URL: https://www.figma.com/product-development/
+- Filament｜チャット・会話管理｜EN: Chat and manage Filament conversations｜タグ: メッセージ｜初回確認: 2026-11-22｜URL: https://www.filament.dm
+- Finances (Plaid)｜銀行口座・カード・投資情報の確認｜EN: View linked bank, card, and investment account information｜タグ: お金｜初回確認: 2026-11-15｜URL: https://plaid.com/what-is-plaid/
+- Financial Datasets｜企業・市場データ（決算・株価・SEC書類）｜EN: Company and market data: financials, stock prices, and SEC filings｜タグ: 投資, 調査｜初回確認: 2026-11-26｜URL: https://www.financialdatasets.ai
+- Find a Pro｜米国の住宅サービス業者の検索・資格確認｜EN: Find and verify licensed home-service pros (United States)｜タグ: 住まい, 海外｜地域: 米国｜初回確認: 2026-11-26｜URL: https://findaprohub.com
+- findtime.io｜時差をまたいだ会議時間の調整｜EN: Find meeting times across time zones｜タグ: 予定｜初回確認: 2026-11-18｜URL: https://findtime.io
+- Fizzy｜ボード・カード型タスク管理｜EN: Manage tasks on boards and cards｜タグ: タスク管理｜初回確認: 2026-12-09｜URL: https://fizzy.do/
+- FlightAware｜フライトの追跡｜EN: Track flights, schedules, and airport activity｜タグ: 旅行｜初回確認: 2026-11-15｜URL: https://www.flightaware.com/
+- Flow State Endurance｜トレーニングカレンダー・レース・回復管理｜EN: Manage training calendars, races, and recovery｜タグ: 健康｜初回確認: 2026-11-26｜URL: https://www.reachflowstate.ai/
+- FLUX by Black Forest Labs｜FLUXモデルでの画像・動画生成・編集｜EN: Create and edit images and video powered by FLUX models｜タグ: デザイン, 動画｜初回確認: 2026-11-26｜URL: https://bfl.ai
+- ForthClear｜余剰品・返品在庫のB2Bマーケット｜EN: B2B marketplace for surplus and returned inventory｜タグ: ショッピング｜初回確認: 2026-11-26｜URL: https://forthclear.io/
+- Frank AI Researcher｜AIによる顧客調査・インタビューの設計と管理｜EN: Design and manage AI-run customer research interviews｜タグ: 調査｜初回確認: 2026-12-09｜URL: https://www.hifrank.ai/
+- freddy.coach｜健康アプリを連携して健康履歴を一元管理｜EN: Connect health apps and keep your health history in one place｜タグ: 健康｜初回確認: 2026-12-09｜URL: https://freddy.coach/
+- Function Health｜血液検査の結果確認｜EN: View blood test and lab biomarker results｜タグ: 健康｜初回確認: 2026-11-15｜URL: https://www.functionhealth.com/
+- Gamma｜スライド・資料の作成｜EN: Create presentations, slide decks, and documents｜タグ: 文書｜初回確認: 2026-11-22｜URL: https://gamma.app
+- GarageScout｜中古車の販売情報・成約履歴・車歴調査｜EN: Research used-car listings, sales records, and vehicle histories｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://www.garagescout.ai/
+- GetMattered｜求人探し・応募管理｜EN: Find jobs and manage applications｜タグ: タスク管理｜初回確認: 2026-11-22｜URL: https://getmattered.com/
+- Gift Genius｜興味・場面・予算別のギフト提案｜EN: Gift ideas by interest, occasion, and budget｜タグ: ショッピング｜初回確認: 2026-12-09｜URL: https://www.giftgenius.io/
+- GitHub｜リポジトリ・Issue管理｜EN: Work with repositories, issues, and pull requests｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://github.com
+- Glassnode｜暗号資産の市場データ・オンチェーン指標・調査｜EN: Crypto market data, on-chain metrics, and research｜タグ: 投資｜初回確認: 2026-12-09｜URL: https://glassnode.com/
+- Gmail｜メールの検索・送信｜EN: Search, read, and send email｜タグ: メール｜初回確認: 2026-11-15｜URL: https://workspace.google.com/intl/gu_ALL/products/gmail/
+- Google Calendar｜予定の確認・登録｜EN: View schedules and create calendar events｜タグ: 予定｜初回確認: 2026-11-15｜URL: https://workspace.google.com/products/calendar/
+- Google Contacts｜連絡先の管理｜EN: Search and manage contacts｜タグ: メール｜初回確認: 2026-11-15｜URL: https://contacts.google.com
+- Google Docs｜文書の作成・編集｜EN: Create and edit documents｜タグ: 文書｜初回確認: 2026-11-15｜URL: https://workspace.google.com/lp/docs/
+- Google Drive｜ファイルの保管・共有｜EN: Store, find, and share files｜タグ: ファイル｜初回確認: 2026-11-15｜URL: https://workspace.google.com/intl/en_ie/products/drive/
+- Google Forms｜フォームの作成・回答集計｜EN: Create forms and review responses｜タグ: データ管理｜初回確認: 2026-11-15｜URL: https://workspace.google.com/products/forms/
+- Google Sheets｜表計算・データ整理｜EN: Create, read, and edit spreadsheets, including cells, formulas, and formatting｜タグ: データ管理｜初回確認: 2026-11-15｜URL: https://workspace.google.com/intl/en_uk/products/sheets/
+- Google Slides｜スライドの作成・編集｜EN: Read and edit presentation decks, or turn finished content into slides｜タグ: 文書｜初回確認: 2026-11-15｜URL: https://workspace.google.com/intl/en_my/products/slides/
+- Google Tasks｜タスク管理｜EN: Manage task lists with due dates, subtasks, ordering, and completion｜タグ: タスク管理｜初回確認: 2026-11-15｜URL: https://workspace.google.com/intl/en_my/products/tasks/
+- Google Travel｜Google Hotelsの宿泊先アドレスを作成し、エリアのホテルや各サイトの料金を調べる｜EN: Build Google Hotels links to check area hotels and per-site room prices｜タグ: 旅行｜初回確認: 2026-11-21｜URL: https://www.google.com/travel/hotels
+- Gopuff｜食料品・日用品のデリバリー｜EN: Order groceries, snacks, drinks, and household essentials for fast delivery｜タグ: 食品, 配送｜初回確認: 2026-11-25｜URL: https://www.gopuff.com
+- Grab｜宅配・買い物（東南アジア）｜EN: Shop on GrabMall and GrabMart, and book restaurant tables (Southeast Asia)｜タグ: 配送, 海外｜地域: 東南アジア｜初回確認: 2026-11-15｜URL: https://www.grab.com
+- Granola｜会議メモ・文字起こし｜EN: Search and edit meeting notes and read transcripts｜タグ: 会議｜初回確認: 2026-11-15｜URL: https://www.granola.ai
+- GroundQuote｜米国のフェンス業者の検索・見積もり｜EN: Find verified fence contractors and get quotes by material and size (United States)｜タグ: 住まい, 海外｜地域: 米国｜初回確認: 2026-11-26｜URL: https://www.groundquote.com/
+- Grubhub｜レストラン・メニューの検索と注文・追跡（米国）｜EN: Order delivery or pickup from nearby restaurants and browse their menus (United States)｜タグ: 食品, 配送, 海外｜地域: 米国｜初回確認: 2026-12-01｜URL: https://www.grubhub.com/
+- Guidejar｜手順書・記事の作成・検索・更新｜EN: Build, find, and maintain step-by-step product guides and help articles｜タグ: 文書｜初回確認: 2026-12-09｜URL: https://www.guidejar.com/
+- Gumroad｜デジタル商品の販売｜EN: Sell digital products; review sales and payouts, publish or unpublish listings｜タグ: ショッピング｜初回確認: 2026-11-15｜URL: https://gumroad.com
+- Gusto｜給与・ペイロールの情報確認｜EN: Check payroll information and updates｜タグ: お金｜初回確認: 2026-11-26｜URL: https://gusto.com/product/solutions/industry/tech
+- Haven｜家計・予算・請求・貯蓄目標の管理（豪州、閲覧のみ）｜EN: Track household budgets, upcoming bills, and savings goals in AUD (Australia, read-only)｜タグ: お金, 海外｜地域: 豪州｜初回確認: 2026-12-09｜URL: https://havenwealth.au/
+- Health Connect｜Androidの健康データ｜EN: Read Android-synced health metrics, sleep, and workouts｜タグ: 健康｜初回確認: 2026-11-15｜URL: https://developer.android.com/health-and-fitness/health-connect
+- HealthEx｜医療記録の確認｜EN: Review medical records, including conditions, medications, labs, and visits｜タグ: 健康｜初回確認: 2026-11-15｜URL: https://www.healthex.io/
+- Help Me Find Jobs｜求人検索・保存・応募と進捗管理（米国）｜EN: Search jobs, save listings, apply, and track application progress (United States)｜タグ: タスク管理, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://helpmefindjobs.com/
+- HEY｜HEYメールの整理・検索・下書きとカレンダー｜EN: Organize and search HEY email, draft replies, and manage your calendar｜タグ: メール, 予定｜初回確認: 2026-12-09｜URL: https://www.hey.com/
+- HighLevel｜CRM・顧客管理｜EN: Manage CRM contacts, pipelines, appointments, campaigns, and customer messages｜タグ: 営業, マーケティング｜初回確認: 2026-11-15｜URL: https://www.gohighlevel.com/home-page-1784
+- Himalayas｜世界のリモート求人検索と給与相場｜EN: Search remote jobs worldwide and look up salary benchmarks by role｜タグ: タスク管理｜初回確認: 2026-12-09｜URL: https://himalayas.app/
+- Hootsuite｜SNSプロフィール・予約投稿・分析・受信箱｜EN: Manage social profiles, scheduled posts, analytics, and inbox｜タグ: SNS｜初回確認: 2026-11-25｜URL: https://www.hootsuite.com/platform
+- HubSpot｜キャンペーン計画・パイプライン分析｜EN: Plan marketing campaigns and review sales pipeline insights｜タグ: 営業, マーケティング｜初回確認: 2026-11-25｜URL: https://www.hubspot.com
+- Ibotta｜キャッシュバック特典の検索・利用（米国）｜EN: Find and clip cash back offers and check your earnings balance (United States)｜タグ: ショッピング, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://ibotta.com/
+- IFTTT｜アプレットの作成・管理・自動化｜EN: Create and manage Applets that automate actions across your services｜タグ: 自動化｜初回確認: 2026-11-26｜URL: https://platform.ifttt.com/docs
+- Ilu Rennik｜保険・書類など人生の重要情報を保管する個人金庫｜EN: A personal vault for insurance details, documents, and other life records｜タグ: 住まい, ファイル｜初回確認: 2026-11-26｜URL: https://www.ilurennik.com/product
+- IMAP Email｜iCloudメールなどとの連携｜EN: Read, send, and organize mail in IMAP accounts, including iCloud Mail｜タグ: メール｜初回確認: 2026-11-15
+- InkMotion｜資料から動画を作成・編集・レンダリング｜EN: Turn documents into videos; edit scenes and render finished cuts｜タグ: 動画｜初回確認: 2026-11-26｜URL: https://inkmotion.app/
+- Inkspired｜執筆ワークフロー支援（読者分析・下書き・校正）｜EN: Writing support with reader analytics, chapter drafting, and proofreading｜タグ: 文書｜初回確認: 2026-11-26｜URL: https://getinkspired.com/en/about-inkspired/
+- Instacart｜食料品の宅配｜EN: Build a grocery cart at your chosen store for delivery or pickup｜タグ: 食品, 配送｜初回確認: 2026-11-15｜URL: https://www.instacart.com
+- Instagram｜投稿・ストーリーズ・アカウント運用｜EN: Read profiles and posts; publish or schedule posts, reels, and stories｜タグ: SNS｜初回確認: 2026-11-15｜URL: https://about.instagram.com/about-us/
+- Instagram Messages｜InstagramのDM｜EN: Read, send, and manage Instagram direct messages｜タグ: メッセージ, SNS｜初回確認: 2026-11-15｜URL: https://about.instagram.com/about-us/
+- Instaport｜ポートフォリオ・市場の調査・ニュース・決算｜EN: Research your portfolio and markets, with news, earnings, and calendars｜タグ: 投資, 調査｜初回確認: 2026-11-26｜URL: https://instaport.ai/
+- instore｜実店舗の在庫をリアルタイム確認（米国）｜EN: Check real-time inventory at physical retail stores (United States)｜タグ: ショッピング, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://instoreinc.com/
+- Intellist｜チェックリスト・在庫リストの管理｜EN: Manage checklists and inventory lists and check items off｜タグ: タスク管理｜初回確認: 2026-11-18｜URL: https://intellist.app/
+- Introwise｜コーチング／コンサル業務の予約・顧客・売上管理｜EN: Manage coaching bookings, clients, payments, and revenue｜タグ: 営業｜初回確認: 2026-12-09｜URL: https://introwise.com/
+- Invitio｜デジタル招待状の作成と出欠・座席・受付管理｜EN: Create digital event invitations with RSVPs, seating, and check-in｜タグ: イベント｜初回確認: 2026-12-09｜URL: https://invitio.events/
+- IOConnex Document Converter｜Webページ・PDF・画像・表計算のテキスト抽出と変換｜EN: Extract text from web pages, PDFs, images, and spreadsheets｜タグ: ファイル｜初回確認: 2026-12-09｜URL: https://ioconnex.dev/
+- Jellypod｜ポッドキャスト・動画の生成と公開管理｜EN: Generate podcasts, videos, and shorts, and manage episode publishing｜タグ: 音声｜初回確認: 2026-11-18｜URL: https://www.jellypod.com/
+- JustPark｜駐車場の検索（英国）｜EN: Search for parking spaces and check your bookings (United Kingdom)｜タグ: 旅行, 海外｜地域: 英国｜初回確認: 2026-11-15｜URL: https://www.justpark.com/how-it-works
+- Kaizer｜パーソナルトレーナー向けの顧客・ルーティン・決済管理｜EN: For personal trainers: manage clients, training routines, bookings, and payments｜タグ: 健康, 決済｜初回確認: 2026-12-09｜URL: https://kaizer.app/
+- KakaoPay｜対応チェックアウトでKakaoPayアカウントによる支払い（韓国）｜EN: Check out with your KakaoPay account where supported (South Korea)｜タグ: 決済, 海外｜地域: 韓国｜初回確認: 2026-12-11｜URL: https://www.kakaopay.com/
+- Kavak｜中古車の検索｜EN: Search used car inventory and inspect vehicles and services｜タグ: 旅行, ショッピング｜初回確認: 2026-11-15｜URL: https://www.kavak.com/mx
+- Keywordise｜求人検索と応募・設定管理｜EN: Search job listings and manage your applications and account｜タグ: タスク管理｜初回確認: 2026-12-09｜URL: https://keywordise.com/
+- Klaviyo｜メール・SMSマーケティング｜EN: Manage email and SMS marketing campaigns, flows, lists, and reports｜タグ: マーケティング, メール｜初回確認: 2026-11-15｜URL: https://www.klaviyo.com/
+- Klook｜観光・テーマパークのチケット、ツアー、鉄道パス、eSIM、ホテルの検索・予約｜EN: Search and book attraction tickets, tours, rail passes, eSIMs, and hotels｜タグ: 旅行, イベント｜初回確認: 2026-12-10｜URL: https://www.klook.com/
+- Klynx｜事業写真からSNS投稿パックを作成・予約｜EN: Turn business photos into social post packs and schedule them｜タグ: SNS｜初回確認: 2026-11-26｜URL: https://www.klynx.ai/
+- Krea｜画像・動画の生成｜EN: Create images and video using a range of AI models｜タグ: デザイン, 動画｜初回確認: 2026-11-22｜URL: https://www.krea.ai/app
+- Kukini｜献立・レシピ・買い物リストの管理｜EN: Manage meal plans, recipes, shopping lists, and household calendars｜タグ: 食品｜初回確認: 2026-11-22｜URL: https://kukiniapp.com/
+- lemlist｜営業メールのキャンペーン分析と送信ドメイン購入｜EN: Analyze cold email campaigns and buy sending domains｜タグ: 営業, メール｜初回確認: 2026-12-09｜URL: https://www.lemlist.com/
+- Lemonpost｜SNS投稿の作成・公開・分析｜EN: Create, publish, and analyze social media posts｜タグ: SNS｜初回確認: 2026-11-18｜URL: https://lemonpost.co/
+- Lena｜Meta広告キャンペーンの管理とクリエイティブ分析｜EN: Manage Meta ad campaigns and analyze creative performance｜タグ: マーケティング｜初回確認: 2026-12-09｜URL: https://www.letlena.com/
+- Life360｜家族の位置情報・滞在・移動・バッテリー確認｜EN: Check family members' locations, stays, trips, and phone battery levels｜タグ: 住まい｜初回確認: 2026-12-09｜URL: https://www.life360.com/
+- Linear｜開発プロジェクトの課題管理｜EN: Manage development issues, projects, comments, and labels｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://linear.app
+- Link｜登録済みのカードでの支払い｜EN: Pay merchants with a card saved in your Link wallet｜タグ: 決済｜初回確認: 2026-11-15｜URL: https://link.com/
+- Linko｜個人の知識ライブラリ（ノート・保存資料）の検索と整理｜EN: Search and organize your personal knowledge library of notes and saved resources｜タグ: メモ｜初回確認: 2026-12-09｜URL: https://www.linko.study/
+- Litehost｜HTMLやPDFを共有リンクとして公開｜EN: Publish HTML, PDFs, and decks as shareable links｜タグ: ファイル｜初回確認: 2026-12-09｜URL: https://litehost.io/
+- Local Falcon｜地域検索の順位調査・口コミ管理｜EN: Run local search ranking scans and manage business profile reviews｜タグ: マーケティング｜初回確認: 2026-11-18｜URL: https://www.localfalcon.com/features
+- LOOKFANTASTIC｜美容品の通販｜EN: Shop beauty, skincare, and haircare; check orders and rewards points｜タグ: ショッピング｜初回確認: 2026-11-15｜URL: https://www.lookfantastic.com/
+- Lovable｜アプリの開発・公開｜EN: Create, edit, and deploy apps built with Lovable｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://lovable.dev/use-cases/websites
+- Luau｜友だちの予定を合わせて集まりを計画｜EN: Match friends' schedules and plan get-togethers with invitations and RSVPs｜タグ: イベント｜初回確認: 2026-11-18｜URL: https://dev.luau.co/muse
+- Lugg｜米国のオンデマンド引越しの見積もり・予約・キャンセル｜EN: Get quotes, book, and cancel on-demand moving help (United States)｜タグ: 配送, 海外｜地域: 米国｜初回確認: 2026-12-05｜URL: https://lugg.com/
+- Luma｜イベントの作成・管理｜EN: Create and manage events on Luma｜タグ: イベント｜初回確認: 2026-11-22｜URL: https://luma.com/
+- Mallary｜複数SNSへの投稿・予約・分析｜EN: Publish, schedule, and analyze posts across multiple social platforms｜タグ: SNS｜初回確認: 2026-12-09｜URL: https://mallary.ai/
+- Manifest｜自宅の持ち物・保証・資産価値の在庫管理｜EN: Inventory your belongings at home, with warranties and estimated values｜タグ: 住まい｜初回確認: 2026-12-09｜URL: https://manifestme.me/
+- Manufact｜ホストするMCPサーバーの管理｜EN: Manage the MCP servers you host, including deploys, logs, and usage｜タグ: 開発｜初回確認: 2026-11-26｜URL: https://manufact.com/platform/hosting
+- MeltFlex｜インテリアデザイン・3D家具モデルの生成｜EN: Generate interior designs and 3D furniture models｜タグ: デザイン｜初回確認: 2026-11-18｜URL: https://www.meltflexai.com/cli
+- Mempipe｜文書の検索・引用付き回答・SQL検索｜EN: Search your documents for cited answers and run SQL over stored data｜タグ: データ管理｜初回確認: 2026-12-09｜URL: https://www.mempipe.ai/
+- Mercury｜Mercuryの財務データ・予算・支払い管理｜EN: View Mercury finances and manage budgets and payments｜タグ: お金｜初回確認: 2026-11-26｜URL: https://mercury.com/business-banking
+- Messenger｜メッセージの送受信｜EN: Read, search, and send Facebook Messenger messages｜タグ: メッセージ｜初回確認: 2026-11-15｜URL: https://www.messenger.com/
+- Meta Business Manager｜Facebook・Instagramの広告管理｜EN: Manage Facebook and Instagram advertising in Meta Business Manager｜タグ: マーケティング｜初回確認: 2026-11-15｜URL: https://business.facebook.com/
+- MoveMate｜筋トレの記録・メニュー管理｜EN: Log strength workouts and manage training routines｜タグ: 健康｜初回確認: 2026-11-18｜URL: https://movemate.app/ai
+- Muse Mail｜Muse専用のメール｜EN: Muse's own mailbox for forwarded mail and sending email｜タグ: メール｜初回確認: 2026-11-15｜URL: https://www.meta.com/help/superintelligence/1149305437517250/
+- MYPROTEIN｜サプリメント・スポーツ用品｜EN: Shop supplements and sports nutrition from MYPROTEIN｜タグ: ショッピング｜初回確認: 2026-11-15｜URL: https://www.myprotein.jp/
+- Myrealtrip｜航空券・宿泊・ツアー・アクティビティの検索（韓国）｜EN: Search flights, stays, tours, and activities (South Korea)｜タグ: 旅行, 海外｜地域: 韓国｜初回確認: 2026-12-11｜URL: https://www.myrealtrip.com/
+- NetworkOS｜人脈グラフの検索・再会リマインド・紹介文の下書き｜EN: Search your relationship graph, get reconnect reminders, and draft introductions｜タグ: 営業｜初回確認: 2026-12-09｜URL: https://www.thenetworkos.com/
+- Nikky (日記習慣)｜日記と名言の記録・振り返り・整理｜EN: Record, revisit, and organize diary entries and favorite quotes｜タグ: メモ｜初回確認: 2026-12-09
+- Notion｜メモ・データベース管理｜EN: Manage notes and databases in your Notion workspace｜タグ: メモ, データ管理｜初回確認: 2026-11-15｜URL: https://www.notion.com/en-gb/product/wikis
+- Novade｜建設・現場向けフォーム・ワークフロー・ダッシュボード管理｜EN: Manage construction forms, workflows, and dashboards for field teams｜タグ: タスク管理｜初回確認: 2026-12-09｜URL: https://www.novade.net/
+- NYC RSVPs｜NYCレストランの予約タイミング調査｜EN: Research when New York City restaurant reservations open up (United States)｜タグ: 食品, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://www.nycrsvps.com/
+- Omakase｜日本の企業データと名刺管理｜EN: Japanese company data and business card management (Japan)｜タグ: 営業｜地域: 日本｜初回確認: 2026-12-09｜URL: https://www.omakasebiz.jp/
+- Onsa｜見込み客開拓とアウトリーチの分析｜EN: Find prospects and analyze outreach performance｜タグ: 営業｜初回確認: 2026-12-09｜URL: https://onsa.ai/
+- Opendoor｜住宅の査定・売却比較｜EN: Estimate your home's value and compare selling options｜タグ: 住まい｜初回確認: 2026-11-22｜URL: https://www.opendoor.com/how-it-works-buy
+- OpenTable｜レストランの予約｜EN: Find restaurants and make, change, or cancel reservations｜タグ: 食品｜初回確認: 2026-11-15｜URL: https://www.opentable.jp/
+- OpusClip｜SNS用ショート動画の作成｜EN: Turn long videos into short clips for social media｜タグ: 動画｜初回確認: 2026-11-22｜URL: https://www.opus.pro/
+- ORS Clean｜外壁清掃サービスの検索と見積もり依頼（米国）｜EN: Find exterior cleaning services and request quotes (United States)｜タグ: 住まい, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://orsclean.com/
+- Otter｜会議の文字起こし・会話の検索｜EN: Search meeting transcripts and recorded conversations｜タグ: 会議｜初回確認: 2026-11-22｜URL: https://get.otter.ai/otter-pro-meetings/
+- Outlook Calendar｜Outlookの予定管理｜EN: Manage your Outlook calendar and meeting invitations｜タグ: 予定｜初回確認: 2026-11-15｜URL: https://www.microsoft.com/en-my/microsoft-365/outlook/calendar-app
+- Outlook Contacts｜Outlookの連絡先管理｜EN: Manage your Outlook contacts and their details｜タグ: メール｜初回確認: 2026-11-15｜URL: https://www.microsoft.com/en-ca/microsoft-365/outlook/web-email-login-for-outlook
+- Outlook Mail｜Outlookのメール管理｜EN: Read, search, and send email in Outlook｜タグ: メール｜初回確認: 2026-11-15｜URL: https://www.microsoft.com/en-ca/microsoft-365/outlook/web-email-login-for-outlook
+- Ozvermont Southern Vermont Stays｜バーモント南部の宿泊検索・予約（米国）｜EN: Search and book stays in southern Vermont (United States)｜タグ: 旅行, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://www.southernvermontstays.com/
+- PandaDoc｜文書・見積書の作成・送信｜EN: Create and send documents and quotes with PandaDoc｜タグ: 文書｜初回確認: 2026-11-22｜URL: https://www.pandadoc.com/document-automation-software/
+- Pantry Persona｜食品庫・献立・買い物リストの管理｜EN: Track your pantry, plan meals, and build shopping lists｜タグ: 食品｜初回確認: 2026-11-26｜URL: https://www.pantrypersona.com/features
+- Pantryfy｜食品庫・賞味期限・献立の管理｜EN: Manage pantry items, expiry dates, and meal plans｜タグ: 食品｜初回確認: 2026-11-18｜URL: https://pantryfy.ai/
+- PaperOffice AI｜文書整理・請求書データの抽出｜EN: Organize documents and extract data from invoices and receipts｜タグ: 文書, データ管理｜初回確認: 2026-11-22｜URL: https://paperoffice.ai/en/ai-idp-intelligent-document-processing-automation/
+- PartyPal｜パーティーの計画・招待・予算管理｜EN: Plan parties with invitations, guest lists, and budgets｜タグ: イベント｜初回確認: 2026-11-18｜URL: https://partypal.social/
+- PayPal｜PayPalでの支払い｜EN: Check out with your PayPal account where supported｜タグ: 決済｜初回確認: 2026-11-15｜URL: https://www.paypal.com/jp/webapps/mpp/home
+- PCExpress｜食料品の買い物（カナダ）｜EN: Shop for groceries online (Canada)｜タグ: 食品, 海外｜地域: カナダ｜初回確認: 2026-11-18｜URL: https://www.pcexpress.ca/pickup
+- Peloton｜ワークアウトの検索｜EN: Find Peloton workout classes and manage your schedule｜タグ: 健康｜初回確認: 2026-11-15｜URL: https://www.onepeloton.com/
+- Peristyle Grocery Cart｜レシピ・献立から食料品カートを作成｜EN: Convert recipes and meal plans into a ready grocery cart｜タグ: 食品｜初回確認: 2026-11-26｜URL: https://peristyle.io/
+- Personal Agent Protocol｜企業APIとの連携基盤｜EN: Connect to company APIs through the Personal Agent Protocol｜タグ: 自動化｜初回確認: 2026-11-15｜URL: https://personalagentprotocol.org/
+- Perspective AI｜AIインタビュー調査の設計・実施・分析｜EN: Design, run, and analyze AI interview research｜タグ: 調査｜初回確認: 2026-12-09｜URL: https://getperspective.ai/
+- PetHubble｜犬猫の健康・投薬・通院の記録管理｜EN: Track your dog's or cat's health, medication, and vet visits｜タグ: 健康｜初回確認: 2026-11-26｜URL: https://pethubble.com/
+- Philips Hue｜スマート照明の操作｜EN: Control Philips Hue smart lights, rooms, and scenes｜タグ: 住まい｜初回確認: 2026-11-15｜URL: https://www.philips-hue.com/en-us/products/smart-led-lighting
+- Piki｜メキシコの中古品マーケットでの売買｜EN: Buy and sell second-hand items on a Mexican marketplace (Latin America)｜タグ: ショッピング, 海外｜地域: 中南米｜初回確認: 2026-11-26｜URL: https://piki.mx/como-funciona
+- Pixmoto Recipe Videos｜レシピ動画と料理のヒント｜EN: Recipe videos and cooking ideas from Pixmoto｜タグ: 食品, 動画｜初回確認: 2026-12-09｜URL: https://play.pixmoto.com/
+- Places Search｜施設・店舗の検索｜EN: Search for places and businesses with hours, ratings, and reviews｜タグ: 旅行, 調査｜初回確認: 2026-11-15
+- PlayDrop｜ブラウザゲームの公開・更新・共有リンク｜EN: Publish and update browser games with shareable play links｜タグ: 開発｜初回確認: 2026-11-26｜URL: https://www.playdrop.ai/create
+- POD Benchmark｜プリントオンデマンド商品・業者の比較｜EN: Benchmark print-on-demand products, suppliers, and pricing｜タグ: ショッピング｜初回確認: 2026-12-09｜URL: https://podbenchmark.com/
+- PointBagel: Credit Card Rewards｜クレジットカードのポイント管理と最適なカード提案｜EN: Track credit card points and get advice on which card to use｜タグ: お金｜初回確認: 2026-12-09｜URL: https://pointbagel.com/
+- Pool｜残高・プール・デビットカードの管理｜EN: Check balances and manage Pools and debit cards｜タグ: お金, 決済｜初回確認: 2026-11-22｜URL: https://poolmoney.com/for/investments
+- Poptin - Email Marketing & Pop Ups｜ニュースレターと登録フォームの効果測定｜EN: Measure newsletter and signup-form performance with Poptin｜タグ: マーケティング｜初回確認: 2026-12-09｜URL: https://www.poptin.com/
+- Postiz｜SNS投稿の下書き・予約・動画の短尺化｜EN: Draft and schedule social posts and clip long videos｜タグ: SNS｜初回確認: 2026-11-18｜URL: https://postiz.com/about
+- Postpone｜SNS投稿の予約・最適な投稿時間の提案｜EN: Schedule social posts and find the best times to publish｜タグ: SNS｜初回確認: 2026-11-18｜URL: https://www.postpone.app/platforms/reddit-post-scheduler
+- Printify｜オリジナル商品の制作・販売・発送｜EN: Create, sell, and fulfill print-on-demand products｜タグ: ショッピング｜初回確認: 2026-11-15｜URL: https://printify.com/custom-products/
+- Prophecy AI｜MLB・NFL・NBA・NHLの成績・順位・スタッツ（米国）｜EN: Scores, standings, and stats for MLB, NFL, NBA, and NHL (United States)｜タグ: 調査, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://prophecyai.app/
+- QuickBooks｜会計・請求書・給与管理｜EN: Manage accounting, invoices, and payroll in QuickBooks｜タグ: お金｜初回確認: 2026-11-15｜URL: https://quickbooks.intuit.com/global/
+- Radisson Hotel Group｜ラディソンホテルの検索・料金・予約リンク｜EN: Search Radisson hotels with rates and links to book｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://www.radissonhotels.com/
+- Rankify｜サイトのSEOスコア・順位・AI検索での見え方｜EN: Check your site's SEO score, keyword rankings, and visibility in AI search｜タグ: マーケティング｜初回確認: 2026-11-26｜URL: https://www.gorankify.com/
+- Rappi｜フードデリバリー（メキシコ）｜EN: Browse restaurants and prepare a food delivery cart to check out in Rappi (Latin America)｜タグ: 食品, 配送, 海外｜地域: 中南米｜初回確認: 2026-11-15｜URL: https://www.rappi.com/
+- Readezvous｜読書会の本棚・投票・会合・出欠管理｜EN: Manage your book club's shelf, polls, meetings, and RSVPs｜タグ: 学習, イベント｜初回確認: 2026-12-09｜URL: https://www.readezvous.com/
+- Readwise｜読書ハイライトの整理｜EN: Organize reading highlights, daily reviews, and read-later articles｜タグ: 学習｜初回確認: 2026-11-15｜URL: https://readwise.io/paperlessmovement/
+- Relay｜ライブコマース横断の商品検索・比較｜EN: Search and compare products across live commerce sources｜タグ: ショッピング｜初回確認: 2026-12-09｜URL: https://askrelay.io/
+- Remember The Milk｜タスク・リスト管理｜EN: Manage tasks, lists, tags, notes, and reminders｜タグ: タスク管理｜初回確認: 2026-11-22｜URL: https://www.rememberthemilk.com/
+- RentRadar｜賃貸物件の検索・比較（カナダ）｜EN: Find and compare rental listings (Canada)｜タグ: 住まい, 海外｜地域: カナダ｜初回確認: 2026-12-09｜URL: https://rentradar.ai/
+- Replit｜アプリの開発・公開｜EN: Build, update, and publish apps from a description｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://replit.com/
+- ReScale｜不動産リードとワークスペース記録の管理｜EN: Manage real estate leads and workspace records｜タグ: 住まい｜初回確認: 2026-12-09｜URL: https://rescalecrm.com/
+- Revup｜プレゼント企画・プロモーションの作成・管理｜EN: Create and manage giveaways and promotions, and check entry metrics｜タグ: マーケティング｜初回確認: 2026-11-26｜URL: https://revup.com/
+- RoyalBook｜理容師の予約・顧客・売上・レビュー管理｜EN: Manage barber bookings, clients, sales, and reviews｜タグ: 営業｜初回確認: 2026-12-09｜URL: https://www.royalbookapp.com/
+- Runway｜動画・画像の生成｜EN: Generate and edit videos and images with AI｜タグ: 動画, デザイン｜初回確認: 2026-11-15｜URL: https://runway.com/
+- Ryanair｜最安運賃・路線の検索と予約リンク｜EN: Search cheapest Ryanair fares and routes, with links to book｜タグ: 旅行｜初回確認: 2026-11-18｜URL: https://www.ryanair.com/
+- Ryze AI｜広告費・マーケティングの分析・管理｜EN: Analyze and manage ad spend and marketing performance｜タグ: マーケティング｜初回確認: 2026-11-26｜URL: https://www.get-ryze.ai/about
+- Salesforce｜CRMデータへの質問と操作（商談・活動の確認など）｜EN: Ask questions and take action across your Salesforce CRM data, such as deals and recent activity｜タグ: 営業｜初回確認: 2026-12-11｜URL: https://www.salesforce.com/
+- SalonRenter for Muse｜美容・理容向けサロン物件の検索と見学依頼｜EN: Search salon suites and booths for beauty and barber professionals and request tours｜タグ: 住まい｜初回確認: 2026-12-09｜URL: https://salonrenter.com/
+- SecondPage｜会話からWebページ・スライドを作成・共有｜EN: Create and share web pages and slide decks from your conversations｜タグ: 開発｜初回確認: 2026-11-26｜URL: https://secondpage.cc/
+- Seller Profit Doctor｜Etsy・Shopify・Amazonセラー向けの利益診断・管理｜EN: Profit diagnosis and management for Etsy, Shopify, and Amazon sellers｜タグ: お金｜初回確認: 2026-12-09｜URL: https://sellerprofitdoctor.com/
+- Sengi｜採用候補者リストの作成・スコアリング｜EN: Build and score candidate long lists for recruiting｜タグ: タスク管理｜初回確認: 2026-12-09｜URL: https://sengi.ai/
+- SentiSense｜米国株・ETFの株価・センチメント調査｜EN: Research US stocks and ETFs with prices and sentiment data (United States)｜タグ: 投資, 海外｜地域: 米国｜初回確認: 2026-11-26｜URL: https://sentisense.ai/
+- Sentworth｜X・Instagram・TikTok等への投稿予約・スレッド作成｜EN: Schedule posts and build threads for X, Instagram, TikTok, and more｜タグ: SNS｜初回確認: 2026-12-09｜URL: https://sentworth.com/
+- Sequenzy｜メールマーケティングのキャンペーン・配信管理｜EN: Manage email marketing campaigns, sequences, and subscribers｜タグ: マーケティング, メール｜初回確認: 2026-12-09｜URL: https://www.sequenzy.com/
+- ServicePros Hub｜業者のスケジュール・顧客・業務管理｜EN: Manage schedules, customers, and business activity for service pros｜タグ: タスク管理｜初回確認: 2026-12-09｜URL: https://serviceproshub.com/
+- Shelvio｜リセール出品の管理・eBay連携｜EN: Manage resale listings, with publishing to eBay｜タグ: ショッピング｜初回確認: 2026-11-26｜URL: https://shelvio.ai/
+- Shop Pay｜Shop Payでの支払い｜EN: Check out using a card stored in your Shop Pay wallet｜タグ: 決済｜初回確認: 2026-11-15｜URL: https://www.shopify.com/shop-pay
+- ShopBack｜キャッシュバック｜EN: Earn cashback and find offers when shopping through ShopBack｜タグ: ショッピング｜初回確認: 2026-11-15｜URL: https://www.shopback.co.jp/en
+- Shopee｜商品検索・出品確認・注文価格の見積もりができるEC（東南アジア）｜EN: Search products, view listings, and estimate order prices on the Southeast Asian marketplace (Southeast Asia)｜タグ: ショッピング, 海外｜地域: 東南アジア｜初回確認: 2026-12-12｜URL: https://shopee.com/
+- Shopify｜オンラインストアの運営｜EN: Set up and run an online store on Shopify｜タグ: ショッピング｜初回確認: 2026-11-15｜URL: https://www.shopify.com/
+- Shopping search｜Metaの商品カタログ検索｜EN: Search products across many merchants in Meta's catalog｜タグ: ショッピング｜初回確認: 2026-11-15
+- ShopsBuilder｜オンラインストアの開設・運営管理｜EN: Set up and manage an online store, products, and orders｜タグ: ショッピング｜初回確認: 2026-11-26｜URL: https://shopsbuilder.app/
+- Siftivo｜本・著者・シリーズの検索と読書管理｜EN: Search books, authors, and series, and manage your reading library｜タグ: 学習｜初回確認: 2026-11-18｜URL: https://siftivo.com/index
+- SiteShip: Business Websites｜事業用Webサイトの作成・更新｜EN: Create and update a website for your business｜タグ: 開発｜初回確認: 2026-12-09｜URL: https://siteship.ai/
+- Slack｜チームチャット｜EN: Search and read Slack messages, and send or schedule your own｜タグ: メッセージ｜初回確認: 2026-11-15｜URL: https://slack.com/features/team-chat
+- Snipd｜ポッドキャストのスニップ（抜粋）管理と再生｜EN: Manage podcast snips and control what plays next｜タグ: 音声｜初回確認: 2026-12-09｜URL: https://www.snipd.com/
+- soclever｜資料から構造化コースを作成・共有｜EN: Turn documents and other material into structured courses to share｜タグ: 学習｜初回確認: 2026-12-09｜URL: https://soclever.io/
+- SolMarrow｜SNS投稿の計画・予約・管理｜EN: Plan, schedule, and manage social media posts｜タグ: SNS｜初回確認: 2026-11-26｜URL: https://solmarrow.com/
+- Sorted Travel - Find Better Trips｜旅行先の提案・時期・天気・ビザ要件の調査｜EN: Discover travel destinations, best times to visit, weather, and visa requirements｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://sorted.travel/
+- SOS Invoice｜請求書・見積・入金・在庫・収支の管理｜EN: Manage invoices, estimates, payments, inventory, and business finances｜タグ: お金｜初回確認: 2026-12-09
+- Source Verified Tax by ai2fin｜出典付きの税務計算と税金・お金の管理（ai2fin）｜EN: Source-cited tax calculations and tax and money management by ai2fin｜タグ: お金｜初回確認: 2026-12-09｜URL: https://ai2fin.com/
+- Sparkl.gg｜トレカの市場価格・値動き・発売日｜EN: Look up trading card market prices, price moves, and release dates｜タグ: ショッピング｜初回確認: 2026-12-09｜URL: https://sparkl.gg/
+- SpeakApp｜会議録音の要約・アクション抽出・フォローアップ文案｜EN: Summarize meeting recordings, extract action items, and draft follow-ups｜タグ: 会議｜初回確認: 2026-12-09｜URL: https://www.speakapp.com/
+- Spill: Singapore Deals｜シンガポールのセール・お得情報｜EN: Discover sales and deals in Singapore (Southeast Asia)｜タグ: ショッピング, 海外｜地域: 東南アジア｜初回確認: 2026-12-09｜URL: https://spill.sg/
+- Spotify｜音楽・ポッドキャストの再生｜EN: Search and play music, audiobooks, and podcasts｜タグ: 音声｜初回確認: 2026-11-15｜URL: https://www.spotify.com/
+- Spreeflo｜マーケティング・CRMデータの分析・管理｜EN: Analyze and manage marketing and CRM data｜タグ: マーケティング｜初回確認: 2026-11-26｜URL: https://spreeflo.com/
+- Starbucks｜商品のおすすめ、ピックアップ注文、スターバックスカードへのチャージ（米国）｜EN: Get item recommendations, place pickup orders, and reload Starbucks Cards (United States)｜タグ: 食品, 海外｜地域: 米国｜初回確認: 2026-12-11｜URL: https://www.starbucks.com/
+- StayThere｜バケーションレンタルの直接予約・見積もり｜EN: Search direct-booking vacation rentals and get live price quotes｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://staythere.ai/
+- StayVisible｜コスタリカ・サマラのバケーションレンタル検索｜EN: Explore vacation rentals in Sámara, Costa Rica (Latin America)｜タグ: 旅行, 海外｜地域: 中南米｜初回確認: 2026-12-09｜URL: https://www.stayvisible.io/
+- StockLens｜企業のスコアと分析｜EN: Look up company scores and stock analyses｜タグ: 投資｜初回確認: 2026-12-09｜URL: https://stocklens.com/
+- Stripe｜事業者向け決済サービスの管理｜EN: Manage Stripe customers, products, payments, subscriptions, and payouts｜タグ: 決済｜初回確認: 2026-11-15｜URL: https://stripe.com/en-jp/payments
+- Studocu｜学習資料・過去問の検索｜EN: Find study documents and past exams, and generate practice quizzes｜タグ: 学習｜初回確認: 2026-11-22｜URL: https://www.studocu.com/
+- Subo the Survey Bot｜コミュニティ向けアンケートボット｜EN: Run surveys in your community with a survey bot｜タグ: データ管理｜初回確認: 2026-12-09｜URL: https://subo.gg/
+- Super AI｜ブラウザ自動化・Android操作などのAIエージェント連携｜EN: Connect AI agents for browser automation and Android device control｜タグ: 自動化｜初回確認: 2026-11-26｜URL: https://getsupers.com/
+- Superhuman Mail｜メールの整理・送信｜EN: Read, organize, draft, and send email in Superhuman｜タグ: メール｜初回確認: 2026-11-22｜URL: https://superhuman.com/apps/mail
+- Swarm by Foursquare｜Swarmのチェックイン管理｜EN: Work with your Swarm check-ins｜タグ: SNS｜初回確認: 2026-11-26｜URL: https://www.swarmapp.com/
+- Sweetgreen｜米国のサラダ店の注文｜EN: Order from Sweetgreen salad restaurants (United States)｜タグ: 食品, 海外｜地域: 米国｜初回確認: 2026-11-22｜URL: https://www.sweetgreen.com/menu/
+- Tabico｜旅行プラン・旅程の作成・管理｜EN: Build and manage trip itineraries, expenses, and packing lists｜タグ: 旅行｜初回確認: 2026-11-26｜URL: https://tabico.me/en/
+- TAI - Ecosistema Inteligente｜加盟店の活動確認とキャンペーン管理｜EN: Review merchant activity and manage campaigns｜タグ: マーケティング｜初回確認: 2026-12-09
+- Tailscale｜自宅・社内ネットワークへの接続｜EN: Connect to your home or office network over Tailscale｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://tailscale.com/
+- Taim｜個人メモ・スレッド・タスクの検索・管理｜EN: Search and manage your personal notes, threads, and tasks｜タグ: メモ, タスク管理｜初回確認: 2026-11-26｜URL: https://www.trytaim.com/
+- Tella｜画面録画の管理・編集・文字起こし｜EN: Manage, edit, and get transcripts of your screen recordings｜タグ: 動画, 会議｜初回確認: 2026-11-26｜URL: https://www.tella.com/features/online-video-recorder
+- Tern Australian Visa Info｜豪州ビザの処理期間・費用・政策更新｜EN: Check Australian visa processing times, fees, and policy updates (Australia)｜タグ: 旅行, 海外｜地域: 豪州｜初回確認: 2026-12-09｜URL: https://ternvisa.com/
+- Tessie｜Tesla車両の状態確認｜EN: Check your Tesla vehicle's status and battery｜タグ: 旅行｜初回確認: 2026-11-15｜URL: https://www.tessie.ca/
+- TestBunny｜ストアのA/Bテスト・改善レビュー｜EN: Run A/B tests and conversion reviews to improve your store｜タグ: マーケティング｜初回確認: 2026-11-26｜URL: https://www.testbunny.ai/
+- TesterSwap｜アプリテストの管理と獲得クレジット｜EN: Manage app testing and the credits you earn｜タグ: 開発｜初回確認: 2026-12-09｜URL: https://testerswap.com/
+- TextForge｜Tシャツデザインの作成と管理｜EN: Create and manage T-shirt designs in your library｜タグ: デザイン｜初回確認: 2026-12-09｜URL: https://text.pressforge.ai/
+- The Meal Plan Vault｜レシピ・献立・パントリー・買い物リストの連動管理｜EN: Manage recipes, meal plans, pantry stock, and grocery lists together｜タグ: 食品｜初回確認: 2026-12-09｜URL: https://www.mealplanvault.com/
+- The Prompting Company｜AI検索での自社製品の言及・評価分析｜EN: Analyze how AI search engines mention and rate your product｜タグ: 調査｜初回確認: 2026-11-26｜URL: https://promptingco.com/
+- TheTravelClub.ai｜ホテル・ヴィラの会員価格と一般価格の比較｜EN: Compare member and public rates for hotels and villas｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://thetravelclub.ai/
+- Threads｜投稿・フィード｜EN: Read Threads posts and feeds, and publish your own posts｜タグ: SNS｜初回確認: 2026-11-15｜URL: https://www.threads.com/
+- Threads Messages｜ThreadsのDM・メッセージリクエストの操作｜EN: Read and manage your Threads direct messages and message requests｜タグ: メッセージ, SNS｜初回確認: 2026-11-15｜URL: https://www.threads.com/
+- Ticketmaster｜イベントチケットの検索｜EN: Search events and compare tickets, seats, and prices on Ticketmaster｜タグ: イベント｜初回確認: 2026-11-15｜URL: https://www.ticketmaster.com/ticketdeals
+- Timeline: Trips & Places｜iPhoneの位置履歴から行動を振り返り・整理｜EN: Review and organize your movements from iPhone location history｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://timeline.place/
+- TIX – theatre and live event ticket deals｜演劇・ライブのチケット割引情報（豪州）｜EN: Find discounted theatre and live event tickets (Australia)｜タグ: イベント, 海外｜地域: 豪州｜初回確認: 2026-12-09｜URL: https://tix.com.au/
+- Todoist｜タスク管理｜EN: Manage your Todoist tasks, projects, and reminders｜タグ: タスク管理｜初回確認: 2026-11-15｜URL: https://www.todoist.com/
+- Total Parks｜ホリデーパークの空き・料金検索（豪州）｜EN: Search holiday parks with live availability and prices (Australia)｜タグ: 旅行, 海外｜地域: 豪州｜初回確認: 2026-12-09｜URL: https://totalparks.com.au/
+- TPC Benchmarks｜開発者向けAPIのエージェント統合ベンチマーク｜EN: Look up agent-integration benchmarks for developer APIs and tools｜タグ: 開発｜初回確認: 2026-12-09｜URL: https://promptingcompany.com/benchmarks
+- TrainingDojo｜トレーニング計画・履歴・ウェルネス管理｜EN: Plan training and track your history, activities, and wellness｜タグ: 健康｜初回確認: 2026-11-26｜URL: https://trainingdojo.app/
+- Trust & Will｜遺産計画の確認｜EN: Check the status of your estate plan｜タグ: お金｜初回確認: 2026-11-22｜URL: https://trustandwill.com/
+- Trvlrr｜旅行の計画と整理｜EN: Plan and organize your trips｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://trvlrr.app/
+- Turkish Airlines｜ターキッシュ エアラインズの便検索・運行状況・予約確認｜EN: Search Turkish Airlines flights, check flight status, and look up bookings｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://www.turkishairlines.com/
+- Typeform｜フォーム・アンケートの作成｜EN: Build forms and surveys and analyze their responses｜タグ: データ管理｜初回確認: 2026-11-22｜URL: https://www.typeform.com/platform-overview
+- Uber (Courier)｜Uberを利用した荷物の配送｜EN: Book and track parcel deliveries through Uber Courier｜タグ: 配送｜初回確認: 2026-11-15｜URL: https://www.uber.com/us/en/item-delivery/
+- UCP｜Metaの商品カタログ経由での購入｜EN: Find and buy products from Meta's catalog with direct checkout｜タグ: ショッピング｜初回確認: 2026-11-15
+- Vercel｜Webサイトの公開・運用｜EN: Deploy and manage websites and web apps on Vercel｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://vercel.com/
+- vidIQ｜YouTubeの分析・調査｜EN: Research YouTube channels, videos, and keywords, and read your analytics｜タグ: 動画, 調査｜初回確認: 2026-11-15｜URL: https://vidiq.com/
+- VODER｜Xero・QuickBooks等の会計データを平易な言葉で質問｜EN: Ask plain-language questions about accounting data from Xero, QuickBooks, and similar tools｜タグ: お金｜初回確認: 2026-12-09｜URL: https://voder.ai/
+- Vritto｜タスク・メモ・買い物リストなどの記録管理｜EN: Manage tasks, notes, shopping lists, and other personal records｜タグ: メモ, タスク管理｜初回確認: 2026-11-18｜URL: https://vritto.app/
+- Vurbalize｜Webチャットの成果・リード分析｜EN: Analyze website chat performance and the leads it generates｜タグ: 調査｜初回確認: 2026-11-26｜URL: https://vurbalize.ai/
+- Walmart｜米国の通販・カート・注文｜EN: Shop Walmart's catalog, build a cart, and place orders (United States)｜タグ: ショッピング, 海外｜地域: 米国｜初回確認: 2026-11-22｜URL: https://www.walmart.com/
+- Wander｜Wanderの宿泊施設の検索と料金比較｜EN: Search Wander stays and compare availability and prices｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://www.wander.com/
+- Warp｜貨物・運送料金の比較・発送・追跡｜EN: Compare freight rates, book shipments, and track deliveries｜タグ: 配送｜初回確認: 2026-11-18｜URL: https://www.wearewarp.com/freight-quote
+- Wavelength｜メモ・文字起こしから業務フロー図を作成｜EN: Turn notes and transcripts into process diagrams｜タグ: メモ, 自動化｜初回確認: 2026-11-18｜URL: https://wavelengthflow.com/
+- WebCAD｜言葉で説明して3Dモデルを設計・STEP出力｜EN: Design 3D models from plain-language descriptions and export STEP files｜タグ: デザイン｜初回確認: 2026-12-09｜URL: https://www.webcad.ca/
+- WEM Price Compare｜商品検索と小売店の価格比較｜EN: Search products and compare prices across retailers｜タグ: ショッピング｜初回確認: 2026-12-09｜URL: https://wem3.ai/
+- Wendy｜株式・指数のテクニカル・オプション分析｜EN: Technical and options analysis for stocks and market indexes｜タグ: 投資｜初回確認: 2026-11-26｜URL: https://wendy.trade/
+- Wigoo｜世界の旅行用eSIMプランの比較｜EN: Compare travel eSIM plans for destinations worldwide｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://getwigoo.com/
+- within｜独立系ブティックの在庫・価格・配送料の確認｜EN: Check stock, prices, and delivery costs from independent boutiques｜タグ: ショッピング｜初回確認: 2026-12-09｜URL: https://shopwithin.co/
+- Withings｜体重・血圧・睡眠の記録｜EN: Read your weight, blood pressure, and sleep records｜タグ: 健康｜初回確認: 2026-11-15｜URL: https://www.withings.com/en-us
+- Wix｜Webサイトの管理・公開｜EN: Manage and publish your Wix websites｜タグ: 開発｜初回確認: 2026-11-22｜URL: https://www.wix.com/wix-platform/new-hero-new-hp
+- Wondering｜会話から学んだことを定着させるレッスン・コース作成｜EN: Turn conversations into lessons and courses that help learning stick｜タグ: 学習｜初回確認: 2026-12-09｜URL: https://wondering.app/
+- WoopSocial｜複数SNSへの投稿作成・予約・分析｜EN: Create, schedule, and analyze posts across multiple social accounts｜タグ: SNS｜初回確認: 2026-12-09｜URL: https://woopsocial.com/
+- Workouter｜ワークアウト作成とApple Watchへの配信｜EN: Build workouts and send them to your Apple Watch｜タグ: 健康｜初回確認: 2026-11-26｜URL: https://workouter.co/
+- Xero｜財務レポート・請求書・銀行取引の確認｜EN: Read financial reports, invoices, and bank transactions in Xero｜タグ: お金｜初回確認: 2026-12-05｜URL: https://www.xero.com/
+- Xevol｜企業・連絡先・商談の検索と管理｜EN: Search and manage companies, contacts, and deals｜タグ: 営業｜初回確認: 2026-12-09｜URL: https://xevol.com/
+- Zapier｜アプリ間の自動連携｜EN: Automate work across your connected apps with Zapier｜タグ: 自動化｜初回確認: 2026-11-15｜URL: https://zapier.com/
+- Zendesk｜サポートチケットの検索・作成・返信、ヘルプセンター記事の編集｜EN: Search, create, and reply to support tickets; edit help center articles｜タグ: メッセージ｜初回確認: 2026-12-04｜URL: https://www.zendesk.com/
+- Zmanim by Kavaná｜ユダヤ暦・ハラハー時刻（登録不要）｜EN: Look up Jewish calendar dates and halachic times, no account needed｜タグ: 予定｜初回確認: 2026-12-09｜URL: https://kavana.jonyy.com/
+- Zocdoc｜医師の検索・予約、保険適用・控除額の確認（米国）｜EN: Find doctors, book appointments, and check insurance coverage and deductibles (United States)｜タグ: 健康, 海外｜地域: 米国｜初回確認: 2026-11-18｜URL: https://www.zocdoc.com/
+- Zoom｜会議の予定・録画・要約｜EN: Schedule Zoom meetings and read recordings and summaries｜タグ: 会議｜初回確認: 2026-11-15｜URL: https://www.zoom.com/en/products/virtual-meetings/
+- マネーフォワード ME｜家計・資産の確認｜EN: Check your household finances and assets in Money Forward ME (Japan)｜タグ: お金｜地域: 日本｜初回確認: 2026-11-15｜URL: https://moneyforward.com/me
+- 覓安居 Meang｜台湾の介護施設の公開情報検索とメモ管理｜EN: Search public information on long-term care facilities in Taiwan and keep personal notes (Taiwan)｜タグ: 健康, 海外｜地域: 台湾｜初回確認: 2026-12-09｜URL: https://meang.tw/
