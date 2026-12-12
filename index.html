@@ -227,7 +227,7 @@ var STR = {
     recentNote: "最終確認日を基準とした観測記録です。公式の提供開始日とは異なります。",
     recentAria: "直近7日の新規確認",
     count: function (total, shown, sel, ex) { return "全" + total + "件中 " + shown + "件" + (sel.length ? "（タグ：" + sel.map(tagLabel).join("・") + "）" : "") + (ex ? "（海外市場向けを除く）" : ""); },
-    badge: "新規確認", seen: "初回確認：",
+    badge: "NEW", seen: "初回確認：",
     loading: "読み込み中…", loadFail: "読み込みに失敗しました", toTop: "先頭へ戻る"
   },
   en: {
@@ -255,7 +255,7 @@ var STR = {
     recentNote: "Based on the last-checked date. This is an observation log, not official launch dates.",
     recentAria: "Newly confirmed in the last 7 days",
     count: function (total, shown, sel, ex) { return "Showing " + shown + " of " + total + (sel.length ? " (tags: " + sel.map(tagLabel).join(", ") + ")" : "") + (ex ? " (excluding overseas-market)" : ""); },
-    badge: "New", seen: "First seen: ",
+    badge: "NEW", seen: "First seen: ",
     loading: "Loading\u2026", loadFail: "Failed to load", toTop: "Back to top"
   }
 };
