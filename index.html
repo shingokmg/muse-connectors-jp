@@ -6,6 +6,9 @@
 <title>Meta Muse コネクタ一覧・外部サービス連携（非公式・観測記録）</title>
 <meta name="description" content="Meta「Muse」のコネクタ343件をアルファベット順に一覧化した非公式の観測記録（最終確認日：2026-12-12）。タグによるAND絞り込みや検索、英語版・JSON・RSSに対応し、日次更新しています。">
 <link rel="canonical" href="https://shingokmg.github.io/muse-connectors-jp/">
+<link rel="alternate" hreflang="ja" href="https://shingokmg.github.io/muse-connectors-jp/">
+<link rel="alternate" hreflang="en" href="https://shingokmg.github.io/muse-connectors-jp/en/">
+<link rel="alternate" hreflang="x-default" href="https://shingokmg.github.io/muse-connectors-jp/">
 <link rel="alternate" type="application/rss+xml" title="Muse コネクタ一覧 更新履歴" href="feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://shingokmg.github.io/muse-connectors-jp/">
@@ -460,9 +463,12 @@ function init() {
     lang = initState.lang || queryLang || ((navigator.language || "").toLowerCase().indexOf("en") === 0 ? "en" : "ja");
     applyLang();
     document.getElementById("lang-toggle").addEventListener("click", function () {
-      lang = lang === "en" ? "ja" : "en";
-      applyLang();
-      render();
+      var isEnPage = /\/en\/(index\.html)?$/.test(location.pathname);
+      var hash = location.hash.replace(/([#&])lang=(en|ja)(&|$)/, function (m, p1, p2, p3) { return p3 === "&" ? p1 : ""; });
+      if (hash === "#") hash = "";
+      if (isEnPage) location.href = "../?lang=ja" + hash;
+      else if (lang === "en") location.href = "?lang=ja" + hash;
+      else location.href = "en/" + hash;
     });
     var knownTags = {};
     items.forEach(function (it) { it.tags.forEach(function (t) { knownTags[t] = true; }); });

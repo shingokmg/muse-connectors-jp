@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meta Muse Connectors List (Unofficial Observation Log)</title>
+<meta name="description" content="An unofficial, daily-updated catalog of 343 connectors shown in Meta's Muse app, recorded from a single user account in Japan (last checked: 2026-12-12). Search, tag filters, JSON data and RSS available.">
+<link rel="canonical" href="https://shingokmg.github.io/muse-connectors-jp/en/">
+<link rel="alternate" hreflang="ja" href="https://shingokmg.github.io/muse-connectors-jp/">
+<link rel="alternate" hreflang="en" href="https://shingokmg.github.io/muse-connectors-jp/en/">
+<link rel="alternate" hreflang="x-default" href="https://shingokmg.github.io/muse-connectors-jp/">
+<link rel="alternate" type="application/rss+xml" title="Muse コネクタ一覧 更新履歴" href="../feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shingokmg.github.io/muse-connectors-jp/en/">
+<meta property="og:site_name" content="Muse Connectors List (Unofficial)">
+<meta property="og:title" content="Muse Connectors List (Unofficial Observation Log)">
+<meta property="og:description" content="An unofficial, daily-updated catalog of 343 connectors shown in Meta's Muse app, recorded from a single user account in Japan (last checked: 2026-12-12). Search, tag filters, JSON data and RSS available.">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://shingokmg.github.io/muse-connectors-jp/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Connectors List (Unofficial Observation Log) — searchable catalog, updated daily">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@shingokmg">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23102038'/%3E%3Ctext x='32' y='44' font-size='34' font-family='sans-serif' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fff; --fg: #222; --desc: #333; --muted: #555; --muted2: #666;
+    --border: #e5e5e5; --border-strong: #bbb; --chip-border: #888;
+    --link: #06c; --hover: #eee;
+    --badge-bg: #eef4ff; --badge-fg: #1a3a6b; --badge-border: #c4d7f5;
+    --error: #a00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121417; --fg: #e8eaed; --desc: #d5d8db; --muted: #b0b5ba; --muted2: #9aa0a6;
+      --border: #2c2f33; --border-strong: #4a4e52; --chip-border: #5a5e62;
+      --link: #8ab4f8; --hover: #1e2124;
+      --badge-bg: #1c2b45; --badge-fg: #bcd3f7; --badge-border: #33507e;
+      --error: #ff8080;
+    }
+  }
+  body { font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", sans-serif; max-width: 860px; margin: 0 auto; padding: 24px 16px 64px; line-height: 1.6; color: var(--fg); background: var(--bg); }
+  h1 { font-size: 1.4em; margin-bottom: 4px; }
+  .head-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .star-btn { flex: none; margin-top: 8px; border: 1px solid var(--border-strong); border-radius: 8px; padding: 6px 12px; color: var(--fg); text-decoration: none; font-size: 0.9em; font-weight: bold; background: var(--bg); white-space: nowrap; }
+  .star-btn:hover { background: var(--hover); }
+  .head-btns { flex: none; display: flex; gap: 8px; align-items: flex-start; }
+  #lang-toggle { margin-top: 8px; border: 1px solid var(--border-strong); border-radius: 8px; padding: 6px 12px; color: var(--fg); font-size: 0.9em; font-weight: bold; background: var(--bg); cursor: pointer; font-family: inherit; }
+  #lang-toggle:hover { background: var(--hover); }
+  .fresh { display: inline-block; background: var(--badge-bg); color: var(--badge-fg); border: 1px solid var(--badge-border); border-radius: 999px; padding: 2px 12px; font-size: 0.9em; margin: 4px 0 8px; }
+  .note { font-size: 0.9em; color: var(--muted); }
+  .note ul { margin: 4px 0 0; padding-left: 1.2em; }
+  details.note summary { cursor: pointer; color: var(--link); }
+  #list .name a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
+  #list .name a:hover { text-decoration: underline; }
+  .toolbar { position: sticky; top: 0; background: var(--bg); padding: 10px 0 6px; z-index: 10; }
+  #search { width: 100%; box-sizing: border-box; font-size: 1em; padding: 10px 12px; margin: 0 0 4px; border: 1px solid var(--border-strong); border-radius: 8px; background: var(--bg); color: var(--fg); }
+  #controls { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-size: 0.9em; margin-top: 4px; }
+  #controls select { font-size: 1em; padding: 6px 8px; }
+  .hint { font-size: 0.76em; color: var(--muted2); margin: 2px 0 0; }
+  .exlabel { cursor: pointer; }
+  .new-badge { display: inline-block; background: #c0392b; color: #fff; border-radius: 4px; padding: 0 6px; margin-left: 6px; font-size: 0.75em; font-weight: bold; vertical-align: 2px; }
+  #tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+  .tag { border: 1px solid var(--chip-border); background: var(--bg); color: var(--fg); border-radius: 999px; padding: 3px 10px; font-size: 0.9em; cursor: pointer; }
+  .tag:hover { background: var(--hover); }
+  .tag.on { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+  .tag .n { opacity: 0.7; font-size: 0.85em; }
+  .tag.zero { opacity: 0.45; }
+  .tag.folded { display: none; }
+  #tags-toggle { background: none; border: none; color: var(--link); cursor: pointer; font-size: 0.9em; padding: 4px 0; margin-bottom: 4px; }
+  #tags-toggle:hover { text-decoration: underline; }
+  #status { display: flex; justify-content: space-between; align-items: baseline; margin: 12px 0 4px; }
+  #count { font-weight: bold; }
+  #reset, #copy-url { background: none; border: none; color: var(--link); cursor: pointer; font-size: 0.9em; padding: 4px 0; }
+  .status-btns { display: inline-flex; gap: 14px; }
+  #to-top { position: fixed; right: 16px; bottom: 16px; z-index: 20; border: 1px solid var(--border-strong); background: var(--bg); color: var(--link); border-radius: 999px; width: 44px; height: 44px; font-size: 1.1em; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.18); }
+  #reset:hover { text-decoration: underline; }
+  #list { list-style: none; padding: 0; margin: 0; }
+  #list li { border-bottom: 1px solid var(--border); padding: 10px 0; content-visibility: auto; contain-intrinsic-size: auto 96px; }
+  #list .name { font-weight: bold; }
+  #list .desc { color: var(--desc); }
+  #list .meta { font-size: 0.85em; color: var(--muted2); margin-top: 2px; }
+  #list .mini { display: inline-block; border: 1px solid var(--border-strong); background: var(--bg); border-radius: 999px; padding: 3px 10px; margin-right: 4px; font-size: 0.85em; color: var(--muted); cursor: pointer; font-family: inherit; min-height: 24px; }
+  #list .mini.on { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+  #chart { margin: 6px 0 2px; min-height: 168px; }
+  #chart svg { width: 100%; height: auto; display: block; }
+  #chart .cap { font-size: 0.8em; color: var(--muted2); margin-top: 2px; }
+  #recent { border: 1px solid var(--badge-border); background: var(--badge-bg); border-radius: 8px; padding: 10px 14px; margin: 10px 0 12px; font-size: 0.95em; }
+  #recent .r-title { font-weight: bold; color: var(--badge-fg); }
+  #recent a { color: var(--link); }
+  #recent .r-note { font-size: 0.85em; color: var(--muted2); }
+  #list .mini:hover { background: var(--hover); }
+  #empty { color: var(--muted2); padding: 24px 0; }
+  #error { color: var(--error); }
+  footer { margin-top: 32px; font-size: 0.85em; color: var(--muted2); }
+  footer a, .note a { color: var(--link); }
+  :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+@media (max-width: 640px) {
+    body { margin: 12px; }
+    h1 { font-size: 1.35em; margin: 4px 0 6px; }
+    .note p { margin: 6px 0; }
+    .fresh { margin: 6px 0 10px; }
+    #controls { margin: 8px 0 2px; gap: 10px; }
+    .hint { margin: 0 0 2px; }
+    #tags { margin-top: 6px; }
+    .tag { padding: 3px 9px; margin: 0 4px 6px 0; }
+    #recent { padding: 8px 10px; margin: 10px 0 2px; font-size: 0.9em; }
+    #chart { min-height: 108px; }
+    #list li { padding: 8px 0; }
+  }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"Muse Connectors List (Unofficial Observation Log)","description":"An unofficial observation log of connectors shown in Meta's Muse app, recorded daily from a single user account in Japan.","url":"https://shingokmg.github.io/muse-connectors-jp/en/","dateModified":"2026-12-12","license":"https://creativecommons.org/publicdomain/zero/1.0/","creator":{"@type":"Person","name":"Shingo Kumagai","url":"https://github.com/shingokmg"},"distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://shingokmg.github.io/muse-connectors-jp/connectors.json"}}
+</script>
+</head>
+<body>
+<header>
+<div class="head-row">
+<h1 id="h1">Muse Connectors List (Unofficial Observation Log)</h1>
+<div class="head-btns">
+<button id="lang-toggle" type="button" aria-label="日本語に切り替え">日本語</button>
+<a class="star-btn" href="https://github.com/shingokmg/muse-connectors-jp" target="_blank" rel="noopener noreferrer">★ Star on GitHub</a>
+</div>
+</div>
+<p class="fresh"><span id="fresh-label">Listed:</span> <span id="total-badge">343</span> <span id="fresh-unit">connectors / Last checked:</span><span id="checked-badge">2026-12-12</span><span id="fresh-sep"> / </span><a id="fresh-history" href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md#更新履歴">View update history</a></p>
+<div id="chart" role="img" aria-label="Chart of listed connectors over time"></div>
+<section id="recent" hidden aria-label="Newly confirmed in the last 7 days"></section>
+<div class="note">
+  <p id="note-p">An <strong>unofficial observation log</strong> of connectors shown in Meta's AI agent Muse, recorded daily from one user's account in Japan. Listing means the connector was seen in the catalog; it does not guarantee that it connects, works, or is available in Japan. Star or Watch the GitHub repo to follow daily updates.</p>
+  <details class="note">
+    <summary id="note-summary">About this list (please read)</summary>
+    <ul id="note-ul">
+      <li>No categories: everything is alphabetical, organized with tags. Selecting multiple tags narrows the list (AND)</li>
+      <li>Not affiliated with Meta or with any of the listed services</li>
+      <li>What you see may differ by account, region, and app version</li>
+      <li>Descriptions are short summaries written by the maintainer, not copies of official descriptions</li>
+      <li>Connectors judged to be test-only are not listed</li>
+    </ul>
+  </details>
+</div>
+</header>
+<main>
+<div class="toolbar">
+<input id="search" type="search" placeholder="Search by service or use case (e.g. Notion, booking, calendar, translation)" aria-label="Search">
+<div id="status"><span id="count" aria-live="polite">Showing 343 of 343</span><span class="status-btns"><button id="copy-url" type="button">Copy link to this view</button><button id="reset" type="button">Reset</button></span></div>
+</div>
+<div id="controls">
+  <label><span id="sort-label">Sort</span> <select id="sort" aria-label="Sort"><option id="opt-alpha" value="alpha">Alphabetical</option><option id="opt-new" value="new">Newest first</option></select></label>
+  <label class="exlabel"><input type="checkbox" id="exclude-overseas"> <span id="ex-label">Exclude overseas-market services</span></label>
+</div>
+<p class="hint" id="hint">\u201cOverseas-market\u201d reflects the target market. It does not indicate whether a service can be used from Japan.</p>
+<div id="tags" aria-label="Tags"></div>
+<button id="tags-toggle" type="button" aria-expanded="false" aria-controls="tags" hidden>Show all tags</button>
+<ul id="list"></ul>
+<p id="empty" role="status" aria-live="polite" hidden>No connectors match. Try fewer tags or a different search.</p>
+<p id="error" hidden>Could not load the data. Please reload the page. If it persists, use the <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md">GitHub version</a>.</p>
+</main>
+<footer>
+  <p id="footer-p">A personal observation log, with no affiliation or sponsorship from Meta or the listed services. Service names and trademarks belong to their respective owners. For corrections or listing concerns, contact via <a href="https://github.com/shingokmg/muse-connectors-jp/issues">GitHub Issues</a>.</p>
+  <span id="footer-meta-pre">Last checked:</span><span id="checked">2026-12-12</span><span id="footer-meta-mid"> / Listed:</span><span id="total">343</span><span id="footer-meta-unit">connectors</span><br>
+  <span id="footer-data">Data is updated daily in <a href="../connectors.json">connectors.json</a> and reflected here automatically.</span><br>
+  <span id="footer-links">Human-readable list: <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md">README</a>; by tag: <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/TAGS.md">TAGS.md</a>; for AI agents: <a href="../llms.txt">llms.txt</a>. Source and history: <a href="https://github.com/shingokmg/muse-connectors-jp">GitHub repository</a>. Subscribe to updates via <a href="../feed.xml">RSS</a>. Analytics by Cloudflare Web Analytics (no cookies).</span>
+</footer>
+<button id="to-top" type="button" aria-label="Back to top" hidden>↑</button>
+<noscript><p>This list is rendered with JavaScript. If JavaScript is disabled, see the <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md">README (full list)</a> and the <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/TAGS.md">list by tag</a>.</p></noscript>
+<script>
+"use strict";
+// 絞り込みの中心ロジック（純粋関数。タグはAND、検索は名前・説明の部分一致、海外除外オプションつき）
+function filterItems(items, selectedTags, query, excludeOverseas) {
+  var q = (query || "").trim().toLowerCase();
+  return items.filter(function (it) {
+    if (excludeOverseas && it.tags.indexOf("海外") !== -1) return false;
+    if (selectedTags.length && !selectedTags.every(function (t) { return it.tags.indexOf(t) !== -1; })) return false;
+    if (q && (it.name + " " + it.description_ja + " " + (it.description_en || "")).toLowerCase().indexOf(q) === -1) return false;
+    return true;
+  });
+}
+// 新着判定（純粋関数。最終確認日から7日以内に初回確認されたものを新着とする）
+function isNew(it, lastChecked) {
+  if (!it.first_seen || !lastChecked) return false;
+  var diff = (new Date(lastChecked) - new Date(it.first_seen)) / 86400000;
+  return diff >= 0 && diff < 7;
+}
+function tagCounts(items) {
+  var counts = {};
+  items.forEach(function (it) { it.tags.forEach(function (t) { counts[t] = (counts[t] || 0) + 1; }); });
+  return Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a] || a.localeCompare(b, "ja"); })
+    .map(function (t) { return { tag: t, count: counts[t] }; });
+}
+
+var items = [];
+var selected = new Set();
+var sortMode = "alpha";
+var excludeOverseas = false;
+var tagsExpanded = false;
+var TAG_FOLD_LIMIT = 12;
+var lastChecked = "";
+var listEl, tagsEl, countEl, searchEl, emptyEl, errorEl, sortEl, exEl;
+var lang = "ja";
+var historyData = null;
+var TAG_EN = { "ショッピング": "Shopping", "海外": "Overseas", "SNS": "Social", "開発": "Development", "旅行": "Travel", "健康": "Health", "マーケティング": "Marketing", "食品": "Food", "タスク管理": "Task management", "お金": "Money", "メール": "Email", "動画": "Video", "デザイン": "Design", "調査": "Research", "自動化": "Automation", "学習": "Learning", "データ管理": "Data", "メモ": "Notes", "住まい": "Home", "配送": "Delivery", "音声": "Audio", "営業": "Sales", "会議": "Meetings", "投資": "Investing", "メッセージ": "Messaging", "文書": "Documents", "決済": "Payments", "ファイル": "Files", "予定": "Calendar", "イベント": "Events" };
+function tagLabel(t) { return lang === "en" ? (TAG_EN[t] || t) : t; }
+function descOf(it) { return lang === "en" && it.description_en ? it.description_en : it.description_ja; }
+var STR = {
+  ja: {
+    title: "Meta Muse コネクタ一覧・外部サービス連携（非公式・観測記録）",
+    h1: "Muse コネクタ一覧（非公式・観測記録）",
+    freshLabel: "掲載", freshUnit: "件／最終確認日：", freshSep: "／", freshHistory: "更新履歴を見る",
+    noteP: 'MetaのAIエージェント「Muse」に表示されたコネクタを、日本の1ユーザーの環境で<strong>毎日記録した非公式の観測記録</strong>です。掲載はカタログへの表示を確認したものであり、接続・動作・日本での利用可否を保証するものではありません。日次更新を追う場合は GitHub の Star / Watch をどうぞ。',
+    noteSummary: "この一覧について（注意事項）",
+    noteUl: "<li>カテゴリは設けず、全件をアルファベット順に並べ、タグで整理しています。タグは複数選ぶと絞り込み（AND）になります</li><li>Meta公式のものではなく、掲載している各サービスとも無関係です</li><li>表示内容はアカウント・地域・アプリのバージョンによって異なる場合があります</li><li>説明は公式の説明文の転載ではなく、内容を要約した短い説明です</li><li>テスト専用と判断したコネクタは掲載していません</li>",
+    searchPh: "サービス名・用途で検索（例：Notion、予約、カレンダー、翻訳）", searchLabel: "検索",
+    copy: "この条件のURLをコピー", copied: "コピーしました", reset: "リセット",
+    sortLabel: "並び順", optAlpha: "アルファベット順", optNew: "新着順",
+    exLabel: "海外市場向けを除く",
+    hint: "「海外市場向け」は対象市場に基づく分類です。日本からの利用可否を示すものではありません。",
+    tagsShow: "すべてのタグを表示", tagsHide: "タグを折りたたむ",
+    empty: "条件に合うコネクタがありません。タグを減らすか、検索語を変えてみてください。",
+    error: 'データを読み込めませんでした。ページを再読み込みしてください。解消しない場合は <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md">GitHub版の一覧</a> をご利用ください。',
+    footerP: '個人による観測記録であり、Metaおよび掲載サービスとの提携・協賛関係はありません。各サービスの名称・商標は各権利者に帰属します。掲載内容の訂正や掲載に関するご相談は <a href="https://github.com/shingokmg/muse-connectors-jp/issues">GitHub Issues</a> からご連絡ください。',
+    footerMetaPre: "最終確認日：", footerMetaMid: "／掲載件数：", footerMetaUnit: "件",
+    footerData: 'データは <a href="../connectors.json">connectors.json</a> を正本として日次更新され、この画面にも自動で反映されます。',
+    footerLinks: '人が読む一覧は <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md">README</a>、タグ別一覧は <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/TAGS.md">TAGS.md</a>、AI向けは <a href="../llms.txt">llms.txt</a> にあります。ソースと更新履歴は <a href="https://github.com/shingokmg/muse-connectors-jp">GitHubリポジトリ</a> にあります。更新は <a href="../feed.xml">RSS</a> でも購読できます。アクセス解析にCloudflare Web Analytics（Cookie不使用）を使っています。',
+    chartCap: '掲載件数の推移（初回確認日ベース）。点にカーソルを合わせると日付と件数が表示されます。更新は <a href="../feed.xml">RSS</a> でも購読できます。',
+    chartUnit: "件", chartAria: "掲載件数の推移グラフ",
+    recentTitle: function (n) { return "直近7日の新規確認（" + n + "件）"; },
+    recentNote: "最終確認日を基準とした観測記録です。公式の提供開始日とは異なります。",
+    recentAria: "直近7日の新規確認",
+    count: function (total, shown, sel, ex) { return "全" + total + "件中 " + shown + "件" + (sel.length ? "（タグ：" + sel.map(tagLabel).join("・") + "）" : "") + (ex ? "（海外市場向けを除く）" : ""); },
+    badge: "NEW", seen: "初回確認：",
+    loading: "読み込み中…", loadFail: "読み込みに失敗しました", toTop: "先頭へ戻る"
+  },
+  en: {
+    title: "Meta Muse Connectors List (Unofficial Observation Log)",
+    h1: "Muse Connectors List (Unofficial Observation Log)",
+    freshLabel: "Listed:", freshUnit: "connectors / Last checked:", freshSep: " / ", freshHistory: "View update history",
+    noteP: 'An <strong>unofficial observation log</strong> of connectors shown in Meta\'s AI agent Muse, recorded daily from one user\'s account in Japan. Listing means the connector was seen in the catalog; it does not guarantee that it connects, works, or is available in Japan. Star or Watch the GitHub repo to follow daily updates.',
+    noteSummary: "About this list (please read)",
+    noteUl: "<li>No categories: everything is alphabetical, organized with tags. Selecting multiple tags narrows the list (AND)</li><li>Not affiliated with Meta or with any of the listed services</li><li>What you see may differ by account, region, and app version</li><li>Descriptions are short summaries written by the maintainer, not copies of official descriptions</li><li>Connectors judged to be test-only are not listed</li>",
+    searchPh: "Search by service or use case (e.g. Notion, booking, calendar, translation)", searchLabel: "Search",
+    copy: "Copy link to this view", copied: "Copied", reset: "Reset",
+    sortLabel: "Sort", optAlpha: "Alphabetical", optNew: "Newest first",
+    exLabel: "Exclude overseas-market services",
+    hint: "\u201cOverseas-market\u201d reflects the target market. It does not indicate whether a service can be used from Japan.",
+    tagsShow: "Show all tags", tagsHide: "Collapse tags",
+    empty: "No connectors match. Try fewer tags or a different search.",
+    error: 'Could not load the data. Please reload the page. If it persists, use the <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md">GitHub version</a>.',
+    footerP: 'A personal observation log, with no affiliation or sponsorship from Meta or the listed services. Service names and trademarks belong to their respective owners. For corrections or listing concerns, contact via <a href="https://github.com/shingokmg/muse-connectors-jp/issues">GitHub Issues</a>.',
+    footerMetaPre: "Last checked:", footerMetaMid: " / Listed:", footerMetaUnit: "connectors",
+    footerData: 'Data is updated daily in <a href="../connectors.json">connectors.json</a> and reflected here automatically.',
+    footerLinks: 'Human-readable list: <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/README.md">README</a>; by tag: <a href="https://github.com/shingokmg/muse-connectors-jp/blob/main/TAGS.md">TAGS.md</a>; for AI agents: <a href="../llms.txt">llms.txt</a>. Source and history: <a href="https://github.com/shingokmg/muse-connectors-jp">GitHub repository</a>. Subscribe to updates via <a href="../feed.xml">RSS</a>. Analytics by Cloudflare Web Analytics (no cookies).',
+    chartCap: 'Listed connectors over time (by first-confirmed date). Hover a point for the date and count. Subscribe via <a href="../feed.xml">RSS</a>.',
+    chartUnit: "", chartAria: "Chart of listed connectors over time",
+    recentTitle: function (n) { return "Newly confirmed in the last 7 days (" + n + ")"; },
+    recentNote: "Based on the last-checked date. This is an observation log, not official launch dates.",
+    recentAria: "Newly confirmed in the last 7 days",
+    count: function (total, shown, sel, ex) { return "Showing " + shown + " of " + total + (sel.length ? " (tags: " + sel.map(tagLabel).join(", ") + ")" : "") + (ex ? " (excluding overseas-market)" : ""); },
+    badge: "NEW", seen: "First seen: ",
+    loading: "Loading\u2026", loadFail: "Failed to load", toTop: "Back to top"
+  }
+};
+function applyLang() {
+  var t = STR[lang];
+  document.documentElement.lang = lang;
+  document.title = t.title;
+  var set = function (id, v) { var el = document.getElementById(id); if (el) el.textContent = v; };
+  var setHtml = function (id, v) { var el = document.getElementById(id); if (el) el.innerHTML = v; };
+  set("h1", t.h1); set("fresh-label", t.freshLabel); set("fresh-unit", t.freshUnit);
+  set("fresh-sep", t.freshSep); set("fresh-history", t.freshHistory);
+  setHtml("note-p", t.noteP); set("note-summary", t.noteSummary); setHtml("note-ul", t.noteUl);
+  if (searchEl) { searchEl.placeholder = t.searchPh; searchEl.setAttribute("aria-label", t.searchLabel); }
+  set("copy-url", t.copy); set("reset", t.reset);
+  set("sort-label", t.sortLabel); set("opt-alpha", t.optAlpha); set("opt-new", t.optNew);
+  set("ex-label", t.exLabel); set("hint", t.hint); set("empty", t.empty);
+  setHtml("error", t.error); setHtml("footer-p", t.footerP);
+  set("footer-meta-pre", t.footerMetaPre); set("footer-meta-mid", t.footerMetaMid); set("footer-meta-unit", t.footerMetaUnit);
+  setHtml("footer-data", t.footerData); setHtml("footer-links", t.footerLinks);
+  var toggle = document.getElementById("lang-toggle");
+  if (toggle) {
+    toggle.textContent = lang === "en" ? "日本語" : "EN";
+    toggle.setAttribute("aria-label", lang === "en" ? "日本語に切り替え" : "Switch to English");
+  }
+  var tagsToggle = document.getElementById("tags-toggle");
+  if (tagsToggle) tagsToggle.textContent = tagsExpanded ? t.tagsHide : t.tagsShow;
+  var chart = document.getElementById("chart");
+  if (chart) chart.setAttribute("aria-label", t.chartAria);
+  var recent = document.getElementById("recent");
+  if (recent) recent.setAttribute("aria-label", t.recentAria);
+  var toTop = document.getElementById("to-top");
+  if (toTop) toTop.setAttribute("aria-label", t.toTop);
+  if (tagsEl) tagsEl.querySelectorAll(".tag").forEach(function (btn) {
+    var n = btn.querySelector(".n");
+    btn.childNodes[0].textContent = tagLabel(btn.dataset.tag) + " ";
+    if (n) btn.appendChild(n);
+  });
+  if (historyData) renderChart(historyData);
+}
+
+function renderChart(history) {
+  var el = document.getElementById("chart");
+  if (!el || !history || history.length < 2) return;
+  var W = 640, H = 110, padL = 34, padR = 8, padT = 10, padB = 18;
+  var t0 = new Date(history[0].date).getTime();
+  var t1 = new Date(history[history.length - 1].date).getTime();
+  var max = Math.max.apply(null, history.map(function (h) { return h.count; }));
+  var ymax = Math.ceil(max * 1.08 / 50) * 50;
+  function x(d) { return padL + (W - padL - padR) * (new Date(d).getTime() - t0) / Math.max(1, t1 - t0); }
+  function y(c) { return padT + (H - padT - padB) * (1 - c / ymax); }
+  var pts = history.map(function (h) { return x(h.date).toFixed(1) + "," + y(h.count).toFixed(1); }).join(" ");
+  var dots = history.map(function (h) {
+    return '<circle cx="' + x(h.date).toFixed(1) + '" cy="' + y(h.count).toFixed(1) + '" r="2.6" fill="var(--link)"><title>'
+      + escapeHtml(h.date) + ": " + h.count + (lang === "en" ? "" : "件") + " (+" + h.added.length + ")</title></circle>";
+  }).join("");
+  var first = history[0], last = history[history.length - 1];
+  el.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" aria-hidden="true">'
+    + '<line x1="' + padL + '" y1="' + y(0) + '" x2="' + (W - padR) + '" y2="' + y(0) + '" stroke="var(--border-strong)" stroke-width="1"/>'
+    + '<polyline points="' + pts + '" fill="none" stroke="var(--link)" stroke-width="2" stroke-linejoin="round"/>'
+    + dots
+    + '<text x="' + (padL - 4) + '" y="' + (y(ymax) + 4) + '" font-size="10" fill="var(--muted2)" text-anchor="end">' + ymax + "</text>"
+    + '<text x="' + (padL - 4) + '" y="' + (y(0) + 4) + '" font-size="10" fill="var(--muted2)" text-anchor="end">0</text>'
+    + '<text x="' + x(first.date) + '" y="' + (H - 4) + '" font-size="10" fill="var(--muted2)">' + escapeHtml(first.date.slice(5).replace("-", "/")) + " " + first.count + STR[lang].chartUnit + "</text>"
+    + '<text x="' + x(last.date) + '" y="' + (H - 4) + '" font-size="10" fill="var(--muted2)" text-anchor="end">' + escapeHtml(last.date.slice(5).replace("-", "/")) + " " + last.count + STR[lang].chartUnit + "</text>"
+    + "</svg>"
+    + '<div class="cap">' + STR[lang].chartCap + "</div>";
+  el.hidden = false;
+}
+function renderRecent() {
+  var sec = document.getElementById("recent");
+  if (!sec) return;
+  var news = items.filter(function (it) { return isNew(it, lastChecked); })
+    .sort(function (a, b) { return String(b.first_seen).localeCompare(String(a.first_seen)) || a.name.localeCompare(b.name, "en"); });
+  if (!news.length) { sec.hidden = true; sec.innerHTML = ""; return; }
+  sec.innerHTML = '<span class="r-title">' + STR[lang].recentTitle(news.length) + "</span>" + (lang === "en" ? ": " : "：")
+    + news.map(function (it) {
+        return it.url ? '<a href="' + escapeHtml(it.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(it.name) + " ↗</a>" : escapeHtml(it.name);
+      }).join("、")
+    + '<br><span class="r-note">' + STR[lang].recentNote + "</span>";
+  sec.hidden = false;
+}
+function render() {
+  var q = searchEl.value;
+  var sel = Array.from(selected);
+  var shown = filterItems(items, sel, q, excludeOverseas);
+  if (sortMode === "new") {
+    shown = shown.slice().sort(function (a, b) {
+      return String(b.first_seen || "").localeCompare(String(a.first_seen || "")) || a.name.localeCompare(b.name, "en");
+    });
+  }
+  countEl.textContent = STR[lang].count(items.length, shown.length, sel, excludeOverseas);
+  emptyEl.hidden = shown.length !== 0;
+  listEl.innerHTML = shown.map(function (it) {
+    var tags = it.tags.map(function (t) { return '<button type="button" class="mini" data-tag="' + escapeHtml(t) + '">' + escapeHtml(tagLabel(t)) + "</button>"; }).join("");
+    var nameHtml = it.url
+      ? '<a href="' + escapeHtml(it.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(it.name) + " ↗</a>"
+      : escapeHtml(it.name);
+    var badge = isNew(it, lastChecked) ? '<span class="new-badge">' + STR[lang].badge + "</span>" : "";
+    var seen = sortMode === "new" && it.first_seen ? " " + STR[lang].seen + escapeHtml(it.first_seen) : "";
+    return "<li><div class=\"name\">" + nameHtml + badge + "</div>"
+      + "<div class=\"desc\">" + escapeHtml(descOf(it)) + "</div>"
+      + "<div class=\"meta\">" + tags + seen + "</div></li>";
+  }).join("");
+  tagsEl.querySelectorAll(".tag").forEach(function (btn) {
+    var on = selected.has(btn.dataset.tag);
+    btn.classList.toggle("on", on);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+    btn.classList.toggle("folded", !tagsExpanded && Number(btn.dataset.idx) >= TAG_FOLD_LIMIT && !on);
+    // 提案3: 件数を現在の絞り込み条件（このタグ以外）に連動させる
+    var others = sel.filter(function (t) { return t !== btn.dataset.tag; });
+    var c = filterItems(items, others, q, excludeOverseas).filter(function (it) { return it.tags.indexOf(btn.dataset.tag) !== -1; }).length;
+    var nEl = btn.querySelector(".n");
+    if (nEl) nEl.textContent = c;
+    btn.classList.toggle("zero", c === 0 && !on);
+  });
+  listEl.querySelectorAll(".mini").forEach(function (b) {
+    var on2 = selected.has(b.dataset.tag);
+    b.classList.toggle("on", on2);
+    b.setAttribute("aria-pressed", on2 ? "true" : "false");
+  });
+  renderRecent();
+  var params = [];
+  if (sel.length) params.push("tag=" + sel.map(encodeURIComponent).join(","));
+  if (q.trim()) params.push("q=" + encodeURIComponent(q.trim()));
+  if (excludeOverseas) params.push("ex=1");
+  if (sortMode !== "alpha") params.push("sort=" + sortMode);
+  if (lang === "en") params.push("lang=en");
+  var hash = params.length ? "#" + params.join("&") : "";
+  if (history.replaceState) history.replaceState(null, "", hash || location.pathname + location.search);
+}
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+  });
+}
+function readHash() {
+  var out = { tags: [], q: "", ex: false, sort: "alpha", lang: "" };
+  var h = location.hash.replace(/^#/, "");
+  h.split("&").forEach(function (part) {
+    var kv = part.split("=");
+    if (kv.length < 2) return;
+    var key = kv[0], val = kv.slice(1).join("=");
+    if (key === "tag") out.tags = val.split(",").map(function (v) { try { return decodeURIComponent(v); } catch (e) { return ""; } }).filter(Boolean);
+    else if (key === "q") { try { out.q = decodeURIComponent(val); } catch (e) { out.q = ""; } }
+    else if (key === "ex") out.ex = val === "1";
+    else if (key === "sort" && (val === "new" || val === "alpha")) out.sort = val;
+    else if (key === "lang" && (val === "en" || val === "ja")) out.lang = val;
+  });
+  return out;
+}
+function init() {
+  listEl = document.getElementById("list");
+  tagsEl = document.getElementById("tags");
+  countEl = document.getElementById("count");
+  searchEl = document.getElementById("search");
+  emptyEl = document.getElementById("empty");
+  errorEl = document.getElementById("error");
+  sortEl = document.getElementById("sort");
+  exEl = document.getElementById("exclude-overseas");
+  var earlyHash = readHash();
+  var queryLang = "";
+  try { queryLang = new URLSearchParams(location.search).get("lang") || ""; } catch (e) { queryLang = ""; }
+  if (queryLang !== "en" && queryLang !== "ja") queryLang = "";
+  lang = earlyHash.lang || queryLang || "en";
+  applyLang();
+  countEl.textContent = STR[lang].loading;
+  fetch("../connectors.json").then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then(function (data) {
+    items = data.connectors.slice().sort(function (a, b) { return a.name.localeCompare(b.name, "en"); });
+    lastChecked = data.meta && data.meta.last_checked ? data.meta.last_checked : "";
+    document.getElementById("checked").textContent = data.meta && data.meta.last_checked ? data.meta.last_checked : "—";
+    document.getElementById("total").textContent = items.length;
+    document.getElementById("checked-badge").textContent = data.meta && data.meta.last_checked ? data.meta.last_checked : "—";
+    document.getElementById("total-badge").textContent = items.length;
+    historyData = data.meta && data.meta.history;
+    renderChart(historyData);
+    tagCounts(items).forEach(function (tc, idx) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "tag";
+      btn.dataset.tag = tc.tag;
+      btn.dataset.idx = idx;
+      btn.setAttribute("aria-pressed", "false");
+      btn.innerHTML = escapeHtml(tagLabel(tc.tag)) + ' <span class="n">' + tc.count + "</span>";
+      btn.addEventListener("click", function () {
+        if (selected.has(tc.tag)) selected.delete(tc.tag); else selected.add(tc.tag);
+        render();
+      });
+      tagsEl.appendChild(btn);
+    });
+    var toggleEl = document.getElementById("tags-toggle");
+    if (items.length && tagsEl.children.length > TAG_FOLD_LIMIT) {
+      toggleEl.hidden = false;
+      toggleEl.addEventListener("click", function () {
+        tagsExpanded = !tagsExpanded;
+        toggleEl.textContent = tagsExpanded ? STR[lang].tagsHide : STR[lang].tagsShow;
+        toggleEl.setAttribute("aria-expanded", tagsExpanded ? "true" : "false");
+        render();
+      });
+    }
+    var initState = readHash();
+    lang = initState.lang || queryLang || "en";
+    applyLang();
+    document.getElementById("lang-toggle").addEventListener("click", function () {
+      var isEnPage = /\/en\/(index\.html)?$/.test(location.pathname);
+      var hash = location.hash.replace(/([#&])lang=(en|ja)(&|$)/, function (m, p1, p2, p3) { return p3 === "&" ? p1 : ""; });
+      if (hash === "#") hash = "";
+      if (isEnPage) location.href = "../?lang=ja" + hash;
+      else if (lang === "en") location.href = "?lang=ja" + hash;
+      else location.href = "en/" + hash;
+    });
+    var knownTags = {};
+    items.forEach(function (it) { it.tags.forEach(function (t) { knownTags[t] = true; }); });
+    initState.tags.forEach(function (t) { if (knownTags[t]) selected.add(t); });
+    if (initState.q) searchEl.value = initState.q;
+    excludeOverseas = initState.ex;
+    exEl.checked = excludeOverseas;
+    sortMode = initState.sort;
+    sortEl.value = sortMode;
+    var debounceTimer = null;
+    searchEl.addEventListener("input", function () {
+      clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(render, 120);
+    });
+    sortEl.addEventListener("change", function () { sortMode = sortEl.value; render(); });
+    exEl.addEventListener("change", function () { excludeOverseas = exEl.checked; render(); });
+    listEl.addEventListener("click", function (ev) {
+      var btn = ev.target.closest ? ev.target.closest(".mini") : null;
+      if (!btn) return;
+      var t = btn.dataset.tag;
+      if (selected.has(t)) selected.delete(t); else selected.add(t);
+      render();
+      var again = listEl.querySelector('.mini[data-tag="' + t.replace(/"/g, "") + '"]');
+      if (again) again.focus();
+    });
+    document.getElementById("copy-url").addEventListener("click", function () {
+      var btn = this;
+      var done = function () {
+        var orig = btn.textContent;
+        btn.textContent = STR[lang].copied;
+        setTimeout(function () { btn.textContent = orig; }, 1600);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(location.href).then(done, done);
+      } else { done(); }
+    });
+    var toTop = document.getElementById("to-top");
+    window.addEventListener("scroll", function () {
+      toTop.hidden = window.scrollY < 600;
+    }, { passive: true });
+    toTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      searchEl.focus();
+    });
+    document.addEventListener("keydown", function (ev) {
+      var tag = (document.activeElement && document.activeElement.tagName) || "";
+      var typing = tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT";
+      if (ev.key === "/" && !typing) { ev.preventDefault(); searchEl.focus(); }
+      else if (ev.key === "Escape" && document.activeElement === searchEl && searchEl.value) {
+        searchEl.value = "";
+        render();
+      }
+    });
+    document.getElementById("reset").addEventListener("click", function () {
+      selected.clear();
+      searchEl.value = "";
+      excludeOverseas = false;
+      exEl.checked = false;
+      sortMode = "alpha";
+      sortEl.value = "alpha";
+      render();
+    });
+    render();
+  }).catch(function () {
+    errorEl.hidden = false;
+    countEl.textContent = STR[lang].loadFail;
+  });
+}
+document.addEventListener("DOMContentLoaded", init);
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ac551c2e18d7418aaa5d61a70bf67b8f"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
