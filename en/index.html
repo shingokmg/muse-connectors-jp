@@ -97,6 +97,9 @@
   #recent .r-note { font-size: 0.85em; color: var(--muted2); }
   #recent .share-btn { display: inline-block; margin-top: 6px; border: 1px solid var(--border-strong); border-radius: 999px; padding: 3px 12px; font-size: 0.85em; font-weight: bold; color: var(--fg); text-decoration: none; background: var(--bg); }
   #recent .share-btn:hover { background: var(--hover); }
+  #recent .r-summary { font-size: 0.9em; color: var(--muted); }
+  #recent .r-toggle { background: none; border: none; color: var(--link); cursor: pointer; font-size: 0.9em; padding: 2px 0; font-family: inherit; }
+  #recent .r-toggle:hover { text-decoration: underline; }
   #list .mini:hover { background: var(--hover); }
   #empty { color: var(--muted2); padding: 24px 0; }
   #error { color: var(--error); }
@@ -234,6 +237,8 @@ var STR = {
     recentTitle: function (n) { return "直近7日の新規確認（" + n + "件）"; },
     recentNote: "最終確認日を基準とした観測記録です。公式の提供開始日とは異なります。",
     share: "Xでシェア",
+    recentShowAll: function (n) { return "他" + n + "件をすべて表示"; },
+    recentShowLess: "折りたたむ",
     shareText: function (names, n, total) { return "Museのコネクタ、直近7日で" + n + "件の新規確認（" + names + "）。全" + total + "件の一覧はこちら"; },
     shareUrl: "https://shingokmg.github.io/muse-connectors-jp/",
     recentAria: "直近7日の新規確認",
@@ -265,6 +270,8 @@ var STR = {
     recentTitle: function (n) { return "Newly confirmed in the last 7 days (" + n + ")"; },
     recentNote: "Based on the last-checked date. This is an observation log, not official launch dates.",
     share: "Share on X",
+    recentShowAll: function (n) { return "Show all " + n + " more"; },
+    recentShowLess: "Show less",
     shareText: function (names, n, total) { return "New Muse connectors confirmed in the last 7 days (" + n + "): " + names + ". Full catalog of " + total + ":"; },
     shareUrl: "https://shingokmg.github.io/muse-connectors-jp/en/",
     recentAria: "Newly confirmed in the last 7 days",
@@ -361,18 +368,40 @@ function renderRecent() {
   var news = items.filter(function (it) { return isNew(it, lastChecked); })
     .sort(function (a, b) { return String(b.first_seen).localeCompare(String(a.first_seen)) || a.name.localeCompare(b.name, "en"); });
   if (!news.length) { sec.hidden = true; sec.innerHTML = ""; return; }
-  sec.innerHTML = '<span class="r-title">' + STR[lang].recentTitle(news.length) + "</span>" + (lang === "en" ? ": " : "：")
-    + news.map(function (it) {
-        return it.url ? '<a href="' + escapeHtml(it.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(it.name) + " ↗</a>" : escapeHtml(it.name);
-      }).join("、")
+  var sep = lang === "en" ? ", " : "、";
+  function nameHtml(it) {
+    return it.url ? '<a href="' + escapeHtml(it.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(it.name) + " ↗</a>" : escapeHtml(it.name);
+  }
+  var byDate = {};
+  news.forEach(function (it) { byDate[it.first_seen] = (byDate[it.first_seen] || 0) + 1; });
+  var summary = Object.keys(byDate).sort().reverse().map(function (d) {
+    return d.slice(5).replace("-", "/") + " +" + byDate[d] + (lang === "en" ? "" : "件");
+  }).join(sep);
+  var LIMIT = 8;
+  var head = news.slice(0, LIMIT), rest = news.slice(LIMIT);
+  sec.innerHTML = '<span class="r-title">' + STR[lang].recentTitle(news.length) + "</span>"
+    + '<br><span class="r-summary">' + escapeHtml(summary) + "</span>"
+    + "<br>" + head.map(nameHtml).join(sep)
+    + (rest.length
+        ? '<span class="r-rest" hidden>' + sep + rest.map(nameHtml).join(sep) + "</span>"
+          + ' <button type="button" class="r-toggle" aria-expanded="false">' + STR[lang].recentShowAll(rest.length) + "</button>"
+        : "")
     + '<br><span class="r-note">' + STR[lang].recentNote + "</span>"
     + '<br><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/post?text='
     + encodeURIComponent(STR[lang].shareText(
-        news.slice(0, 3).map(function (it) { return it.name; }).join(lang === "en" ? ", " : "、")
+        news.slice(0, 3).map(function (it) { return it.name; }).join(sep)
           + (news.length > 3 ? (lang === "en" ? ", and " + (news.length - 3) + " more" : "、他" + (news.length - 3) + "件") : ""),
         news.length, items.length))
     + "&url=" + encodeURIComponent(STR[lang].shareUrl) + '">' + STR[lang].share + "</a>";
   sec.hidden = false;
+  var toggle = sec.querySelector(".r-toggle");
+  if (toggle) toggle.addEventListener("click", function () {
+    var restEl = sec.querySelector(".r-rest");
+    var open = restEl.hidden;
+    restEl.hidden = !open;
+    toggle.textContent = open ? STR[lang].recentShowLess : STR[lang].recentShowAll(rest.length);
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
 }
 function render() {
   var q = searchEl.value;
