@@ -3,7 +3,7 @@
 タグ名をクリックすると、そのタグのコネクタが開きます。全件のアルファベット順一覧は [README.md](README.md)、機械可読データは [connectors.json](connectors.json) にあります。
 
 <details>
-<summary>海外（48件）</summary>
+<summary>海外（49件）</summary>
 
 - [$Distill Markets](https://www.distillmarkets.com/)｜米国のSEC提出書類・企業財務・株主データを調べる
 - [Akechi](https://akechi.net/)｜日本食などのカタログから買い物、米国配送の見積もりと決済
@@ -32,6 +32,7 @@
 - [JustPark](https://www.justpark.com/how-it-works)｜駐車場の検索（英国）
 - [KakaoPay](https://www.kakaopay.com/)｜対応チェックアウトでKakaoPayアカウントによる支払い（韓国）
 - [Lugg](https://lugg.com/)｜米国のオンデマンド引越しの見積もり・予約・キャンセル
+- [Lulu Hypermarket](https://www.luluhypermarket.com/)｜食品・日用品の検索、価格・ポイント確認、カゴ作成とチェックアウト（中東）
 - [Myrealtrip](https://www.myrealtrip.com/)｜航空券・宿泊・ツアー・アクティビティの検索（韓国）
 - [NYC RSVPs](https://www.nycrsvps.com/)｜NYCレストランの予約タイミング調査
 - [ORS Clean](https://orsclean.com/)｜外壁清掃サービスの検索と見積もり依頼（米国）
@@ -53,6 +54,48 @@
 - [Walmart](https://www.walmart.com/)｜米国の通販・カート・注文
 - [Zocdoc](https://www.zocdoc.com/)｜医師の検索・予約、保険適用・控除額の確認（米国）
 - [覓安居 Meang](https://meang.tw/)｜台湾の介護施設の公開情報検索とメモ管理
+
+</details>
+
+<details>
+<summary>ショッピング（36件）</summary>
+
+- [Akechi](https://akechi.net/)｜日本食などのカタログから買い物、米国配送の見積もりと決済
+- [Argos](https://www.argos.co.uk/features/about)｜英国の通販・在庫確認
+- [Aura Historia](https://aura-historia.com)｜アンティーク・美術品・コレクションの検索
+- [Boulanger](https://www.boulanger.com/)｜フランスの家電量販Boulangerの商品検索・比較
+- [Capital One Shopping](https://www.capitalone.com/learn-grow/money-management/capital-one-shopping/)｜還元率・クーポン・特典の検索
+- [Carrefour](https://www.carrefour.fr/services/courses-en-ligne)｜フランスのカルフールで食料品の宅配・Drive受け取りの買い物
+- [CheapestInIndia](https://www.cheapestinindia.com/)｜小売店の商品価格比較・価格推移の確認（インド）
+- [CULT BEAUTY](https://www.cultbeauty.co.uk/)｜美容品の通販
+- [Deal.ai](https://deal.ai/join)｜米主要ストアの価格・セール情報と比較
+- [Debenhams](https://www.debenhams.com/categories/womens-petite-dresses-evening-dresses)｜英国百貨店の通販
+- [DMI Tools](https://dmitools.com/)｜ダイヤモンドコアビットの検索・見積・発注
+- [ForthClear](https://forthclear.io/)｜余剰品・返品在庫のB2Bマーケット
+- [Gift Genius](https://www.giftgenius.io/)｜興味・場面・予算別のギフト提案
+- [Gumroad](https://gumroad.com)｜デジタル商品の販売
+- [Ibotta](https://ibotta.com/)｜キャッシュバック特典の検索・利用（米国）
+- [instore](https://instoreinc.com/)｜実店舗の在庫をリアルタイム確認（米国）
+- [Kavak](https://www.kavak.com/mx)｜中古車の検索
+- [LOOKFANTASTIC](https://www.lookfantastic.com/)｜美容品の通販
+- [Lulu Hypermarket](https://www.luluhypermarket.com/)｜食品・日用品の検索、価格・ポイント確認、カゴ作成とチェックアウト（中東）
+- [MYPROTEIN](https://www.myprotein.jp/)｜サプリメント・スポーツ用品
+- [Piki](https://piki.mx/como-funciona)｜メキシコの中古品マーケットでの売買
+- [POD Benchmark](https://podbenchmark.com/)｜プリントオンデマンド商品・業者の比較
+- [Printify](https://printify.com/custom-products/)｜オリジナル商品の制作・販売・発送
+- [Relay](https://askrelay.io/)｜ライブコマース横断の商品検索・比較
+- [Shelvio](https://shelvio.ai/)｜リセール出品の管理・eBay連携
+- [ShopBack](https://www.shopback.co.jp/en)｜キャッシュバック
+- [Shopee](https://shopee.com/)｜商品検索・出品確認・注文価格の見積もりができるEC（東南アジア）
+- [Shopify](https://www.shopify.com/)｜オンラインストアの運営
+- Shopping search｜Metaの商品カタログ検索
+- [ShopsBuilder](https://shopsbuilder.app/)｜オンラインストアの開設・運営管理
+- [Sparkl.gg](https://sparkl.gg/)｜トレカの市場価格・値動き・発売日
+- [Spill: Singapore Deals](https://spill.sg/)｜シンガポールのセール・お得情報
+- UCP｜Metaの商品カタログ経由での購入
+- [Walmart](https://www.walmart.com/)｜米国の通販・カート・注文
+- [WEM Price Compare](https://wem3.ai/)｜商品検索と小売店の価格比較
+- [within](https://shopwithin.co/)｜独立系ブティックの在庫・価格・配送料の確認
 
 </details>
 
@@ -98,43 +141,30 @@
 </details>
 
 <details>
-<summary>ショッピング（35件）</summary>
+<summary>食品（22件）</summary>
 
-- [Akechi](https://akechi.net/)｜日本食などのカタログから買い物、米国配送の見積もりと決済
-- [Argos](https://www.argos.co.uk/features/about)｜英国の通販・在庫確認
-- [Aura Historia](https://aura-historia.com)｜アンティーク・美術品・コレクションの検索
-- [Boulanger](https://www.boulanger.com/)｜フランスの家電量販Boulangerの商品検索・比較
-- [Capital One Shopping](https://www.capitalone.com/learn-grow/money-management/capital-one-shopping/)｜還元率・クーポン・特典の検索
+- [Careem](https://www.careem.com/)｜食品・日用品・荷物の配達（中東・北アフリカ・南アジア）
 - [Carrefour](https://www.carrefour.fr/services/courses-en-ligne)｜フランスのカルフールで食料品の宅配・Drive受け取りの買い物
-- [CheapestInIndia](https://www.cheapestinindia.com/)｜小売店の商品価格比較・価格推移の確認（インド）
-- [CULT BEAUTY](https://www.cultbeauty.co.uk/)｜美容品の通販
-- [Deal.ai](https://deal.ai/join)｜米主要ストアの価格・セール情報と比較
-- [Debenhams](https://www.debenhams.com/categories/womens-petite-dresses-evening-dresses)｜英国百貨店の通販
-- [DMI Tools](https://dmitools.com/)｜ダイヤモンドコアビットの検索・見積・発注
-- [ForthClear](https://forthclear.io/)｜余剰品・返品在庫のB2Bマーケット
-- [Gift Genius](https://www.giftgenius.io/)｜興味・場面・予算別のギフト提案
-- [Gumroad](https://gumroad.com)｜デジタル商品の販売
-- [Ibotta](https://ibotta.com/)｜キャッシュバック特典の検索・利用（米国）
-- [instore](https://instoreinc.com/)｜実店舗の在庫をリアルタイム確認（米国）
-- [Kavak](https://www.kavak.com/mx)｜中古車の検索
-- [LOOKFANTASTIC](https://www.lookfantastic.com/)｜美容品の通販
-- [MYPROTEIN](https://www.myprotein.jp/)｜サプリメント・スポーツ用品
-- [Piki](https://piki.mx/como-funciona)｜メキシコの中古品マーケットでの売買
-- [POD Benchmark](https://podbenchmark.com/)｜プリントオンデマンド商品・業者の比較
-- [Printify](https://printify.com/custom-products/)｜オリジナル商品の制作・販売・発送
-- [Relay](https://askrelay.io/)｜ライブコマース横断の商品検索・比較
-- [Shelvio](https://shelvio.ai/)｜リセール出品の管理・eBay連携
-- [ShopBack](https://www.shopback.co.jp/en)｜キャッシュバック
-- [Shopee](https://shopee.com/)｜商品検索・出品確認・注文価格の見積もりができるEC（東南アジア）
-- [Shopify](https://www.shopify.com/)｜オンラインストアの運営
-- Shopping search｜Metaの商品カタログ検索
-- [ShopsBuilder](https://shopsbuilder.app/)｜オンラインストアの開設・運営管理
-- [Sparkl.gg](https://sparkl.gg/)｜トレカの市場価格・値動き・発売日
-- [Spill: Singapore Deals](https://spill.sg/)｜シンガポールのセール・お得情報
-- UCP｜Metaの商品カタログ経由での購入
-- [Walmart](https://www.walmart.com/)｜米国の通販・カート・注文
-- [WEM Price Compare](https://wem3.ai/)｜商品検索と小売店の価格比較
-- [within](https://shopwithin.co/)｜独立系ブティックの在庫・価格・配送料の確認
+- [Deglaze](https://www.deglaze.app/)｜レシピ・献立・買い物リストの管理
+- [Dinner Button](https://dinnerbutton.com/)｜レシピ・献立・買い物リストを連動させた夕食計画
+- [DoorDash](https://www.doordash.com/)｜レストランのメニュー閲覧・注文・追跡（米国）
+- [Energy Drink Ratings](https://energydrinkratings.com/)｜エナジードリンクの成分・口コミ検索と比較
+- [Gopuff](https://www.gopuff.com)｜食料品・日用品のデリバリー
+- [Grubhub](https://www.grubhub.com/)｜レストラン・メニューの検索と注文・追跡（米国）
+- [Instacart](https://www.instacart.com)｜食料品の宅配
+- [Kukini](https://kukiniapp.com/)｜献立・レシピ・買い物リストの管理
+- [Lulu Hypermarket](https://www.luluhypermarket.com/)｜食品・日用品の検索、価格・ポイント確認、カゴ作成とチェックアウト（中東）
+- [NYC RSVPs](https://www.nycrsvps.com/)｜NYCレストランの予約タイミング調査
+- [OpenTable](https://www.opentable.jp/)｜レストランの予約
+- [Pantry Persona](https://www.pantrypersona.com/features)｜食品庫・献立・買い物リストの管理
+- [Pantryfy](https://pantryfy.ai/)｜食品庫・賞味期限・献立の管理
+- [PCExpress](https://www.pcexpress.ca/pickup)｜食料品の買い物（カナダ）
+- [Peristyle Grocery Cart](https://peristyle.io/)｜レシピ・献立から食料品カートを作成
+- [Pixmoto Recipe Videos](https://play.pixmoto.com/)｜レシピ動画と料理のヒント
+- [Rappi](https://www.rappi.com/)｜フードデリバリー（メキシコ）
+- [Starbucks](https://www.starbucks.com/)｜商品のおすすめ、ピックアップ注文、スターバックスカードへのチャージ（米国）
+- [Sweetgreen](https://www.sweetgreen.com/menu/)｜米国のサラダ店の注文
+- [The Meal Plan Vault](https://www.mealplanvault.com/)｜レシピ・献立・パントリー・買い物リストの連動管理
 
 </details>
 
@@ -162,33 +192,6 @@
 - [Threads](https://www.threads.com/)｜投稿・フィード
 - [Threads Messages](https://www.threads.com/)｜ThreadsのDM・メッセージリクエストの操作
 - [WoopSocial](https://woopsocial.com/)｜複数SNSへの投稿作成・予約・分析
-
-</details>
-
-<details>
-<summary>食品（21件）</summary>
-
-- [Careem](https://www.careem.com/)｜食品・日用品・荷物の配達（中東・北アフリカ・南アジア）
-- [Carrefour](https://www.carrefour.fr/services/courses-en-ligne)｜フランスのカルフールで食料品の宅配・Drive受け取りの買い物
-- [Deglaze](https://www.deglaze.app/)｜レシピ・献立・買い物リストの管理
-- [Dinner Button](https://dinnerbutton.com/)｜レシピ・献立・買い物リストを連動させた夕食計画
-- [DoorDash](https://www.doordash.com/)｜レストランのメニュー閲覧・注文・追跡（米国）
-- [Energy Drink Ratings](https://energydrinkratings.com/)｜エナジードリンクの成分・口コミ検索と比較
-- [Gopuff](https://www.gopuff.com)｜食料品・日用品のデリバリー
-- [Grubhub](https://www.grubhub.com/)｜レストラン・メニューの検索と注文・追跡（米国）
-- [Instacart](https://www.instacart.com)｜食料品の宅配
-- [Kukini](https://kukiniapp.com/)｜献立・レシピ・買い物リストの管理
-- [NYC RSVPs](https://www.nycrsvps.com/)｜NYCレストランの予約タイミング調査
-- [OpenTable](https://www.opentable.jp/)｜レストランの予約
-- [Pantry Persona](https://www.pantrypersona.com/features)｜食品庫・献立・買い物リストの管理
-- [Pantryfy](https://pantryfy.ai/)｜食品庫・賞味期限・献立の管理
-- [PCExpress](https://www.pcexpress.ca/pickup)｜食料品の買い物（カナダ）
-- [Peristyle Grocery Cart](https://peristyle.io/)｜レシピ・献立から食料品カートを作成
-- [Pixmoto Recipe Videos](https://play.pixmoto.com/)｜レシピ動画と料理のヒント
-- [Rappi](https://www.rappi.com/)｜フードデリバリー（メキシコ）
-- [Starbucks](https://www.starbucks.com/)｜商品のおすすめ、ピックアップ注文、スターバックスカードへのチャージ（米国）
-- [Sweetgreen](https://www.sweetgreen.com/menu/)｜米国のサラダ店の注文
-- [The Meal Plan Vault](https://www.mealplanvault.com/)｜レシピ・献立・パントリー・買い物リストの連動管理
 
 </details>
 

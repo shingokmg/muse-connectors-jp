@@ -1,6 +1,6 @@
 # Muse コネクタ一覧（非公式・観測記録）
 
-> AIエージェント「Muse」で接続できるコネクタの非公式一覧。2026年11月26日時点で343件を掲載。Meta公式ではなく、表示はアカウント・地域で異なる場合がある。カテゴリは設けず、アルファベット順の一覧にタグを複数付与して整理している。
+> AIエージェント「Muse」で接続できるコネクタの非公式一覧。2026年11月26日時点で344件を掲載。Meta公式ではなく、表示はアカウント・地域で異なる場合がある。カテゴリは設けず、アルファベット順の一覧にタグを複数付与して整理している。
 
 ## Files
 
@@ -11,7 +11,7 @@
 
 ## Tags
 
-海外 (48), 旅行 (35), ショッピング (35), SNS (21), 食品 (21), マーケティング (20), 健康 (20), お金 (20), タスク管理 (19), 開発 (16), 営業 (13), メール (12), 調査 (12), 住まい (12), デザイン (11), イベント (11), 動画 (11), 配送 (10), 投資 (9), 学習 (9), メモ (9), データ管理 (8), 自動化 (7), メッセージ (7), 予定 (7), 会議 (7), 文書 (7), 決済 (7), 音声 (6), ファイル (6)
+海外 (49), ショッピング (36), 旅行 (35), 食品 (22), SNS (21), マーケティング (20), 健康 (20), お金 (20), タスク管理 (19), 開発 (16), 営業 (13), メール (12), 調査 (12), 住まい (12), デザイン (11), イベント (11), 動画 (11), 配送 (10), 投資 (9), 学習 (9), メモ (9), データ管理 (8), 自動化 (7), メッセージ (7), 予定 (7), 会議 (7), 文書 (7), 決済 (7), 音声 (6), ファイル (6)
 
 ## Connectors
 
@@ -191,6 +191,7 @@
 - Lovable｜アプリの開発・公開｜EN: Create, edit, and deploy apps built with Lovable｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://lovable.dev/use-cases/websites
 - Luau｜友だちの予定を合わせて集まりを計画｜EN: Match friends' schedules and plan get-togethers with invitations and RSVPs｜タグ: イベント｜初回確認: 2026-11-18｜URL: https://dev.luau.co/muse
 - Lugg｜米国のオンデマンド引越しの見積もり・予約・キャンセル｜EN: Get quotes, book, and cancel on-demand moving help (United States)｜タグ: 配送, 海外｜地域: 米国｜初回確認: 2026-12-05｜URL: https://lugg.com/
+- Lulu Hypermarket｜食品・日用品の検索、価格・ポイント確認、カゴ作成とチェックアウト（中東）｜EN: Shop groceries and household goods, check prices and points, and check out (Middle East)｜タグ: ショッピング, 食品, 海外｜地域: 中東｜初回確認: 2026-12-13｜URL: https://www.luluhypermarket.com/
 - Luma｜イベントの作成・管理｜EN: Create and manage events on Luma｜タグ: イベント｜初回確認: 2026-11-22｜URL: https://luma.com/
 - Mallary｜複数SNSへの投稿・予約・分析｜EN: Publish, schedule, and analyze posts across multiple social platforms｜タグ: SNS｜初回確認: 2026-12-09｜URL: https://mallary.ai/
 - Manifest｜自宅の持ち物・保証・資産価値の在庫管理｜EN: Inventory your belongings at home, with warranties and estimated values｜タグ: 住まい｜初回確認: 2026-12-09｜URL: https://manifestme.me/
