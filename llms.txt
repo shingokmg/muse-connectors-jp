@@ -1,6 +1,6 @@
 # Muse コネクタ一覧（非公式・観測記録）
 
-> AIエージェント「Muse」で接続できるコネクタの非公式一覧。2026年11月26日時点で344件を掲載。Meta公式ではなく、表示はアカウント・地域で異なる場合がある。カテゴリは設けず、アルファベット順の一覧にタグを複数付与して整理している。
+> AIエージェント「Muse」で接続できるコネクタの非公式一覧。2026年11月26日時点で345件を掲載。Meta公式ではなく、表示はアカウント・地域で異なる場合がある。カテゴリは設けず、アルファベット順の一覧にタグを複数付与して整理している。
 
 ## Files
 
@@ -11,7 +11,7 @@
 
 ## Tags
 
-海外 (49), ショッピング (36), 旅行 (35), 食品 (22), SNS (21), マーケティング (20), 健康 (20), お金 (20), タスク管理 (19), 開発 (16), 営業 (13), メール (12), 調査 (12), 住まい (12), デザイン (11), イベント (11), 動画 (11), 配送 (10), 投資 (9), 学習 (9), メモ (9), データ管理 (8), 自動化 (7), メッセージ (7), 予定 (7), 会議 (7), 文書 (7), 決済 (7), 音声 (6), ファイル (6)
+海外 (49), 旅行 (36), ショッピング (36), 食品 (22), SNS (21), マーケティング (20), 健康 (20), お金 (20), タスク管理 (19), 開発 (16), 営業 (13), メール (12), 調査 (12), 住まい (12), デザイン (11), イベント (11), 動画 (11), 配送 (10), 投資 (9), 学習 (9), メモ (9), データ管理 (8), 自動化 (7), メッセージ (7), 予定 (7), 会議 (7), 文書 (7), 決済 (7), 音声 (6), ファイル (6)
 
 ## Connectors
 
@@ -325,6 +325,7 @@
 - Total Parks｜ホリデーパークの空き・料金検索（豪州）｜EN: Search holiday parks with live availability and prices (Australia)｜タグ: 旅行, 海外｜地域: 豪州｜初回確認: 2026-12-09｜URL: https://totalparks.com.au/
 - TPC Benchmarks｜開発者向けAPIのエージェント統合ベンチマーク｜EN: Look up agent-integration benchmarks for developer APIs and tools｜タグ: 開発｜初回確認: 2026-12-09｜URL: https://promptingcompany.com/benchmarks
 - TrainingDojo｜トレーニング計画・履歴・ウェルネス管理｜EN: Plan training and track your history, activities, and wellness｜タグ: 健康｜初回確認: 2026-11-26｜URL: https://trainingdojo.app/
+- Trip.com｜ホテル検索・料金比較と、承認したプランの予約｜EN: Search hotels, compare rates, and book the offers you approve｜タグ: 旅行｜初回確認: 2026-12-15｜URL: https://www.trip.com/
 - Trust & Will｜遺産計画の確認｜EN: Check the status of your estate plan｜タグ: お金｜初回確認: 2026-11-22｜URL: https://trustandwill.com/
 - Trvlrr｜旅行の計画と整理｜EN: Plan and organize your trips｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://trvlrr.app/
 - Turkish Airlines｜ターキッシュ エアラインズの便検索・運行状況・予約確認｜EN: Search Turkish Airlines flights, check flight status, and look up bookings｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://www.turkishairlines.com/

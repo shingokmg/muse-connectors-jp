@@ -8,7 +8,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 - テスト専用と判断したコネクタは掲載していません
 - この一覧は日本のアカウントで表示を確認した記録です。カタログに表示されることと、各サービスが日本で利用できることは別です。利用可否は各サービスの公式情報で確認してください
 
-最終確認日：2026年12月13日／掲載件数：344件
+最終確認日：2026年12月15日／掲載件数：345件
 
 ▶ **[絞り込み画面で探す（GitHub Pages）](https://shingokmg.github.io/muse-connectors-jp/)**：タグとキーワードでその場で絞り込めます
 
@@ -40,9 +40,9 @@ AIエージェント向けには [llms.txt](llms.txt)（プレーンテキスト
 
 記事・動画・レポートで件数や追加日を引用する場合は、出典としてこのリポジトリへのリンクを添えていただけると助かります。例：
 
-> 出典：Muse コネクタ一覧（非公式・観測記録）https://github.com/shingokmg/muse-connectors-jp （344件）
+> 出典：Muse コネクタ一覧（非公式・観測記録）https://github.com/shingokmg/muse-connectors-jp （345件）
 
-> Source: Muse Connectors Catalog (unofficial, daily observation) https://github.com/shingokmg/muse-connectors-jp (344 connectors)
+> Source: Muse Connectors Catalog (unofficial, daily observation) https://github.com/shingokmg/muse-connectors-jp (345 connectors)
 
 ## English summary
 
@@ -59,6 +59,7 @@ An unofficial, daily-updated catalog of the connectors shown in Meta's Muse app,
 
 | 日付 | 掲載件数 | 追加されたコネクタ |
 | --- | ---: | --- |
+| 2026年12月15日 | 345件 | Trip.com |
 | 2026年12月13日 | 344件 | Lulu Hypermarket |
 | 2026年12月12日 | 343件 | Shopee |
 | 2026年12月11日 | 342件 | KakaoPay、Myrealtrip、Salesforce、Starbucks |
@@ -82,14 +83,14 @@ An unofficial, daily-updated catalog of the connectors shown in Meta's Muse app,
 ```mermaid
 xychart-beta
   title "掲載件数の推移"
-  x-axis ["11/15", "11/17", "11/18", "11/21", "11/22", "11/24", "11/25", "11/26", "12/01", "12/04", "12/05", "12/07", "12/09", "12/10", "12/11", "12/12", "12/13"]
+  x-axis ["11/15", "11/17", "11/18", "11/21", "11/22", "11/24", "11/25", "11/26", "12/01", "12/04", "12/05", "12/07", "12/09", "12/10", "12/11", "12/12", "12/13", "12/15"]
   y-axis "件数" 0 --> 350
-  line [88, 90, 112, 113, 142, 144, 150, 207, 208, 210, 214, 215, 337, 338, 342, 343, 344]
+  line [88, 90, 112, 113, 142, 144, 150, 207, 208, 210, 214, 215, 337, 338, 342, 343, 344, 345]
 ```
 
 ## タグ一覧
 
-海外（49件）、ショッピング（36件）、旅行（35件）、食品（22件）、SNS（21件）、マーケティング（20件）、健康（20件）、お金（20件）、タスク管理（19件）、開発（16件）、営業（13件）、メール（12件）、調査（12件）、住まい（12件）、デザイン（11件）、イベント（11件）、動画（11件）、配送（10件）、投資（9件）、学習（9件）、メモ（9件）、データ管理（8件）、自動化（7件）、メッセージ（7件）、予定（7件）、会議（7件）、文書（7件）、決済（7件）、音声（6件）、ファイル（6件）
+海外（49件）、旅行（36件）、ショッピング（36件）、食品（22件）、SNS（21件）、マーケティング（20件）、健康（20件）、お金（20件）、タスク管理（19件）、開発（16件）、営業（13件）、メール（12件）、調査（12件）、住まい（12件）、デザイン（11件）、イベント（11件）、動画（11件）、配送（10件）、投資（9件）、学習（9件）、メモ（9件）、データ管理（8件）、自動化（7件）、メッセージ（7件）、予定（7件）、会議（7件）、文書（7件）、決済（7件）、音声（6件）、ファイル（6件）
 
 「海外」タグは、その地域の店舗・制度・市場を対象とする日本以外のサービスであることを示します。具体的な地域は各コネクタの説明に記載しています。日本から利用できるかどうかを示すものではなく、「海外」タグがないことも日本で利用できる保証にはなりません。絞り込み画面では「海外」を除いて探すこともできます。
 
@@ -98,7 +99,7 @@ xychart-beta
 ## 一覧（アルファベット順）
 
 <details>
-<summary>全344件を開く</summary>
+<summary>全345件を開く</summary>
 
 - [$Distill Markets](https://www.distillmarkets.com/)｜米国のSEC提出書類・企業財務・株主データを調べる
 - [00Widget](https://00widget.com/)｜ウィジェットでのタスク進捗確認
@@ -410,6 +411,7 @@ xychart-beta
 - [Total Parks](https://totalparks.com.au/)｜ホリデーパークの空き・料金検索（豪州）
 - [TPC Benchmarks](https://promptingcompany.com/benchmarks)｜開発者向けAPIのエージェント統合ベンチマーク
 - [TrainingDojo](https://trainingdojo.app/)｜トレーニング計画・履歴・ウェルネス管理
+- [Trip.com](https://www.trip.com/)｜ホテル検索・料金比較と、承認したプランの予約
 - [Trust & Will](https://trustandwill.com/)｜遺産計画の確認
 - [Trvlrr](https://trvlrr.app/)｜旅行の計画と整理
 - [Turkish Airlines](https://www.turkishairlines.com/)｜ターキッシュ エアラインズの便検索・運行状況・予約確認

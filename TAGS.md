@@ -58,6 +58,48 @@
 </details>
 
 <details>
+<summary>旅行（36件）</summary>
+
+- [2LNR](https://2lnr.com/)｜航空券のアップグレード空席や特典航空券の空きを探す
+- [Agoda](https://www.agoda.com/en-in/flights/world.html)｜宿泊施設・航空券・現地体験の検索
+- [ALL Accor](https://all.accor.com/)｜Accor系ホテルの検索、料金・会員価格の確認とALL.comへの予約リンク
+- [AutoMotion](https://automotionapp.com/)｜近くの自動車ディーラー・整備・レンタカーの検索と予約
+- [Boat Trips Club](https://boattripsclub.com/)｜ボートツアー・カタマラン・ヨットチャーターを探す
+- [Car Rental Brain](https://carrentalbrain.com/)｜空港レンタカーの料金・条件・営業時間を比較
+- [ChargingNear.me](https://chargingnear.me/)｜EV充電スポット検索（米国、登録不要）
+- [Despegar](https://www.despegar.com.mx/)｜航空券の比較（中南米中心）
+- [Duffel](https://www.duffel.com)｜航空券の予約・キャンセル
+- [easyJet](https://www.easyjet.com/en/)｜航空券・ホリデーパッケージの検索と運航状況の確認
+- [Expedia](https://www.expedia.com)｜宿泊施設の検索・予約
+- [FlightAware](https://www.flightaware.com/)｜フライトの追跡
+- [GarageScout](https://www.garagescout.ai/)｜中古車の販売情報・成約履歴・車歴調査
+- [Google Travel](https://www.google.com/travel/hotels)｜Google Hotelsの宿泊先アドレスを作成し、エリアのホテルや各サイトの料金を調べる
+- [JustPark](https://www.justpark.com/how-it-works)｜駐車場の検索（英国）
+- [Kavak](https://www.kavak.com/mx)｜中古車の検索
+- [Klook](https://www.klook.com/)｜観光・テーマパークのチケット、ツアー、鉄道パス、eSIM、ホテルの検索・予約
+- [Myrealtrip](https://www.myrealtrip.com/)｜航空券・宿泊・ツアー・アクティビティの検索（韓国）
+- [Ozvermont Southern Vermont Stays](https://www.southernvermontstays.com/)｜バーモント南部の宿泊検索・予約（米国）
+- Places Search｜施設・店舗の検索
+- [Radisson Hotel Group](https://www.radissonhotels.com/)｜ラディソンホテルの検索・料金・予約リンク
+- [Ryanair](https://www.ryanair.com/)｜最安運賃・路線の検索と予約リンク
+- [Sorted Travel - Find Better Trips](https://sorted.travel/)｜旅行先の提案・時期・天気・ビザ要件の調査
+- [StayThere](https://staythere.ai/)｜バケーションレンタルの直接予約・見積もり
+- [StayVisible](https://www.stayvisible.io/)｜コスタリカ・サマラのバケーションレンタル検索
+- [Tabico](https://tabico.me/en/)｜旅行プラン・旅程の作成・管理
+- [Tern Australian Visa Info](https://ternvisa.com/)｜豪州ビザの処理期間・費用・政策更新
+- [Tessie](https://www.tessie.ca/)｜Tesla車両の状態確認
+- [TheTravelClub.ai](https://thetravelclub.ai/)｜ホテル・ヴィラの会員価格と一般価格の比較
+- [Timeline: Trips & Places](https://timeline.place/)｜iPhoneの位置履歴から行動を振り返り・整理
+- [Total Parks](https://totalparks.com.au/)｜ホリデーパークの空き・料金検索（豪州）
+- [Trip.com](https://www.trip.com/)｜ホテル検索・料金比較と、承認したプランの予約
+- [Trvlrr](https://trvlrr.app/)｜旅行の計画と整理
+- [Turkish Airlines](https://www.turkishairlines.com/)｜ターキッシュ エアラインズの便検索・運行状況・予約確認
+- [Wander](https://www.wander.com/)｜Wanderの宿泊施設の検索と料金比較
+- [Wigoo](https://getwigoo.com/)｜世界の旅行用eSIMプランの比較
+
+</details>
+
+<details>
 <summary>ショッピング（36件）</summary>
 
 - [Akechi](https://akechi.net/)｜日本食などのカタログから買い物、米国配送の見積もりと決済
@@ -96,47 +138,6 @@
 - [Walmart](https://www.walmart.com/)｜米国の通販・カート・注文
 - [WEM Price Compare](https://wem3.ai/)｜商品検索と小売店の価格比較
 - [within](https://shopwithin.co/)｜独立系ブティックの在庫・価格・配送料の確認
-
-</details>
-
-<details>
-<summary>旅行（35件）</summary>
-
-- [2LNR](https://2lnr.com/)｜航空券のアップグレード空席や特典航空券の空きを探す
-- [Agoda](https://www.agoda.com/en-in/flights/world.html)｜宿泊施設・航空券・現地体験の検索
-- [ALL Accor](https://all.accor.com/)｜Accor系ホテルの検索、料金・会員価格の確認とALL.comへの予約リンク
-- [AutoMotion](https://automotionapp.com/)｜近くの自動車ディーラー・整備・レンタカーの検索と予約
-- [Boat Trips Club](https://boattripsclub.com/)｜ボートツアー・カタマラン・ヨットチャーターを探す
-- [Car Rental Brain](https://carrentalbrain.com/)｜空港レンタカーの料金・条件・営業時間を比較
-- [ChargingNear.me](https://chargingnear.me/)｜EV充電スポット検索（米国、登録不要）
-- [Despegar](https://www.despegar.com.mx/)｜航空券の比較（中南米中心）
-- [Duffel](https://www.duffel.com)｜航空券の予約・キャンセル
-- [easyJet](https://www.easyjet.com/en/)｜航空券・ホリデーパッケージの検索と運航状況の確認
-- [Expedia](https://www.expedia.com)｜宿泊施設の検索・予約
-- [FlightAware](https://www.flightaware.com/)｜フライトの追跡
-- [GarageScout](https://www.garagescout.ai/)｜中古車の販売情報・成約履歴・車歴調査
-- [Google Travel](https://www.google.com/travel/hotels)｜Google Hotelsの宿泊先アドレスを作成し、エリアのホテルや各サイトの料金を調べる
-- [JustPark](https://www.justpark.com/how-it-works)｜駐車場の検索（英国）
-- [Kavak](https://www.kavak.com/mx)｜中古車の検索
-- [Klook](https://www.klook.com/)｜観光・テーマパークのチケット、ツアー、鉄道パス、eSIM、ホテルの検索・予約
-- [Myrealtrip](https://www.myrealtrip.com/)｜航空券・宿泊・ツアー・アクティビティの検索（韓国）
-- [Ozvermont Southern Vermont Stays](https://www.southernvermontstays.com/)｜バーモント南部の宿泊検索・予約（米国）
-- Places Search｜施設・店舗の検索
-- [Radisson Hotel Group](https://www.radissonhotels.com/)｜ラディソンホテルの検索・料金・予約リンク
-- [Ryanair](https://www.ryanair.com/)｜最安運賃・路線の検索と予約リンク
-- [Sorted Travel - Find Better Trips](https://sorted.travel/)｜旅行先の提案・時期・天気・ビザ要件の調査
-- [StayThere](https://staythere.ai/)｜バケーションレンタルの直接予約・見積もり
-- [StayVisible](https://www.stayvisible.io/)｜コスタリカ・サマラのバケーションレンタル検索
-- [Tabico](https://tabico.me/en/)｜旅行プラン・旅程の作成・管理
-- [Tern Australian Visa Info](https://ternvisa.com/)｜豪州ビザの処理期間・費用・政策更新
-- [Tessie](https://www.tessie.ca/)｜Tesla車両の状態確認
-- [TheTravelClub.ai](https://thetravelclub.ai/)｜ホテル・ヴィラの会員価格と一般価格の比較
-- [Timeline: Trips & Places](https://timeline.place/)｜iPhoneの位置履歴から行動を振り返り・整理
-- [Total Parks](https://totalparks.com.au/)｜ホリデーパークの空き・料金検索（豪州）
-- [Trvlrr](https://trvlrr.app/)｜旅行の計画と整理
-- [Turkish Airlines](https://www.turkishairlines.com/)｜ターキッシュ エアラインズの便検索・運行状況・予約確認
-- [Wander](https://www.wander.com/)｜Wanderの宿泊施設の検索と料金比較
-- [Wigoo](https://getwigoo.com/)｜世界の旅行用eSIMプランの比較
 
 </details>
 
