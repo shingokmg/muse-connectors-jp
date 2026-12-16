@@ -3,7 +3,7 @@
 タグ名をクリックすると、そのタグのコネクタが開きます。全件のアルファベット順一覧は [README.md](README.md)、機械可読データは [connectors.json](connectors.json) にあります。
 
 <details>
-<summary>海外（49件）</summary>
+<summary>海外（51件）</summary>
 
 - [$Distill Markets](https://www.distillmarkets.com/)｜米国のSEC提出書類・企業財務・株主データを調べる
 - [Akechi](https://akechi.net/)｜日本食などのカタログから買い物、米国配送の見積もりと決済
@@ -19,6 +19,7 @@
 - [Debenhams](https://www.debenhams.com/categories/womens-petite-dresses-evening-dresses)｜英国百貨店の通販
 - [Despegar](https://www.despegar.com.mx/)｜航空券の比較（中南米中心）
 - [DoorDash](https://www.doordash.com/)｜レストランのメニュー閲覧・注文・追跡（米国）
+- [dubizzle](https://uae.dubizzle.com/)｜中古車・不動産・求人・サービスの検索と出品者への連絡（UAE）
 - [Engentfy Cadence](https://engentfy.com/)｜米不動産エージェント向け案件・リード管理
 - [ETX Connect](https://etxconnect.com/)｜地域情報の検索とコミュニティ更新の共有（米国テキサス州）
 - [Find a Pro](https://findaprohub.com)｜米国の住宅サービス業者の検索・資格確認
@@ -28,6 +29,7 @@
 - [Haven](https://havenwealth.au/)｜家計・予算・請求・貯蓄目標の管理（豪州、閲覧のみ）
 - [Help Me Find Jobs](https://helpmefindjobs.com/)｜求人検索・保存・応募と進捗管理（米国）
 - [Ibotta](https://ibotta.com/)｜キャッシュバック特典の検索・利用（米国）
+- [idealo](https://www.idealo.de/)｜商品の価格比較、配送・支払い条件と30日間の価格履歴の確認（欧州）
 - [instore](https://instoreinc.com/)｜実店舗の在庫をリアルタイム確認（米国）
 - [JustPark](https://www.justpark.com/how-it-works)｜駐車場の検索（英国）
 - [KakaoPay](https://www.kakaopay.com/)｜対応チェックアウトでKakaoPayアカウントによる支払い（韓国）
@@ -54,6 +56,50 @@
 - [Walmart](https://www.walmart.com/)｜米国の通販・カート・注文
 - [Zocdoc](https://www.zocdoc.com/)｜医師の検索・予約、保険適用・控除額の確認（米国）
 - [覓安居 Meang](https://meang.tw/)｜台湾の介護施設の公開情報検索とメモ管理
+
+</details>
+
+<details>
+<summary>ショッピング（38件）</summary>
+
+- [Akechi](https://akechi.net/)｜日本食などのカタログから買い物、米国配送の見積もりと決済
+- [Argos](https://www.argos.co.uk/features/about)｜英国の通販・在庫確認
+- [Aura Historia](https://aura-historia.com)｜アンティーク・美術品・コレクションの検索
+- [Boulanger](https://www.boulanger.com/)｜フランスの家電量販Boulangerの商品検索・比較
+- [Capital One Shopping](https://www.capitalone.com/learn-grow/money-management/capital-one-shopping/)｜還元率・クーポン・特典の検索
+- [Carrefour](https://www.carrefour.fr/services/courses-en-ligne)｜フランスのカルフールで食料品の宅配・Drive受け取りの買い物
+- [CheapestInIndia](https://www.cheapestinindia.com/)｜小売店の商品価格比較・価格推移の確認（インド）
+- [CULT BEAUTY](https://www.cultbeauty.co.uk/)｜美容品の通販
+- [Deal.ai](https://deal.ai/join)｜米主要ストアの価格・セール情報と比較
+- [Debenhams](https://www.debenhams.com/categories/womens-petite-dresses-evening-dresses)｜英国百貨店の通販
+- [DMI Tools](https://dmitools.com/)｜ダイヤモンドコアビットの検索・見積・発注
+- [dubizzle](https://uae.dubizzle.com/)｜中古車・不動産・求人・サービスの検索と出品者への連絡（UAE）
+- [ForthClear](https://forthclear.io/)｜余剰品・返品在庫のB2Bマーケット
+- [Gift Genius](https://www.giftgenius.io/)｜興味・場面・予算別のギフト提案
+- [Gumroad](https://gumroad.com)｜デジタル商品の販売
+- [Ibotta](https://ibotta.com/)｜キャッシュバック特典の検索・利用（米国）
+- [idealo](https://www.idealo.de/)｜商品の価格比較、配送・支払い条件と30日間の価格履歴の確認（欧州）
+- [instore](https://instoreinc.com/)｜実店舗の在庫をリアルタイム確認（米国）
+- [Kavak](https://www.kavak.com/mx)｜中古車の検索
+- [LOOKFANTASTIC](https://www.lookfantastic.com/)｜美容品の通販
+- [Lulu Hypermarket](https://www.luluhypermarket.com/)｜食品・日用品の検索、価格・ポイント確認、カゴ作成とチェックアウト（中東）
+- [MYPROTEIN](https://www.myprotein.jp/)｜サプリメント・スポーツ用品
+- [Piki](https://piki.mx/como-funciona)｜メキシコの中古品マーケットでの売買
+- [POD Benchmark](https://podbenchmark.com/)｜プリントオンデマンド商品・業者の比較
+- [Printify](https://printify.com/custom-products/)｜オリジナル商品の制作・販売・発送
+- [Relay](https://askrelay.io/)｜ライブコマース横断の商品検索・比較
+- [Shelvio](https://shelvio.ai/)｜リセール出品の管理・eBay連携
+- [ShopBack](https://www.shopback.co.jp/en)｜キャッシュバック
+- [Shopee](https://shopee.com/)｜商品検索・出品確認・注文価格の見積もりができるEC（東南アジア）
+- [Shopify](https://www.shopify.com/)｜オンラインストアの運営
+- Shopping search｜Metaの商品カタログ検索
+- [ShopsBuilder](https://shopsbuilder.app/)｜オンラインストアの開設・運営管理
+- [Sparkl.gg](https://sparkl.gg/)｜トレカの市場価格・値動き・発売日
+- [Spill: Singapore Deals](https://spill.sg/)｜シンガポールのセール・お得情報
+- UCP｜Metaの商品カタログ経由での購入
+- [Walmart](https://www.walmart.com/)｜米国の通販・カート・注文
+- [WEM Price Compare](https://wem3.ai/)｜商品検索と小売店の価格比較
+- [within](https://shopwithin.co/)｜独立系ブティックの在庫・価格・配送料の確認
 
 </details>
 
@@ -96,48 +142,6 @@
 - [Turkish Airlines](https://www.turkishairlines.com/)｜ターキッシュ エアラインズの便検索・運行状況・予約確認
 - [Wander](https://www.wander.com/)｜Wanderの宿泊施設の検索と料金比較
 - [Wigoo](https://getwigoo.com/)｜世界の旅行用eSIMプランの比較
-
-</details>
-
-<details>
-<summary>ショッピング（36件）</summary>
-
-- [Akechi](https://akechi.net/)｜日本食などのカタログから買い物、米国配送の見積もりと決済
-- [Argos](https://www.argos.co.uk/features/about)｜英国の通販・在庫確認
-- [Aura Historia](https://aura-historia.com)｜アンティーク・美術品・コレクションの検索
-- [Boulanger](https://www.boulanger.com/)｜フランスの家電量販Boulangerの商品検索・比較
-- [Capital One Shopping](https://www.capitalone.com/learn-grow/money-management/capital-one-shopping/)｜還元率・クーポン・特典の検索
-- [Carrefour](https://www.carrefour.fr/services/courses-en-ligne)｜フランスのカルフールで食料品の宅配・Drive受け取りの買い物
-- [CheapestInIndia](https://www.cheapestinindia.com/)｜小売店の商品価格比較・価格推移の確認（インド）
-- [CULT BEAUTY](https://www.cultbeauty.co.uk/)｜美容品の通販
-- [Deal.ai](https://deal.ai/join)｜米主要ストアの価格・セール情報と比較
-- [Debenhams](https://www.debenhams.com/categories/womens-petite-dresses-evening-dresses)｜英国百貨店の通販
-- [DMI Tools](https://dmitools.com/)｜ダイヤモンドコアビットの検索・見積・発注
-- [ForthClear](https://forthclear.io/)｜余剰品・返品在庫のB2Bマーケット
-- [Gift Genius](https://www.giftgenius.io/)｜興味・場面・予算別のギフト提案
-- [Gumroad](https://gumroad.com)｜デジタル商品の販売
-- [Ibotta](https://ibotta.com/)｜キャッシュバック特典の検索・利用（米国）
-- [instore](https://instoreinc.com/)｜実店舗の在庫をリアルタイム確認（米国）
-- [Kavak](https://www.kavak.com/mx)｜中古車の検索
-- [LOOKFANTASTIC](https://www.lookfantastic.com/)｜美容品の通販
-- [Lulu Hypermarket](https://www.luluhypermarket.com/)｜食品・日用品の検索、価格・ポイント確認、カゴ作成とチェックアウト（中東）
-- [MYPROTEIN](https://www.myprotein.jp/)｜サプリメント・スポーツ用品
-- [Piki](https://piki.mx/como-funciona)｜メキシコの中古品マーケットでの売買
-- [POD Benchmark](https://podbenchmark.com/)｜プリントオンデマンド商品・業者の比較
-- [Printify](https://printify.com/custom-products/)｜オリジナル商品の制作・販売・発送
-- [Relay](https://askrelay.io/)｜ライブコマース横断の商品検索・比較
-- [Shelvio](https://shelvio.ai/)｜リセール出品の管理・eBay連携
-- [ShopBack](https://www.shopback.co.jp/en)｜キャッシュバック
-- [Shopee](https://shopee.com/)｜商品検索・出品確認・注文価格の見積もりができるEC（東南アジア）
-- [Shopify](https://www.shopify.com/)｜オンラインストアの運営
-- Shopping search｜Metaの商品カタログ検索
-- [ShopsBuilder](https://shopsbuilder.app/)｜オンラインストアの開設・運営管理
-- [Sparkl.gg](https://sparkl.gg/)｜トレカの市場価格・値動き・発売日
-- [Spill: Singapore Deals](https://spill.sg/)｜シンガポールのセール・お得情報
-- UCP｜Metaの商品カタログ経由での購入
-- [Walmart](https://www.walmart.com/)｜米国の通販・カート・注文
-- [WEM Price Compare](https://wem3.ai/)｜商品検索と小売店の価格比較
-- [within](https://shopwithin.co/)｜独立系ブティックの在庫・価格・配送料の確認
 
 </details>
 
@@ -341,6 +345,25 @@
 </details>
 
 <details>
+<summary>住まい（13件）</summary>
+
+- [dubizzle](https://uae.dubizzle.com/)｜中古車・不動産・求人・サービスの検索と出品者への連絡（UAE）
+- [Engentfy Cadence](https://engentfy.com/)｜米不動産エージェント向け案件・リード管理
+- [Find a Pro](https://findaprohub.com)｜米国の住宅サービス業者の検索・資格確認
+- [GroundQuote](https://www.groundquote.com/)｜米国のフェンス業者の検索・見積もり
+- [Ilu Rennik](https://www.ilurennik.com/product)｜保険・書類など人生の重要情報を保管する個人金庫
+- [Life360](https://www.life360.com/)｜家族の位置情報・滞在・移動・バッテリー確認
+- [Manifest](https://manifestme.me/)｜自宅の持ち物・保証・資産価値の在庫管理
+- [Opendoor](https://www.opendoor.com/how-it-works-buy)｜住宅の査定・売却比較
+- [ORS Clean](https://orsclean.com/)｜外壁清掃サービスの検索と見積もり依頼（米国）
+- [Philips Hue](https://www.philips-hue.com/en-us/products/smart-led-lighting)｜スマート照明の操作
+- [RentRadar](https://rentradar.ai/)｜賃貸物件の検索・比較（カナダ）
+- [ReScale](https://rescalecrm.com/)｜不動産リードとワークスペース記録の管理
+- [SalonRenter for Muse](https://salonrenter.com/)｜美容・理容向けサロン物件の検索と見学依頼
+
+</details>
+
+<details>
 <summary>メール（12件）</summary>
 
 - [Beehiiv](https://www.beehiiv.com)｜ニュースレターの配信・管理
@@ -373,24 +396,6 @@
 - [The Prompting Company](https://promptingco.com/)｜AI検索での自社製品の言及・評価分析
 - [vidIQ](https://vidiq.com/)｜YouTubeの分析・調査
 - [Vurbalize](https://vurbalize.ai/)｜Webチャットの成果・リード分析
-
-</details>
-
-<details>
-<summary>住まい（12件）</summary>
-
-- [Engentfy Cadence](https://engentfy.com/)｜米不動産エージェント向け案件・リード管理
-- [Find a Pro](https://findaprohub.com)｜米国の住宅サービス業者の検索・資格確認
-- [GroundQuote](https://www.groundquote.com/)｜米国のフェンス業者の検索・見積もり
-- [Ilu Rennik](https://www.ilurennik.com/product)｜保険・書類など人生の重要情報を保管する個人金庫
-- [Life360](https://www.life360.com/)｜家族の位置情報・滞在・移動・バッテリー確認
-- [Manifest](https://manifestme.me/)｜自宅の持ち物・保証・資産価値の在庫管理
-- [Opendoor](https://www.opendoor.com/how-it-works-buy)｜住宅の査定・売却比較
-- [ORS Clean](https://orsclean.com/)｜外壁清掃サービスの検索と見積もり依頼（米国）
-- [Philips Hue](https://www.philips-hue.com/en-us/products/smart-led-lighting)｜スマート照明の操作
-- [RentRadar](https://rentradar.ai/)｜賃貸物件の検索・比較（カナダ）
-- [ReScale](https://rescalecrm.com/)｜不動産リードとワークスペース記録の管理
-- [SalonRenter for Muse](https://salonrenter.com/)｜美容・理容向けサロン物件の検索と見学依頼
 
 </details>
 

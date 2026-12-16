@@ -1,6 +1,6 @@
 # Muse コネクタ一覧（非公式・観測記録）
 
-> AIエージェント「Muse」で接続できるコネクタの非公式一覧。2026年11月26日時点で345件を掲載。Meta公式ではなく、表示はアカウント・地域で異なる場合がある。カテゴリは設けず、アルファベット順の一覧にタグを複数付与して整理している。
+> AIエージェント「Muse」で接続できるコネクタの非公式一覧。2026年11月26日時点で347件を掲載。Meta公式ではなく、表示はアカウント・地域で異なる場合がある。カテゴリは設けず、アルファベット順の一覧にタグを複数付与して整理している。
 
 ## Files
 
@@ -11,7 +11,7 @@
 
 ## Tags
 
-海外 (49), 旅行 (36), ショッピング (36), 食品 (22), SNS (21), マーケティング (20), 健康 (20), お金 (20), タスク管理 (19), 開発 (16), 営業 (13), メール (12), 調査 (12), 住まい (12), デザイン (11), イベント (11), 動画 (11), 配送 (10), 投資 (9), 学習 (9), メモ (9), データ管理 (8), 自動化 (7), メッセージ (7), 予定 (7), 会議 (7), 文書 (7), 決済 (7), 音声 (6), ファイル (6)
+海外 (51), ショッピング (38), 旅行 (36), 食品 (22), SNS (21), マーケティング (20), 健康 (20), お金 (20), タスク管理 (19), 開発 (16), 営業 (13), 住まい (13), メール (12), 調査 (12), デザイン (11), イベント (11), 動画 (11), 配送 (10), 投資 (9), 学習 (9), メモ (9), データ管理 (8), 自動化 (7), メッセージ (7), 予定 (7), 会議 (7), 文書 (7), 決済 (7), 音声 (6), ファイル (6)
 
 ## Connectors
 
@@ -89,6 +89,7 @@
 - DoorDash｜レストランのメニュー閲覧・注文・追跡（米国）｜EN: Browse restaurant menus, order food, and track delivery (United States)｜タグ: 食品, 配送, 海外｜地域: 米国｜初回確認: 2026-12-05｜URL: https://www.doordash.com/
 - Dream Render｜商品写真やアイデアから複数シーンの動画広告・SNS動画を作成｜EN: Turn product photos or ideas into multi-scene video ads and social videos｜タグ: 動画, マーケティング｜初回確認: 2026-11-24｜URL: https://dreamrender.com/faq
 - Dropbox｜ファイル共有｜EN: Find, organize, and share files and folders｜タグ: ファイル｜初回確認: 2026-11-15｜URL: https://www.dropbox.com
+- dubizzle｜中古車・不動産・求人・サービスの検索と出品者への連絡（UAE）｜EN: Search used cars, property, jobs, and services, and message sellers (UAE)｜タグ: ショッピング, 住まい, 海外｜地域: 中東｜初回確認: 2026-12-16｜URL: https://uae.dubizzle.com/
 - Duffel｜航空券の予約・キャンセル｜EN: Search, book, and cancel flights｜タグ: 旅行｜初回確認: 2026-11-15｜URL: https://www.duffel.com
 - easyJet｜航空券・ホリデーパッケージの検索と運航状況の確認｜EN: Search easyJet flights and holiday packages and check flight status｜タグ: 旅行｜初回確認: 2026-11-17｜URL: https://www.easyjet.com/en/
 - Eight Sleep｜睡眠データ・Podの設定・アラーム管理｜EN: Review sleep data and manage Pod settings and alarms｜タグ: 健康｜初回確認: 2026-11-17｜URL: https://www.eightsleep.com
@@ -153,6 +154,7 @@
 - Hootsuite｜SNSプロフィール・予約投稿・分析・受信箱｜EN: Manage social profiles, scheduled posts, analytics, and inbox｜タグ: SNS｜初回確認: 2026-11-25｜URL: https://www.hootsuite.com/platform
 - HubSpot｜キャンペーン計画・パイプライン分析｜EN: Plan marketing campaigns and review sales pipeline insights｜タグ: 営業, マーケティング｜初回確認: 2026-11-25｜URL: https://www.hubspot.com
 - Ibotta｜キャッシュバック特典の検索・利用（米国）｜EN: Find and clip cash back offers and check your earnings balance (United States)｜タグ: ショッピング, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://ibotta.com/
+- idealo｜商品の価格比較、配送・支払い条件と30日間の価格履歴の確認（欧州）｜EN: Compare product prices across shops, with delivery, payment, and 30-day price history (Europe)｜タグ: ショッピング, 海外｜地域: 欧州｜初回確認: 2026-12-16｜URL: https://www.idealo.de/
 - IFTTT｜アプレットの作成・管理・自動化｜EN: Create and manage Applets that automate actions across your services｜タグ: 自動化｜初回確認: 2026-11-26｜URL: https://platform.ifttt.com/docs
 - Ilu Rennik｜保険・書類など人生の重要情報を保管する個人金庫｜EN: A personal vault for insurance details, documents, and other life records｜タグ: 住まい, ファイル｜初回確認: 2026-11-26｜URL: https://www.ilurennik.com/product
 - IMAP Email｜iCloudメールなどとの連携｜EN: Read, send, and organize mail in IMAP accounts, including iCloud Mail｜タグ: メール｜初回確認: 2026-11-15
