@@ -1,6 +1,6 @@
 # Muse コネクタ一覧（非公式・観測記録）
 
-> AIエージェント「Muse」で接続できるコネクタの非公式一覧。2026年11月26日時点で347件を掲載。Meta公式ではなく、表示はアカウント・地域で異なる場合がある。カテゴリは設けず、アルファベット順の一覧にタグを複数付与して整理している。
+> AIエージェント「Muse」で接続できるコネクタの非公式一覧。2026年11月26日時点で349件を掲載。Meta公式ではなく、表示はアカウント・地域で異なる場合がある。カテゴリは設けず、アルファベット順の一覧にタグを複数付与して整理している。
 
 ## Files
 
@@ -11,7 +11,7 @@
 
 ## Tags
 
-海外 (51), ショッピング (38), 旅行 (36), 食品 (22), SNS (21), マーケティング (20), 健康 (20), お金 (20), タスク管理 (19), 開発 (16), 営業 (13), 住まい (13), メール (12), 調査 (12), デザイン (11), イベント (11), 動画 (11), 配送 (10), 投資 (9), 学習 (9), メモ (9), データ管理 (8), 自動化 (7), メッセージ (7), 予定 (7), 会議 (7), 文書 (7), 決済 (7), 音声 (6), ファイル (6)
+海外 (53), ショッピング (38), 旅行 (36), 食品 (24), SNS (21), マーケティング (20), 健康 (20), お金 (20), タスク管理 (19), 開発 (16), 営業 (13), 住まい (13), メール (12), 調査 (12), デザイン (11), イベント (11), 動画 (11), 配送 (10), 投資 (9), 学習 (9), メモ (9), データ管理 (8), 自動化 (7), メッセージ (7), 予定 (7), 会議 (7), 文書 (7), 決済 (7), 音声 (6), ファイル (6)
 
 ## Connectors
 
@@ -305,6 +305,7 @@
 - Superhuman Mail｜メールの整理・送信｜EN: Read, organize, draft, and send email in Superhuman｜タグ: メール｜初回確認: 2026-11-22｜URL: https://superhuman.com/apps/mail
 - Swarm by Foursquare｜Swarmのチェックイン管理｜EN: Work with your Swarm check-ins｜タグ: SNS｜初回確認: 2026-11-26｜URL: https://www.swarmapp.com/
 - Sweetgreen｜米国のサラダ店の注文｜EN: Order from Sweetgreen salad restaurants (United States)｜タグ: 食品, 海外｜地域: 米国｜初回確認: 2026-11-22｜URL: https://www.sweetgreen.com/menu/
+- Swiggy｜食事の配達注文、食品購入、店内予約とイベントチケット（インド）｜EN: Order food delivery and groceries, book tables and event tickets (India)｜タグ: 食品, 海外｜地域: インド｜初回確認: 2026-12-17｜URL: https://www.swiggy.com/
 - Tabico｜旅行プラン・旅程の作成・管理｜EN: Build and manage trip itineraries, expenses, and packing lists｜タグ: 旅行｜初回確認: 2026-11-26｜URL: https://tabico.me/en/
 - TAI - Ecosistema Inteligente｜加盟店の活動確認とキャンペーン管理｜EN: Review merchant activity and manage campaigns｜タグ: マーケティング｜初回確認: 2026-12-09
 - Tailscale｜自宅・社内ネットワークへの接続｜EN: Connect to your home or office network over Tailscale｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://tailscale.com/
@@ -359,6 +360,7 @@
 - Zendesk｜サポートチケットの検索・作成・返信、ヘルプセンター記事の編集｜EN: Search, create, and reply to support tickets; edit help center articles｜タグ: メッセージ｜初回確認: 2026-12-04｜URL: https://www.zendesk.com/
 - Zmanim by Kavaná｜ユダヤ暦・ハラハー時刻（登録不要）｜EN: Look up Jewish calendar dates and halachic times, no account needed｜タグ: 予定｜初回確認: 2026-12-09｜URL: https://kavana.jonyy.com/
 - Zocdoc｜医師の検索・予約、保険適用・控除額の確認（米国）｜EN: Find doctors, book appointments, and check insurance coverage and deductibles (United States)｜タグ: 健康, 海外｜地域: 米国｜初回確認: 2026-11-18｜URL: https://www.zocdoc.com/
+- Zomato｜近くのレストラン検索、メニュー確認と配達注文（インド）｜EN: Find nearby restaurants, browse menus, and order delivery (India)｜タグ: 食品, 海外｜地域: インド｜初回確認: 2026-12-17｜URL: https://www.zomato.com/
 - Zoom｜会議の予定・録画・要約｜EN: Schedule Zoom meetings and read recordings and summaries｜タグ: 会議｜初回確認: 2026-11-15｜URL: https://www.zoom.com/en/products/virtual-meetings/
 - マネーフォワード ME｜家計・資産の確認｜EN: Check your household finances and assets in Money Forward ME (Japan)｜タグ: お金｜地域: 日本｜初回確認: 2026-11-15｜URL: https://moneyforward.com/me
 - 覓安居 Meang｜台湾の介護施設の公開情報検索とメモ管理｜EN: Search public information on long-term care facilities in Taiwan and keep personal notes (Taiwan)｜タグ: 健康, 海外｜地域: 台湾｜初回確認: 2026-12-09｜URL: https://meang.tw/

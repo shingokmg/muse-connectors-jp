@@ -8,7 +8,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 - テスト専用と判断したコネクタは掲載していません
 - この一覧は日本のアカウントで表示を確認した記録です。カタログに表示されることと、各サービスが日本で利用できることは別です。利用可否は各サービスの公式情報で確認してください
 
-最終確認日：2026年12月16日／掲載件数：347件
+最終確認日：2026年12月17日／掲載件数：349件
 
 ▶ **[絞り込み画面で探す（GitHub Pages）](https://shingokmg.github.io/muse-connectors-jp/)**：タグとキーワードでその場で絞り込めます
 
@@ -40,9 +40,9 @@ AIエージェント向けには [llms.txt](llms.txt)（プレーンテキスト
 
 記事・動画・レポートで件数や追加日を引用する場合は、出典としてこのリポジトリへのリンクを添えていただけると助かります。例：
 
-> 出典：Muse コネクタ一覧（非公式・観測記録）https://github.com/shingokmg/muse-connectors-jp （347件）
+> 出典：Muse コネクタ一覧（非公式・観測記録）https://github.com/shingokmg/muse-connectors-jp （349件）
 
-> Source: Muse Connectors Catalog (unofficial, daily observation) https://github.com/shingokmg/muse-connectors-jp (347 connectors)
+> Source: Muse Connectors Catalog (unofficial, daily observation) https://github.com/shingokmg/muse-connectors-jp (349 connectors)
 
 ## English summary
 
@@ -59,6 +59,7 @@ An unofficial, daily-updated catalog of the connectors shown in Meta's Muse app,
 
 | 日付 | 掲載件数 | 追加されたコネクタ |
 | --- | ---: | --- |
+| 2026年12月17日 | 349件 | Swiggy、Zomato |
 | 2026年12月16日 | 347件 | dubizzle、idealo |
 | 2026年12月15日 | 345件 | Trip.com |
 | 2026年12月13日 | 344件 | Lulu Hypermarket |
@@ -84,14 +85,14 @@ An unofficial, daily-updated catalog of the connectors shown in Meta's Muse app,
 ```mermaid
 xychart-beta
   title "掲載件数の推移"
-  x-axis ["11/15", "11/17", "11/18", "11/21", "11/22", "11/24", "11/25", "11/26", "12/01", "12/04", "12/05", "12/07", "12/09", "12/10", "12/11", "12/12", "12/13", "12/15", "12/16"]
+  x-axis ["11/15", "11/17", "11/18", "11/21", "11/22", "11/24", "11/25", "11/26", "12/01", "12/04", "12/05", "12/07", "12/09", "12/10", "12/11", "12/12", "12/13", "12/15", "12/16", "12/17"]
   y-axis "件数" 0 --> 350
-  line [88, 90, 112, 113, 142, 144, 150, 207, 208, 210, 214, 215, 337, 338, 342, 343, 344, 345, 347]
+  line [88, 90, 112, 113, 142, 144, 150, 207, 208, 210, 214, 215, 337, 338, 342, 343, 344, 345, 347, 349]
 ```
 
 ## タグ一覧
 
-海外（51件）、ショッピング（38件）、旅行（36件）、食品（22件）、SNS（21件）、マーケティング（20件）、健康（20件）、お金（20件）、タスク管理（19件）、開発（16件）、営業（13件）、住まい（13件）、メール（12件）、調査（12件）、デザイン（11件）、イベント（11件）、動画（11件）、配送（10件）、投資（9件）、学習（9件）、メモ（9件）、データ管理（8件）、自動化（7件）、メッセージ（7件）、予定（7件）、会議（7件）、文書（7件）、決済（7件）、音声（6件）、ファイル（6件）
+海外（53件）、ショッピング（38件）、旅行（36件）、食品（24件）、SNS（21件）、マーケティング（20件）、健康（20件）、お金（20件）、タスク管理（19件）、開発（16件）、営業（13件）、住まい（13件）、メール（12件）、調査（12件）、デザイン（11件）、イベント（11件）、動画（11件）、配送（10件）、投資（9件）、学習（9件）、メモ（9件）、データ管理（8件）、自動化（7件）、メッセージ（7件）、予定（7件）、会議（7件）、文書（7件）、決済（7件）、音声（6件）、ファイル（6件）
 
 「海外」タグは、その地域の店舗・制度・市場を対象とする日本以外のサービスであることを示します。具体的な地域は各コネクタの説明に記載しています。日本から利用できるかどうかを示すものではなく、「海外」タグがないことも日本で利用できる保証にはなりません。絞り込み画面では「海外」を除いて探すこともできます。
 
@@ -100,7 +101,7 @@ xychart-beta
 ## 一覧（アルファベット順）
 
 <details>
-<summary>全347件を開く</summary>
+<summary>全349件を開く</summary>
 
 - [$Distill Markets](https://www.distillmarkets.com/)｜米国のSEC提出書類・企業財務・株主データを調べる
 - [00Widget](https://00widget.com/)｜ウィジェットでのタスク進捗確認
@@ -392,6 +393,7 @@ xychart-beta
 - [Superhuman Mail](https://superhuman.com/apps/mail)｜メールの整理・送信
 - [Swarm by Foursquare](https://www.swarmapp.com/)｜Swarmのチェックイン管理
 - [Sweetgreen](https://www.sweetgreen.com/menu/)｜米国のサラダ店の注文
+- [Swiggy](https://www.swiggy.com/)｜食事の配達注文、食品購入、店内予約とイベントチケット（インド）
 - [Tabico](https://tabico.me/en/)｜旅行プラン・旅程の作成・管理
 - TAI - Ecosistema Inteligente｜加盟店の活動確認とキャンペーン管理
 - [Tailscale](https://tailscale.com/)｜自宅・社内ネットワークへの接続
@@ -446,6 +448,7 @@ xychart-beta
 - [Zendesk](https://www.zendesk.com/)｜サポートチケットの検索・作成・返信、ヘルプセンター記事の編集
 - [Zmanim by Kavaná](https://kavana.jonyy.com/)｜ユダヤ暦・ハラハー時刻（登録不要）
 - [Zocdoc](https://www.zocdoc.com/)｜医師の検索・予約、保険適用・控除額の確認（米国）
+- [Zomato](https://www.zomato.com/)｜近くのレストラン検索、メニュー確認と配達注文（インド）
 - [Zoom](https://www.zoom.com/en/products/virtual-meetings/)｜会議の予定・録画・要約
 - [マネーフォワード ME](https://moneyforward.com/me)｜家計・資産の確認
 - [覓安居 Meang](https://meang.tw/)｜台湾の介護施設の公開情報検索とメモ管理

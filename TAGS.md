@@ -3,7 +3,7 @@
 タグ名をクリックすると、そのタグのコネクタが開きます。全件のアルファベット順一覧は [README.md](README.md)、機械可読データは [connectors.json](connectors.json) にあります。
 
 <details>
-<summary>海外（51件）</summary>
+<summary>海外（53件）</summary>
 
 - [$Distill Markets](https://www.distillmarkets.com/)｜米国のSEC提出書類・企業財務・株主データを調べる
 - [Akechi](https://akechi.net/)｜日本食などのカタログから買い物、米国配送の見積もりと決済
@@ -50,11 +50,13 @@
 - [Starbucks](https://www.starbucks.com/)｜商品のおすすめ、ピックアップ注文、スターバックスカードへのチャージ（米国）
 - [StayVisible](https://www.stayvisible.io/)｜コスタリカ・サマラのバケーションレンタル検索
 - [Sweetgreen](https://www.sweetgreen.com/menu/)｜米国のサラダ店の注文
+- [Swiggy](https://www.swiggy.com/)｜食事の配達注文、食品購入、店内予約とイベントチケット（インド）
 - [Tern Australian Visa Info](https://ternvisa.com/)｜豪州ビザの処理期間・費用・政策更新
 - [TIX – theatre and live event ticket deals](https://tix.com.au/)｜演劇・ライブのチケット割引情報（豪州）
 - [Total Parks](https://totalparks.com.au/)｜ホリデーパークの空き・料金検索（豪州）
 - [Walmart](https://www.walmart.com/)｜米国の通販・カート・注文
 - [Zocdoc](https://www.zocdoc.com/)｜医師の検索・予約、保険適用・控除額の確認（米国）
+- [Zomato](https://www.zomato.com/)｜近くのレストラン検索、メニュー確認と配達注文（インド）
 - [覓安居 Meang](https://meang.tw/)｜台湾の介護施設の公開情報検索とメモ管理
 
 </details>
@@ -146,7 +148,7 @@
 </details>
 
 <details>
-<summary>食品（22件）</summary>
+<summary>食品（24件）</summary>
 
 - [Careem](https://www.careem.com/)｜食品・日用品・荷物の配達（中東・北アフリカ・南アジア）
 - [Carrefour](https://www.carrefour.fr/services/courses-en-ligne)｜フランスのカルフールで食料品の宅配・Drive受け取りの買い物
@@ -169,7 +171,9 @@
 - [Rappi](https://www.rappi.com/)｜フードデリバリー（メキシコ）
 - [Starbucks](https://www.starbucks.com/)｜商品のおすすめ、ピックアップ注文、スターバックスカードへのチャージ（米国）
 - [Sweetgreen](https://www.sweetgreen.com/menu/)｜米国のサラダ店の注文
+- [Swiggy](https://www.swiggy.com/)｜食事の配達注文、食品購入、店内予約とイベントチケット（インド）
 - [The Meal Plan Vault](https://www.mealplanvault.com/)｜レシピ・献立・パントリー・買い物リストの連動管理
+- [Zomato](https://www.zomato.com/)｜近くのレストラン検索、メニュー確認と配達注文（インド）
 
 </details>
 
