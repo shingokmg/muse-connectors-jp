@@ -3,8 +3,8 @@
     "title": "Muse コネクタ一覧（非公式・観測記録）",
     "about": "AIエージェント「Muse」で接続できるコネクタを、1人のユーザーの環境で毎日確認して記録した非公式の一覧です。Meta公式のものではなく、各サービスとも無関係です。表示内容はアカウント・地域・アプリのバージョンによって異なる場合があります。この一覧は日本のアカウントで表示を確認した記録であり、カタログに表示されることと、各サービスが日本で利用できることは別です。利用可否は各サービスの公式情報で確認してください。",
     "maintainer": "Shingo Kumagai (@shingokmg)",
-    "last_checked": "2026-12-17",
-    "count": 349,
+    "last_checked": "2026-12-19",
+    "count": 360,
     "organization": "カテゴリは設けず、アルファベット順の一覧にタグを複数付与して整理しています。",
     "tag_rule": "タグは用途の大分類のみで、1件に1〜4個を目安に付けています。地域は表示タグでは「海外」に一本化し、具体的な地域は各コネクタの説明と regions 欄に記載しています。「海外」は、その地域の店舗・制度・市場を対象とする日本以外のサービスであることを示します。日本から利用できるかどうかを示すものではなく、「海外」タグがないことも日本で利用できる保証にはなりません。",
     "excluded_note": "テスト専用と判断したコネクタは公開リストから除外しています。",
@@ -478,6 +478,29 @@
           "Swiggy",
           "Zomato"
         ]
+      },
+      {
+        "date": "2026-12-18",
+        "count": 355,
+        "added": [
+          "Coinbase",
+          "Mercari",
+          "Meta AI",
+          "Ontopo",
+          "Robinhood",
+          "Uber Eats"
+        ]
+      },
+      {
+        "date": "2026-12-19",
+        "count": 360,
+        "added": [
+          "Bayut",
+          "Gett rides",
+          "Jinko",
+          "myAster",
+          "Turo"
+        ]
       }
     ]
   },
@@ -812,6 +835,21 @@
       "first_seen": "2026-11-22"
     },
     {
+      "id": "bayut",
+      "name": "Bayut",
+      "description_ja": "売買・賃貸・未完成物件の検索（UAE）",
+      "description_en": "Search homes for sale, rent, and off-plan (UAE)",
+      "tags": [
+        "住まい",
+        "海外"
+      ],
+      "url": "https://www.bayut.com/",
+      "first_seen": "2026-12-19",
+      "regions": [
+        "中東"
+      ]
+    },
+    {
       "id": "beehiiv",
       "name": "Beehiiv",
       "description_ja": "ニュースレターの配信・管理",
@@ -1121,6 +1159,17 @@
       ],
       "url": "https://clutch.co/get-matched/web-developers",
       "first_seen": "2026-11-18"
+    },
+    {
+      "id": "coinbase",
+      "name": "Coinbase",
+      "description_ja": "暗号資産の残高・価格・注文の確認と売買注文",
+      "description_en": "Check crypto balances, prices, and orders, and place buy or sell orders",
+      "tags": [
+        "投資"
+      ],
+      "url": "https://www.coinbase.com/",
+      "first_seen": "2026-12-18"
     },
     {
       "id": "connily",
@@ -1759,6 +1808,17 @@
       "first_seen": "2026-11-22"
     },
     {
+      "id": "gett_rides",
+      "name": "Gett rides",
+      "description_ja": "タクシーの料金見積もり・クラス比較・予約",
+      "description_en": "Get taxi fare estimates, compare ride classes, and book rides",
+      "tags": [
+        "旅行"
+      ],
+      "url": "https://gett.com/",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "gift_genius",
       "name": "Gift Genius",
       "description_ja": "興味・場面・予算別のギフト提案",
@@ -2317,6 +2377,17 @@
       "first_seen": "2026-11-18"
     },
     {
+      "id": "jinko",
+      "name": "Jinko",
+      "description_ja": "航空券の検索・予約・支払い",
+      "description_en": "Search flights, compare fares, and book and pay for trips",
+      "tags": [
+        "旅行"
+      ],
+      "url": "https://gojinko.com/",
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "justpark",
       "name": "JustPark",
       "description_ja": "駐車場の検索（英国）",
@@ -2670,6 +2741,20 @@
       "first_seen": "2026-12-09"
     },
     {
+      "id": "mercari_inc",
+      "name": "Mercari",
+      "description_ja": "フリマの出品検索と、好みに合う商品の監視（日本）",
+      "description_en": "Search flea-market listings and watch for items matching your taste (Japan)",
+      "tags": [
+        "ショッピング"
+      ],
+      "url": "https://jp.mercari.com/",
+      "first_seen": "2026-12-18",
+      "regions": [
+        "日本"
+      ]
+    },
+    {
       "id": "mercury",
       "name": "Mercury",
       "description_ja": "Mercuryの財務データ・予算・支払い管理",
@@ -2690,6 +2775,17 @@
       ],
       "url": "https://www.messenger.com/",
       "first_seen": "2026-11-15"
+    },
+    {
+      "id": "meta_ai",
+      "name": "Meta AI",
+      "description_ja": "最近のMeta AIチャットと、その中のファイルの読み取り",
+      "description_en": "Read your recent Meta AI chats and the files in them",
+      "tags": [
+        "メッセージ"
+      ],
+      "url": null,
+      "first_seen": "2026-12-18"
     },
     {
       "id": "meta_ads",
@@ -2723,6 +2819,22 @@
       ],
       "url": "https://www.meta.com/help/superintelligence/1149305437517250/",
       "first_seen": "2026-11-15"
+    },
+    {
+      "id": "myaster",
+      "name": "myAster",
+      "description_ja": "スキンケア・ヘアケア・ウェルネス商品の検索（UAE）",
+      "description_en": "Search skincare, haircare, and wellness products (UAE)",
+      "tags": [
+        "ショッピング",
+        "健康",
+        "海外"
+      ],
+      "url": "https://www.myaster.com/",
+      "first_seen": "2026-12-19",
+      "regions": [
+        "中東"
+      ]
     },
     {
       "id": "myprotein",
@@ -2834,6 +2946,21 @@
       ],
       "url": "https://onsa.ai/",
       "first_seen": "2026-12-09"
+    },
+    {
+      "id": "ontopo",
+      "name": "Ontopo",
+      "description_ja": "レストランの検索・予約・順番待ち（イスラエル）",
+      "description_en": "Find restaurants, book tables, and join waitlists (Israel)",
+      "tags": [
+        "食品",
+        "海外"
+      ],
+      "url": "https://ontopo.com/en",
+      "first_seen": "2026-12-18",
+      "regions": [
+        "イスラエル"
+      ]
     },
     {
       "id": "opendoor",
@@ -3374,6 +3501,21 @@
       ],
       "url": "https://revup.com/",
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "robinhood_mcp",
+      "name": "Robinhood",
+      "description_ja": "口座・保有・注文の確認と、株式・オプション・暗号資産の注文（米国）",
+      "description_en": "Check accounts, positions, and orders, and trade stocks, options, and crypto (United States)",
+      "tags": [
+        "投資",
+        "海外"
+      ],
+      "url": "https://robinhood.com/",
+      "first_seen": "2026-12-18",
+      "regions": [
+        "米国"
+      ]
     },
     {
       "id": "royalbook",
@@ -4213,6 +4355,22 @@
       "first_seen": "2026-12-09"
     },
     {
+      "id": "turo",
+      "name": "Turo",
+      "description_ja": "カーシェアの検索・見積もり・予約（米国・カナダ）",
+      "description_en": "Search, quote, and book shared cars (United States and Canada)",
+      "tags": [
+        "旅行",
+        "海外"
+      ],
+      "url": "https://turo.com/",
+      "first_seen": "2026-12-19",
+      "regions": [
+        "米国",
+        "カナダ"
+      ]
+    },
+    {
       "id": "typeform",
       "name": "Typeform",
       "description_ja": "フォーム・アンケートの作成",
@@ -4233,6 +4391,17 @@
       ],
       "url": "https://www.uber.com/us/en/item-delivery/",
       "first_seen": "2026-11-15"
+    },
+    {
+      "id": "uber_eats",
+      "name": "Uber Eats",
+      "description_ja": "配達・持ち帰りの店と料理の検索と注文",
+      "description_en": "Find restaurants and meals for delivery or pickup, and place orders",
+      "tags": [
+        "食品"
+      ],
+      "url": "https://www.ubereats.com/",
+      "first_seen": "2026-12-18"
     },
     {
       "id": "ucp",

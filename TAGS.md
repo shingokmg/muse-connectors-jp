@@ -3,13 +3,14 @@
 タグ名をクリックすると、そのタグのコネクタが開きます。全件のアルファベット順一覧は [README.md](README.md)、機械可読データは [connectors.json](connectors.json) にあります。
 
 <details>
-<summary>海外（53件）</summary>
+<summary>海外（58件）</summary>
 
 - [$Distill Markets](https://www.distillmarkets.com/)｜米国のSEC提出書類・企業財務・株主データを調べる
 - [Akechi](https://akechi.net/)｜日本食などのカタログから買い物、米国配送の見積もりと決済
 - [AmPac](https://ampac.com/)｜事業ローンの選択肢と申込準備の確認（米国）
 - [Argos](https://www.argos.co.uk/features/about)｜英国の通販・在庫確認
 - [Arthr](https://www.arthr.com.au/)｜住宅ローン相談（借入可能額・印紙税・借り換えなど、豪州）
+- [Bayut](https://www.bayut.com/)｜売買・賃貸・未完成物件の検索（UAE）
 - [Boulanger](https://www.boulanger.com/)｜フランスの家電量販Boulangerの商品検索・比較
 - [Careem](https://www.careem.com/)｜食品・日用品・荷物の配達（中東・北アフリカ・南アジア）
 - [Carrefour](https://www.carrefour.fr/services/courses-en-ligne)｜フランスのカルフールで食料品の宅配・Drive受け取りの買い物
@@ -35,8 +36,10 @@
 - [KakaoPay](https://www.kakaopay.com/)｜対応チェックアウトでKakaoPayアカウントによる支払い（韓国）
 - [Lugg](https://lugg.com/)｜米国のオンデマンド引越しの見積もり・予約・キャンセル
 - [Lulu Hypermarket](https://www.luluhypermarket.com/)｜食品・日用品の検索、価格・ポイント確認、カゴ作成とチェックアウト（中東）
+- [myAster](https://www.myaster.com/)｜スキンケア・ヘアケア・ウェルネス商品の検索（UAE）
 - [Myrealtrip](https://www.myrealtrip.com/)｜航空券・宿泊・ツアー・アクティビティの検索（韓国）
 - [NYC RSVPs](https://www.nycrsvps.com/)｜NYCレストランの予約タイミング調査
+- [Ontopo](https://ontopo.com/en)｜レストランの検索・予約・順番待ち（イスラエル）
 - [ORS Clean](https://orsclean.com/)｜外壁清掃サービスの検索と見積もり依頼（米国）
 - [Ozvermont Southern Vermont Stays](https://www.southernvermontstays.com/)｜バーモント南部の宿泊検索・予約（米国）
 - [PCExpress](https://www.pcexpress.ca/pickup)｜食料品の買い物（カナダ）
@@ -44,6 +47,7 @@
 - [Prophecy AI](https://prophecyai.app/)｜MLB・NFL・NBA・NHLの成績・順位・スタッツ（米国）
 - [Rappi](https://www.rappi.com/)｜フードデリバリー（メキシコ）
 - [RentRadar](https://rentradar.ai/)｜賃貸物件の検索・比較（カナダ）
+- [Robinhood](https://robinhood.com/)｜口座・保有・注文の確認と、株式・オプション・暗号資産の注文（米国）
 - [SentiSense](https://sentisense.ai/)｜米国株・ETFの株価・センチメント調査
 - [Shopee](https://shopee.com/)｜商品検索・出品確認・注文価格の見積もりができるEC（東南アジア）
 - [Spill: Singapore Deals](https://spill.sg/)｜シンガポールのセール・お得情報
@@ -54,6 +58,7 @@
 - [Tern Australian Visa Info](https://ternvisa.com/)｜豪州ビザの処理期間・費用・政策更新
 - [TIX – theatre and live event ticket deals](https://tix.com.au/)｜演劇・ライブのチケット割引情報（豪州）
 - [Total Parks](https://totalparks.com.au/)｜ホリデーパークの空き・料金検索（豪州）
+- [Turo](https://turo.com/)｜カーシェアの検索・見積もり・予約（米国・カナダ）
 - [Walmart](https://www.walmart.com/)｜米国の通販・カート・注文
 - [Zocdoc](https://www.zocdoc.com/)｜医師の検索・予約、保険適用・控除額の確認（米国）
 - [Zomato](https://www.zomato.com/)｜近くのレストラン検索、メニュー確認と配達注文（インド）
@@ -62,7 +67,7 @@
 </details>
 
 <details>
-<summary>ショッピング（38件）</summary>
+<summary>ショッピング（40件）</summary>
 
 - [Akechi](https://akechi.net/)｜日本食などのカタログから買い物、米国配送の見積もりと決済
 - [Argos](https://www.argos.co.uk/features/about)｜英国の通販・在庫確認
@@ -85,6 +90,8 @@
 - [Kavak](https://www.kavak.com/mx)｜中古車の検索
 - [LOOKFANTASTIC](https://www.lookfantastic.com/)｜美容品の通販
 - [Lulu Hypermarket](https://www.luluhypermarket.com/)｜食品・日用品の検索、価格・ポイント確認、カゴ作成とチェックアウト（中東）
+- [Mercari](https://jp.mercari.com/)｜フリマの出品検索と、好みに合う商品の監視（日本）
+- [myAster](https://www.myaster.com/)｜スキンケア・ヘアケア・ウェルネス商品の検索（UAE）
 - [MYPROTEIN](https://www.myprotein.jp/)｜サプリメント・スポーツ用品
 - [Piki](https://piki.mx/como-funciona)｜メキシコの中古品マーケットでの売買
 - [POD Benchmark](https://podbenchmark.com/)｜プリントオンデマンド商品・業者の比較
@@ -106,7 +113,7 @@
 </details>
 
 <details>
-<summary>旅行（36件）</summary>
+<summary>旅行（39件）</summary>
 
 - [2LNR](https://2lnr.com/)｜航空券のアップグレード空席や特典航空券の空きを探す
 - [Agoda](https://www.agoda.com/en-in/flights/world.html)｜宿泊施設・航空券・現地体験の検索
@@ -121,7 +128,9 @@
 - [Expedia](https://www.expedia.com)｜宿泊施設の検索・予約
 - [FlightAware](https://www.flightaware.com/)｜フライトの追跡
 - [GarageScout](https://www.garagescout.ai/)｜中古車の販売情報・成約履歴・車歴調査
+- [Gett rides](https://gett.com/)｜タクシーの料金見積もり・クラス比較・予約
 - [Google Travel](https://www.google.com/travel/hotels)｜Google Hotelsの宿泊先アドレスを作成し、エリアのホテルや各サイトの料金を調べる
+- [Jinko](https://gojinko.com/)｜航空券の検索・予約・支払い
 - [JustPark](https://www.justpark.com/how-it-works)｜駐車場の検索（英国）
 - [Kavak](https://www.kavak.com/mx)｜中古車の検索
 - [Klook](https://www.klook.com/)｜観光・テーマパークのチケット、ツアー、鉄道パス、eSIM、ホテルの検索・予約
@@ -142,13 +151,14 @@
 - [Trip.com](https://www.trip.com/)｜ホテル検索・料金比較と、承認したプランの予約
 - [Trvlrr](https://trvlrr.app/)｜旅行の計画と整理
 - [Turkish Airlines](https://www.turkishairlines.com/)｜ターキッシュ エアラインズの便検索・運行状況・予約確認
+- [Turo](https://turo.com/)｜カーシェアの検索・見積もり・予約（米国・カナダ）
 - [Wander](https://www.wander.com/)｜Wanderの宿泊施設の検索と料金比較
 - [Wigoo](https://getwigoo.com/)｜世界の旅行用eSIMプランの比較
 
 </details>
 
 <details>
-<summary>食品（24件）</summary>
+<summary>食品（26件）</summary>
 
 - [Careem](https://www.careem.com/)｜食品・日用品・荷物の配達（中東・北アフリカ・南アジア）
 - [Carrefour](https://www.carrefour.fr/services/courses-en-ligne)｜フランスのカルフールで食料品の宅配・Drive受け取りの買い物
@@ -162,6 +172,7 @@
 - [Kukini](https://kukiniapp.com/)｜献立・レシピ・買い物リストの管理
 - [Lulu Hypermarket](https://www.luluhypermarket.com/)｜食品・日用品の検索、価格・ポイント確認、カゴ作成とチェックアウト（中東）
 - [NYC RSVPs](https://www.nycrsvps.com/)｜NYCレストランの予約タイミング調査
+- [Ontopo](https://ontopo.com/en)｜レストランの検索・予約・順番待ち（イスラエル）
 - [OpenTable](https://www.opentable.jp/)｜レストランの予約
 - [Pantry Persona](https://www.pantrypersona.com/features)｜食品庫・献立・買い物リストの管理
 - [Pantryfy](https://pantryfy.ai/)｜食品庫・賞味期限・献立の管理
@@ -173,7 +184,35 @@
 - [Sweetgreen](https://www.sweetgreen.com/menu/)｜米国のサラダ店の注文
 - [Swiggy](https://www.swiggy.com/)｜食事の配達注文、食品購入、店内予約とイベントチケット（インド）
 - [The Meal Plan Vault](https://www.mealplanvault.com/)｜レシピ・献立・パントリー・買い物リストの連動管理
+- [Uber Eats](https://www.ubereats.com/)｜配達・持ち帰りの店と料理の検索と注文
 - [Zomato](https://www.zomato.com/)｜近くのレストラン検索、メニュー確認と配達注文（インド）
+
+</details>
+
+<details>
+<summary>健康（21件）</summary>
+
+- Allergen Detector｜食品・化粧品の成分表示を家族のアレルギーと照合する
+- [Apple Health](https://www.apple.com/health/)｜iPhoneの健康データ
+- [Babia](https://babia.app/)｜赤ちゃんの授乳・おむつ・睡眠などの記録と振り返り
+- Body Trainer｜カロリー・栄養の記録とトレーニング管理
+- [Eight Sleep](https://www.eightsleep.com)｜睡眠データ・Podの設定・アラーム管理
+- [Enshape](https://enshapeapp.com/)｜食事日記と栄養管理
+- [Flow State Endurance](https://www.reachflowstate.ai/)｜トレーニングカレンダー・レース・回復管理
+- [freddy.coach](https://freddy.coach/)｜健康アプリを連携して健康履歴を一元管理
+- [Function Health](https://www.functionhealth.com/)｜血液検査の結果確認
+- [Health Connect](https://developer.android.com/health-and-fitness/health-connect)｜Androidの健康データ
+- [HealthEx](https://www.healthex.io/)｜医療記録の確認
+- [Kaizer](https://kaizer.app/)｜パーソナルトレーナー向けの顧客・ルーティン・決済管理
+- [MoveMate](https://movemate.app/ai)｜筋トレの記録・メニュー管理
+- [myAster](https://www.myaster.com/)｜スキンケア・ヘアケア・ウェルネス商品の検索（UAE）
+- [Peloton](https://www.onepeloton.com/)｜ワークアウトの検索
+- [PetHubble](https://pethubble.com/)｜犬猫の健康・投薬・通院の記録管理
+- [TrainingDojo](https://trainingdojo.app/)｜トレーニング計画・履歴・ウェルネス管理
+- [Withings](https://www.withings.com/en-us)｜体重・血圧・睡眠の記録
+- [Workouter](https://workouter.co/)｜ワークアウト作成とApple Watchへの配信
+- [Zocdoc](https://www.zocdoc.com/)｜医師の検索・予約、保険適用・控除額の確認（米国）
+- [覓安居 Meang](https://meang.tw/)｜台湾の介護施設の公開情報検索とメモ管理
 
 </details>
 
@@ -227,32 +266,6 @@
 - [Spreeflo](https://spreeflo.com/)｜マーケティング・CRMデータの分析・管理
 - TAI - Ecosistema Inteligente｜加盟店の活動確認とキャンペーン管理
 - [TestBunny](https://www.testbunny.ai/)｜ストアのA/Bテスト・改善レビュー
-
-</details>
-
-<details>
-<summary>健康（20件）</summary>
-
-- Allergen Detector｜食品・化粧品の成分表示を家族のアレルギーと照合する
-- [Apple Health](https://www.apple.com/health/)｜iPhoneの健康データ
-- [Babia](https://babia.app/)｜赤ちゃんの授乳・おむつ・睡眠などの記録と振り返り
-- Body Trainer｜カロリー・栄養の記録とトレーニング管理
-- [Eight Sleep](https://www.eightsleep.com)｜睡眠データ・Podの設定・アラーム管理
-- [Enshape](https://enshapeapp.com/)｜食事日記と栄養管理
-- [Flow State Endurance](https://www.reachflowstate.ai/)｜トレーニングカレンダー・レース・回復管理
-- [freddy.coach](https://freddy.coach/)｜健康アプリを連携して健康履歴を一元管理
-- [Function Health](https://www.functionhealth.com/)｜血液検査の結果確認
-- [Health Connect](https://developer.android.com/health-and-fitness/health-connect)｜Androidの健康データ
-- [HealthEx](https://www.healthex.io/)｜医療記録の確認
-- [Kaizer](https://kaizer.app/)｜パーソナルトレーナー向けの顧客・ルーティン・決済管理
-- [MoveMate](https://movemate.app/ai)｜筋トレの記録・メニュー管理
-- [Peloton](https://www.onepeloton.com/)｜ワークアウトの検索
-- [PetHubble](https://pethubble.com/)｜犬猫の健康・投薬・通院の記録管理
-- [TrainingDojo](https://trainingdojo.app/)｜トレーニング計画・履歴・ウェルネス管理
-- [Withings](https://www.withings.com/en-us)｜体重・血圧・睡眠の記録
-- [Workouter](https://workouter.co/)｜ワークアウト作成とApple Watchへの配信
-- [Zocdoc](https://www.zocdoc.com/)｜医師の検索・予約、保険適用・控除額の確認（米国）
-- [覓安居 Meang](https://meang.tw/)｜台湾の介護施設の公開情報検索とメモ管理
 
 </details>
 
@@ -330,6 +343,26 @@
 </details>
 
 <details>
+<summary>住まい（14件）</summary>
+
+- [Bayut](https://www.bayut.com/)｜売買・賃貸・未完成物件の検索（UAE）
+- [dubizzle](https://uae.dubizzle.com/)｜中古車・不動産・求人・サービスの検索と出品者への連絡（UAE）
+- [Engentfy Cadence](https://engentfy.com/)｜米不動産エージェント向け案件・リード管理
+- [Find a Pro](https://findaprohub.com)｜米国の住宅サービス業者の検索・資格確認
+- [GroundQuote](https://www.groundquote.com/)｜米国のフェンス業者の検索・見積もり
+- [Ilu Rennik](https://www.ilurennik.com/product)｜保険・書類など人生の重要情報を保管する個人金庫
+- [Life360](https://www.life360.com/)｜家族の位置情報・滞在・移動・バッテリー確認
+- [Manifest](https://manifestme.me/)｜自宅の持ち物・保証・資産価値の在庫管理
+- [Opendoor](https://www.opendoor.com/how-it-works-buy)｜住宅の査定・売却比較
+- [ORS Clean](https://orsclean.com/)｜外壁清掃サービスの検索と見積もり依頼（米国）
+- [Philips Hue](https://www.philips-hue.com/en-us/products/smart-led-lighting)｜スマート照明の操作
+- [RentRadar](https://rentradar.ai/)｜賃貸物件の検索・比較（カナダ）
+- [ReScale](https://rescalecrm.com/)｜不動産リードとワークスペース記録の管理
+- [SalonRenter for Muse](https://salonrenter.com/)｜美容・理容向けサロン物件の検索と見学依頼
+
+</details>
+
+<details>
 <summary>営業（13件）</summary>
 
 - [Arketa](https://www.arketa.com/features)｜スタジオ経営の質問応答・売上・KPI・顧客管理
@@ -345,25 +378,6 @@
 - [RoyalBook](https://www.royalbookapp.com/)｜理容師の予約・顧客・売上・レビュー管理
 - [Salesforce](https://www.salesforce.com/)｜CRMデータへの質問と操作（商談・活動の確認など）
 - [Xevol](https://xevol.com/)｜企業・連絡先・商談の検索と管理
-
-</details>
-
-<details>
-<summary>住まい（13件）</summary>
-
-- [dubizzle](https://uae.dubizzle.com/)｜中古車・不動産・求人・サービスの検索と出品者への連絡（UAE）
-- [Engentfy Cadence](https://engentfy.com/)｜米不動産エージェント向け案件・リード管理
-- [Find a Pro](https://findaprohub.com)｜米国の住宅サービス業者の検索・資格確認
-- [GroundQuote](https://www.groundquote.com/)｜米国のフェンス業者の検索・見積もり
-- [Ilu Rennik](https://www.ilurennik.com/product)｜保険・書類など人生の重要情報を保管する個人金庫
-- [Life360](https://www.life360.com/)｜家族の位置情報・滞在・移動・バッテリー確認
-- [Manifest](https://manifestme.me/)｜自宅の持ち物・保証・資産価値の在庫管理
-- [Opendoor](https://www.opendoor.com/how-it-works-buy)｜住宅の査定・売却比較
-- [ORS Clean](https://orsclean.com/)｜外壁清掃サービスの検索と見積もり依頼（米国）
-- [Philips Hue](https://www.philips-hue.com/en-us/products/smart-led-lighting)｜スマート照明の操作
-- [RentRadar](https://rentradar.ai/)｜賃貸物件の検索・比較（カナダ）
-- [ReScale](https://rescalecrm.com/)｜不動産リードとワークスペース記録の管理
-- [SalonRenter for Muse](https://salonrenter.com/)｜美容・理容向けサロン物件の検索と見学依頼
 
 </details>
 
@@ -400,6 +414,23 @@
 - [The Prompting Company](https://promptingco.com/)｜AI検索での自社製品の言及・評価分析
 - [vidIQ](https://vidiq.com/)｜YouTubeの分析・調査
 - [Vurbalize](https://vurbalize.ai/)｜Webチャットの成果・リード分析
+
+</details>
+
+<details>
+<summary>投資（11件）</summary>
+
+- [$Distill Markets](https://www.distillmarkets.com/)｜米国のSEC提出書類・企業財務・株主データを調べる
+- [Cadence Money](https://www.cadencemoney.com/)｜支出・予算・収入・投資の管理
+- [Coinbase](https://www.coinbase.com/)｜暗号資産の残高・価格・注文の確認と売買注文
+- [Crunchbase](https://about.crunchbase.com/data)｜企業情報の調査
+- [Financial Datasets](https://www.financialdatasets.ai)｜企業・市場データ（決算・株価・SEC書類）
+- [Glassnode](https://glassnode.com/)｜暗号資産の市場データ・オンチェーン指標・調査
+- [Instaport](https://instaport.ai/)｜ポートフォリオ・市場の調査・ニュース・決算
+- [Robinhood](https://robinhood.com/)｜口座・保有・注文の確認と、株式・オプション・暗号資産の注文（米国）
+- [SentiSense](https://sentisense.ai/)｜米国株・ETFの株価・センチメント調査
+- [StockLens](https://stocklens.com/)｜企業のスコアと分析
+- [Wendy](https://wendy.trade/)｜株式・指数のテクニカル・オプション分析
 
 </details>
 
@@ -471,21 +502,6 @@
 </details>
 
 <details>
-<summary>投資（9件）</summary>
-
-- [$Distill Markets](https://www.distillmarkets.com/)｜米国のSEC提出書類・企業財務・株主データを調べる
-- [Cadence Money](https://www.cadencemoney.com/)｜支出・予算・収入・投資の管理
-- [Crunchbase](https://about.crunchbase.com/data)｜企業情報の調査
-- [Financial Datasets](https://www.financialdatasets.ai)｜企業・市場データ（決算・株価・SEC書類）
-- [Glassnode](https://glassnode.com/)｜暗号資産の市場データ・オンチェーン指標・調査
-- [Instaport](https://instaport.ai/)｜ポートフォリオ・市場の調査・ニュース・決算
-- [SentiSense](https://sentisense.ai/)｜米国株・ETFの株価・センチメント調査
-- [StockLens](https://stocklens.com/)｜企業のスコアと分析
-- [Wendy](https://wendy.trade/)｜株式・指数のテクニカル・オプション分析
-
-</details>
-
-<details>
 <summary>学習（9件）</summary>
 
 - [CertArc](https://certarc.com/)｜CISSP等の資格試験対策・模擬問題・学習進捗
@@ -530,6 +546,20 @@
 </details>
 
 <details>
+<summary>メッセージ（8件）</summary>
+
+- [Buzzfy](https://buzzfy.co/)｜SNSアカウントの分析・投稿・メッセージ管理
+- [Filament](https://www.filament.dm)｜チャット・会話管理
+- [Instagram Messages](https://about.instagram.com/about-us/)｜InstagramのDM
+- [Messenger](https://www.messenger.com/)｜メッセージの送受信
+- Meta AI｜最近のMeta AIチャットと、その中のファイルの読み取り
+- [Slack](https://slack.com/features/team-chat)｜チームチャット
+- [Threads Messages](https://www.threads.com/)｜ThreadsのDM・メッセージリクエストの操作
+- [Zendesk](https://www.zendesk.com/)｜サポートチケットの検索・作成・返信、ヘルプセンター記事の編集
+
+</details>
+
+<details>
 <summary>自動化（7件）</summary>
 
 - [Agentman Skills](https://agentman.ai/agentskills)｜チームの再利用スキル集の管理・共有
@@ -539,19 +569,6 @@
 - [Super AI](https://getsupers.com/)｜ブラウザ自動化・Android操作などのAIエージェント連携
 - [Wavelength](https://wavelengthflow.com/)｜メモ・文字起こしから業務フロー図を作成
 - [Zapier](https://zapier.com/)｜アプリ間の自動連携
-
-</details>
-
-<details>
-<summary>メッセージ（7件）</summary>
-
-- [Buzzfy](https://buzzfy.co/)｜SNSアカウントの分析・投稿・メッセージ管理
-- [Filament](https://www.filament.dm)｜チャット・会話管理
-- [Instagram Messages](https://about.instagram.com/about-us/)｜InstagramのDM
-- [Messenger](https://www.messenger.com/)｜メッセージの送受信
-- [Slack](https://slack.com/features/team-chat)｜チームチャット
-- [Threads Messages](https://www.threads.com/)｜ThreadsのDM・メッセージリクエストの操作
-- [Zendesk](https://www.zendesk.com/)｜サポートチケットの検索・作成・返信、ヘルプセンター記事の編集
 
 </details>
 

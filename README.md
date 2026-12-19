@@ -8,7 +8,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 - テスト専用と判断したコネクタは掲載していません
 - この一覧は日本のアカウントで表示を確認した記録です。カタログに表示されることと、各サービスが日本で利用できることは別です。利用可否は各サービスの公式情報で確認してください
 
-最終確認日：2026年12月17日／掲載件数：349件
+最終確認日：2026年12月19日／掲載件数：360件
 
 ▶ **[絞り込み画面で探す（GitHub Pages）](https://shingokmg.github.io/muse-connectors-jp/)**：タグとキーワードでその場で絞り込めます
 
@@ -40,9 +40,9 @@ AIエージェント向けには [llms.txt](llms.txt)（プレーンテキスト
 
 記事・動画・レポートで件数や追加日を引用する場合は、出典としてこのリポジトリへのリンクを添えていただけると助かります。例：
 
-> 出典：Muse コネクタ一覧（非公式・観測記録）https://github.com/shingokmg/muse-connectors-jp （349件）
+> 出典：Muse コネクタ一覧（非公式・観測記録）https://github.com/shingokmg/muse-connectors-jp （360件）
 
-> Source: Muse Connectors Catalog (unofficial, daily observation) https://github.com/shingokmg/muse-connectors-jp (349 connectors)
+> Source: Muse Connectors Catalog (unofficial, daily observation) https://github.com/shingokmg/muse-connectors-jp (360 connectors)
 
 ## English summary
 
@@ -59,6 +59,8 @@ An unofficial, daily-updated catalog of the connectors shown in Meta's Muse app,
 
 | 日付 | 掲載件数 | 追加されたコネクタ |
 | --- | ---: | --- |
+| 2026年12月19日 | 360件 | Bayut、Gett rides、Jinko、myAster、Turo |
+| 2026年12月18日 | 355件 | Coinbase、Mercari、Meta AI、Ontopo、Robinhood、他1件 |
 | 2026年12月17日 | 349件 | Swiggy、Zomato |
 | 2026年12月16日 | 347件 | dubizzle、idealo |
 | 2026年12月15日 | 345件 | Trip.com |
@@ -85,14 +87,14 @@ An unofficial, daily-updated catalog of the connectors shown in Meta's Muse app,
 ```mermaid
 xychart-beta
   title "掲載件数の推移"
-  x-axis ["11/15", "11/17", "11/18", "11/21", "11/22", "11/24", "11/25", "11/26", "12/01", "12/04", "12/05", "12/07", "12/09", "12/10", "12/11", "12/12", "12/13", "12/15", "12/16", "12/17"]
-  y-axis "件数" 0 --> 350
-  line [88, 90, 112, 113, 142, 144, 150, 207, 208, 210, 214, 215, 337, 338, 342, 343, 344, 345, 347, 349]
+  x-axis ["11/15", "11/17", "11/18", "11/21", "11/22", "11/24", "11/25", "11/26", "12/01", "12/04", "12/05", "12/07", "12/09", "12/10", "12/11", "12/12", "12/13", "12/15", "12/16", "12/17", "12/18", "12/19"]
+  y-axis "件数" 0 --> 400
+  line [88, 90, 112, 113, 142, 144, 150, 207, 208, 210, 214, 215, 337, 338, 342, 343, 344, 345, 347, 349, 355, 360]
 ```
 
 ## タグ一覧
 
-海外（53件）、ショッピング（38件）、旅行（36件）、食品（24件）、SNS（21件）、マーケティング（20件）、健康（20件）、お金（20件）、タスク管理（19件）、開発（16件）、営業（13件）、住まい（13件）、メール（12件）、調査（12件）、デザイン（11件）、イベント（11件）、動画（11件）、配送（10件）、投資（9件）、学習（9件）、メモ（9件）、データ管理（8件）、自動化（7件）、メッセージ（7件）、予定（7件）、会議（7件）、文書（7件）、決済（7件）、音声（6件）、ファイル（6件）
+海外（58件）、ショッピング（40件）、旅行（39件）、食品（26件）、健康（21件）、SNS（21件）、マーケティング（20件）、お金（20件）、タスク管理（19件）、開発（16件）、住まい（14件）、営業（13件）、メール（12件）、調査（12件）、投資（11件）、デザイン（11件）、イベント（11件）、動画（11件）、配送（10件）、学習（9件）、メモ（9件）、データ管理（8件）、メッセージ（8件）、自動化（7件）、予定（7件）、会議（7件）、文書（7件）、決済（7件）、音声（6件）、ファイル（6件）
 
 「海外」タグは、その地域の店舗・制度・市場を対象とする日本以外のサービスであることを示します。具体的な地域は各コネクタの説明に記載しています。日本から利用できるかどうかを示すものではなく、「海外」タグがないことも日本で利用できる保証にはなりません。絞り込み画面では「海外」を除いて探すこともできます。
 
@@ -101,7 +103,7 @@ xychart-beta
 ## 一覧（アルファベット順）
 
 <details>
-<summary>全349件を開く</summary>
+<summary>全360件を開く</summary>
 
 - [$Distill Markets](https://www.distillmarkets.com/)｜米国のSEC提出書類・企業財務・株主データを調べる
 - [00Widget](https://00widget.com/)｜ウィジェットでのタスク進捗確認
@@ -131,6 +133,7 @@ xychart-beta
 - [AutoMotion](https://automotionapp.com/)｜近くの自動車ディーラー・整備・レンタカーの検索と予約
 - [Babia](https://babia.app/)｜赤ちゃんの授乳・おむつ・睡眠などの記録と振り返り
 - [Basecamp](https://basecamp.com/features)｜プロジェクト・タスク管理
+- [Bayut](https://www.bayut.com/)｜売買・賃貸・未完成物件の検索（UAE）
 - [Beehiiv](https://www.beehiiv.com)｜ニュースレターの配信・管理
 - [Boat Trips Club](https://boattripsclub.com/)｜ボートツアー・カタマラン・ヨットチャーターを探す
 - Body Trainer｜カロリー・栄養の記録とトレーニング管理
@@ -157,6 +160,7 @@ xychart-beta
 - [Close](https://close.com/overview-g2)｜営業パイプライン・リード・商談管理
 - [Cloudflare](https://www.cloudflare.com/en-gb/)｜ドキュメント検索・リソース管理
 - [Clutch](https://clutch.co/get-matched/web-developers)｜B2B事業者探し・口コミ・見積もり
+- [Coinbase](https://www.coinbase.com/)｜暗号資産の残高・価格・注文の確認と売買注文
 - [Connily](https://www.connily.ai/)｜ECブランドのSNS投稿管理と効果測定
 - [crosswalk](https://crosswalk.to/)｜メモ・受信箱・タスク・ファイルをAIツール間で同期
 - [Crunchbase](https://about.crunchbase.com/data)｜企業情報の調査
@@ -211,6 +215,7 @@ xychart-beta
 - [Gamma](https://gamma.app)｜スライド・資料の作成
 - [GarageScout](https://www.garagescout.ai/)｜中古車の販売情報・成約履歴・車歴調査
 - [GetMattered](https://getmattered.com/)｜求人探し・応募管理
+- [Gett rides](https://gett.com/)｜タクシーの料金見積もり・クラス比較・予約
 - [Gift Genius](https://www.giftgenius.io/)｜興味・場面・予算別のギフト提案
 - [GitHub](https://github.com)｜リポジトリ・Issue管理
 - [Glassnode](https://glassnode.com/)｜暗号資産の市場データ・オンチェーン指標・調査
@@ -258,6 +263,7 @@ xychart-beta
 - [Invitio](https://invitio.events/)｜デジタル招待状の作成と出欠・座席・受付管理
 - [IOConnex Document Converter](https://ioconnex.dev/)｜Webページ・PDF・画像・表計算のテキスト抽出と変換
 - [Jellypod](https://www.jellypod.com/)｜ポッドキャスト・動画の生成と公開管理
+- [Jinko](https://gojinko.com/)｜航空券の検索・予約・支払い
 - [JustPark](https://www.justpark.com/how-it-works)｜駐車場の検索（英国）
 - [Kaizer](https://kaizer.app/)｜パーソナルトレーナー向けの顧客・ルーティン・決済管理
 - [KakaoPay](https://www.kakaopay.com/)｜対応チェックアウトでKakaoPayアカウントによる支払い（韓国）
@@ -288,11 +294,14 @@ xychart-beta
 - [Manufact](https://manufact.com/platform/hosting)｜ホストするMCPサーバーの管理
 - [MeltFlex](https://www.meltflexai.com/cli)｜インテリアデザイン・3D家具モデルの生成
 - [Mempipe](https://www.mempipe.ai/)｜文書の検索・引用付き回答・SQL検索
+- [Mercari](https://jp.mercari.com/)｜フリマの出品検索と、好みに合う商品の監視（日本）
 - [Mercury](https://mercury.com/business-banking)｜Mercuryの財務データ・予算・支払い管理
 - [Messenger](https://www.messenger.com/)｜メッセージの送受信
+- Meta AI｜最近のMeta AIチャットと、その中のファイルの読み取り
 - [Meta Business Manager](https://business.facebook.com/)｜Facebook・Instagramの広告管理
 - [MoveMate](https://movemate.app/ai)｜筋トレの記録・メニュー管理
 - [Muse Mail](https://www.meta.com/help/superintelligence/1149305437517250/)｜Muse専用のメール
+- [myAster](https://www.myaster.com/)｜スキンケア・ヘアケア・ウェルネス商品の検索（UAE）
 - [MYPROTEIN](https://www.myprotein.jp/)｜サプリメント・スポーツ用品
 - [Myrealtrip](https://www.myrealtrip.com/)｜航空券・宿泊・ツアー・アクティビティの検索（韓国）
 - [NetworkOS](https://www.thenetworkos.com/)｜人脈グラフの検索・再会リマインド・紹介文の下書き
@@ -302,6 +311,7 @@ xychart-beta
 - [NYC RSVPs](https://www.nycrsvps.com/)｜NYCレストランの予約タイミング調査
 - [Omakase](https://www.omakasebiz.jp/)｜日本の企業データと名刺管理
 - [Onsa](https://onsa.ai/)｜見込み客開拓とアウトリーチの分析
+- [Ontopo](https://ontopo.com/en)｜レストランの検索・予約・順番待ち（イスラエル）
 - [Opendoor](https://www.opendoor.com/how-it-works-buy)｜住宅の査定・売却比較
 - [OpenTable](https://www.opentable.jp/)｜レストランの予約
 - [OpusClip](https://www.opus.pro/)｜SNS用ショート動画の作成
@@ -348,6 +358,7 @@ xychart-beta
 - [Replit](https://replit.com/)｜アプリの開発・公開
 - [ReScale](https://rescalecrm.com/)｜不動産リードとワークスペース記録の管理
 - [Revup](https://revup.com/)｜プレゼント企画・プロモーションの作成・管理
+- [Robinhood](https://robinhood.com/)｜口座・保有・注文の確認と、株式・オプション・暗号資産の注文（米国）
 - [RoyalBook](https://www.royalbookapp.com/)｜理容師の予約・顧客・売上・レビュー管理
 - [Runway](https://runway.com/)｜動画・画像の生成
 - [Ryanair](https://www.ryanair.com/)｜最安運賃・路線の検索と予約リンク
@@ -420,8 +431,10 @@ xychart-beta
 - [Trust & Will](https://trustandwill.com/)｜遺産計画の確認
 - [Trvlrr](https://trvlrr.app/)｜旅行の計画と整理
 - [Turkish Airlines](https://www.turkishairlines.com/)｜ターキッシュ エアラインズの便検索・運行状況・予約確認
+- [Turo](https://turo.com/)｜カーシェアの検索・見積もり・予約（米国・カナダ）
 - [Typeform](https://www.typeform.com/platform-overview)｜フォーム・アンケートの作成
 - [Uber (Courier)](https://www.uber.com/us/en/item-delivery/)｜Uberを利用した荷物の配送
+- [Uber Eats](https://www.ubereats.com/)｜配達・持ち帰りの店と料理の検索と注文
 - UCP｜Metaの商品カタログ経由での購入
 - [Vercel](https://vercel.com/)｜Webサイトの公開・運用
 - [vidIQ](https://vidiq.com/)｜YouTubeの分析・調査
