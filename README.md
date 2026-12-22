@@ -8,7 +8,7 @@ AIエージェント「Muse」で接続できるコネクタを、1人のユー�
 - テスト専用と判断したコネクタは掲載していません
 - この一覧は日本のアカウントで表示を確認した記録です。カタログに表示されることと、各サービスが日本で利用できることは別です。利用可否は各サービスの公式情報で確認してください
 
-最終確認日：2026年12月19日／掲載件数：360件
+最終確認日：2026年12月22日／掲載件数：362件
 
 ▶ **[絞り込み画面で探す（GitHub Pages）](https://shingokmg.github.io/muse-connectors-jp/)**：タグとキーワードでその場で絞り込めます
 
@@ -40,9 +40,9 @@ AIエージェント向けには [llms.txt](llms.txt)（プレーンテキスト
 
 記事・動画・レポートで件数や追加日を引用する場合は、出典としてこのリポジトリへのリンクを添えていただけると助かります。例：
 
-> 出典：Muse コネクタ一覧（非公式・観測記録）https://github.com/shingokmg/muse-connectors-jp （360件）
+> 出典：Muse コネクタ一覧（非公式・観測記録）https://github.com/shingokmg/muse-connectors-jp （362件）
 
-> Source: Muse Connectors Catalog (unofficial, daily observation) https://github.com/shingokmg/muse-connectors-jp (360 connectors)
+> Source: Muse Connectors Catalog (unofficial, daily observation) https://github.com/shingokmg/muse-connectors-jp (362 connectors)
 
 ## English summary
 
@@ -59,6 +59,7 @@ An unofficial, daily-updated catalog of the connectors shown in Meta's Muse app,
 
 | 日付 | 掲載件数 | 追加されたコネクタ |
 | --- | ---: | --- |
+| 2026年12月22日 | 362件 | NEWT、Viator |
 | 2026年12月19日 | 360件 | Bayut、Gett rides、Jinko、myAster、Turo |
 | 2026年12月18日 | 355件 | Coinbase、Mercari、Meta AI、Ontopo、Robinhood、他1件 |
 | 2026年12月17日 | 349件 | Swiggy、Zomato |
@@ -87,14 +88,14 @@ An unofficial, daily-updated catalog of the connectors shown in Meta's Muse app,
 ```mermaid
 xychart-beta
   title "掲載件数の推移"
-  x-axis ["11/15", "11/17", "11/18", "11/21", "11/22", "11/24", "11/25", "11/26", "12/01", "12/04", "12/05", "12/07", "12/09", "12/10", "12/11", "12/12", "12/13", "12/15", "12/16", "12/17", "12/18", "12/19"]
+  x-axis ["11/15", "11/17", "11/18", "11/21", "11/22", "11/24", "11/25", "11/26", "12/01", "12/04", "12/05", "12/07", "12/09", "12/10", "12/11", "12/12", "12/13", "12/15", "12/16", "12/17", "12/18", "12/19", "12/22"]
   y-axis "件数" 0 --> 400
-  line [88, 90, 112, 113, 142, 144, 150, 207, 208, 210, 214, 215, 337, 338, 342, 343, 344, 345, 347, 349, 355, 360]
+  line [88, 90, 112, 113, 142, 144, 150, 207, 208, 210, 214, 215, 337, 338, 342, 343, 344, 345, 347, 349, 355, 360, 362]
 ```
 
 ## タグ一覧
 
-海外（58件）、ショッピング（40件）、旅行（39件）、食品（26件）、健康（21件）、SNS（21件）、マーケティング（20件）、お金（20件）、タスク管理（19件）、開発（16件）、住まい（14件）、営業（13件）、メール（12件）、調査（12件）、投資（11件）、デザイン（11件）、イベント（11件）、動画（11件）、配送（10件）、学習（9件）、メモ（9件）、データ管理（8件）、メッセージ（8件）、自動化（7件）、予定（7件）、会議（7件）、文書（7件）、決済（7件）、音声（6件）、ファイル（6件）
+海外（58件）、旅行（41件）、ショッピング（40件）、食品（26件）、健康（21件）、SNS（21件）、マーケティング（20件）、お金（20件）、タスク管理（19件）、開発（16件）、住まい（14件）、営業（13件）、イベント（12件）、メール（12件）、調査（12件）、投資（11件）、デザイン（11件）、動画（11件）、配送（10件）、学習（9件）、メモ（9件）、データ管理（8件）、メッセージ（8件）、自動化（7件）、予定（7件）、会議（7件）、文書（7件）、決済（7件）、音声（6件）、ファイル（6件）
 
 「海外」タグは、その地域の店舗・制度・市場を対象とする日本以外のサービスであることを示します。具体的な地域は各コネクタの説明に記載しています。日本から利用できるかどうかを示すものではなく、「海外」タグがないことも日本で利用できる保証にはなりません。絞り込み画面では「海外」を除いて探すこともできます。
 
@@ -103,7 +104,7 @@ xychart-beta
 ## 一覧（アルファベット順）
 
 <details>
-<summary>全360件を開く</summary>
+<summary>全362件を開く</summary>
 
 - [$Distill Markets](https://www.distillmarkets.com/)｜米国のSEC提出書類・企業財務・株主データを調べる
 - [00Widget](https://00widget.com/)｜ウィジェットでのタスク進捗確認
@@ -305,6 +306,7 @@ xychart-beta
 - [MYPROTEIN](https://www.myprotein.jp/)｜サプリメント・スポーツ用品
 - [Myrealtrip](https://www.myrealtrip.com/)｜航空券・宿泊・ツアー・アクティビティの検索（韓国）
 - [NetworkOS](https://www.thenetworkos.com/)｜人脈グラフの検索・再会リマインド・紹介文の下書き
+- [NEWT](https://newt.net/)｜国内外ホテル・ツアーの検索と比較、予約確認（日本）
 - Nikky (日記習慣)｜日記と名言の記録・振り返り・整理
 - [Notion](https://www.notion.com/en-gb/product/wikis)｜メモ・データベース管理
 - [Novade](https://www.novade.net/)｜建設・現場向けフォーム・ワークフロー・ダッシュボード管理
@@ -437,6 +439,7 @@ xychart-beta
 - [Uber Eats](https://www.ubereats.com/)｜配達・持ち帰りの店と料理の検索と注文
 - UCP｜Metaの商品カタログ経由での購入
 - [Vercel](https://vercel.com/)｜Webサイトの公開・運用
+- [Viator](https://www.viator.com/)｜現地ツアー・アクティビティ・入場チケットの検索と予約
 - [vidIQ](https://vidiq.com/)｜YouTubeの分析・調査
 - [VODER](https://voder.ai/)｜Xero・QuickBooks等の会計データを平易な言葉で質問
 - [Vritto](https://vritto.app/)｜タスク・メモ・買い物リストなどの記録管理
