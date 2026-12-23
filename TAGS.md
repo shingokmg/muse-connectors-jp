@@ -3,7 +3,7 @@
 タグ名をクリックすると、そのタグのコネクタが開きます。全件のアルファベット順一覧は [README.md](README.md)、機械可読データは [connectors.json](connectors.json) にあります。
 
 <details>
-<summary>海外（58件）</summary>
+<summary>海外（60件）</summary>
 
 - [$Distill Markets](https://www.distillmarkets.com/)｜米国のSEC提出書類・企業財務・株主データを調べる
 - [Akechi](https://akechi.net/)｜日本食などのカタログから買い物、米国配送の見積もりと決済
@@ -36,8 +36,10 @@
 - [KakaoPay](https://www.kakaopay.com/)｜対応チェックアウトでKakaoPayアカウントによる支払い（韓国）
 - [Lugg](https://lugg.com/)｜米国のオンデマンド引越しの見積もり・予約・キャンセル
 - [Lulu Hypermarket](https://www.luluhypermarket.com/)｜食品・日用品の検索、価格・ポイント確認、カゴ作成とチェックアウト（中東）
+- [Magalu](https://www.magazineluiza.com.br/)｜商品検索・比較から注文完了まで、Pix払いの通販（ブラジル）
 - [myAster](https://www.myaster.com/)｜スキンケア・ヘアケア・ウェルネス商品の検索（UAE）
 - [Myrealtrip](https://www.myrealtrip.com/)｜航空券・宿泊・ツアー・アクティビティの検索（韓国）
+- [Nubank](https://nubank.com.br/)｜口座から企業宛てのPix請求を支払う（ブラジル）
 - [NYC RSVPs](https://www.nycrsvps.com/)｜NYCレストランの予約タイミング調査
 - [Ontopo](https://ontopo.com/en)｜レストランの検索・予約・順番待ち（イスラエル）
 - [ORS Clean](https://orsclean.com/)｜外壁清掃サービスの検索と見積もり依頼（米国）
@@ -114,7 +116,7 @@
 </details>
 
 <details>
-<summary>ショッピング（40件）</summary>
+<summary>ショッピング（41件）</summary>
 
 - [Akechi](https://akechi.net/)｜日本食などのカタログから買い物、米国配送の見積もりと決済
 - [Argos](https://www.argos.co.uk/features/about)｜英国の通販・在庫確認
@@ -137,6 +139,7 @@
 - [Kavak](https://www.kavak.com/mx)｜中古車の検索
 - [LOOKFANTASTIC](https://www.lookfantastic.com/)｜美容品の通販
 - [Lulu Hypermarket](https://www.luluhypermarket.com/)｜食品・日用品の検索、価格・ポイント確認、カゴ作成とチェックアウト（中東）
+- [Magalu](https://www.magazineluiza.com.br/)｜商品検索・比較から注文完了まで、Pix払いの通販（ブラジル）
 - [Mercari](https://jp.mercari.com/)｜フリマの出品検索と、好みに合う商品の監視（日本）
 - [myAster](https://www.myaster.com/)｜スキンケア・ヘアケア・ウェルネス商品の検索（UAE）
 - [MYPROTEIN](https://www.myprotein.jp/)｜サプリメント・スポーツ用品
@@ -219,6 +222,33 @@
 </details>
 
 <details>
+<summary>お金（21件）</summary>
+
+- [AmPac](https://ampac.com/)｜事業ローンの選択肢と申込準備の確認（米国）
+- [Arketa](https://www.arketa.com/features)｜スタジオ経営の質問応答・売上・KPI・顧客管理
+- [Arthr](https://www.arthr.com.au/)｜住宅ローン相談（借入可能額・印紙税・借り換えなど、豪州）
+- [Cadence Money](https://www.cadencemoney.com/)｜支出・予算・収入・投資の管理
+- [EstimateKit](https://estimatekit.com/)｜見積書・顧客・請求書の管理
+- [Fidexa](https://www.fidexa.tech/)｜事業の収支・取引・税務レポートの確認
+- [Finances (Plaid)](https://plaid.com/what-is-plaid/)｜銀行口座・カード・投資情報の確認
+- [Gusto](https://gusto.com/product/solutions/industry/tech)｜給与・ペイロールの情報確認
+- [Haven](https://havenwealth.au/)｜家計・予算・請求・貯蓄目標の管理（豪州、閲覧のみ）
+- [Mercury](https://mercury.com/business-banking)｜Mercuryの財務データ・予算・支払い管理
+- [Nubank](https://nubank.com.br/)｜口座から企業宛てのPix請求を支払う（ブラジル）
+- [PointBagel: Credit Card Rewards](https://pointbagel.com/)｜クレジットカードのポイント管理と最適なカード提案
+- [Pool](https://poolmoney.com/for/investments)｜残高・プール・デビットカードの管理
+- [QuickBooks](https://quickbooks.intuit.com/global/)｜会計・請求書・給与管理
+- [Seller Profit Doctor](https://sellerprofitdoctor.com/)｜Etsy・Shopify・Amazonセラー向けの利益診断・管理
+- SOS Invoice｜請求書・見積・入金・在庫・収支の管理
+- [Source Verified Tax by ai2fin](https://ai2fin.com/)｜出典付きの税務計算と税金・お金の管理（ai2fin）
+- [Trust & Will](https://trustandwill.com/)｜遺産計画の確認
+- [VODER](https://voder.ai/)｜Xero・QuickBooks等の会計データを平易な言葉で質問
+- [Xero](https://www.xero.com/)｜財務レポート・請求書・銀行取引の確認
+- [マネーフォワード ME](https://moneyforward.com/me)｜家計・資産の確認
+
+</details>
+
+<details>
 <summary>SNS（21件）</summary>
 
 - [Beehiiv](https://www.beehiiv.com)｜ニュースレターの配信・管理
@@ -268,32 +298,6 @@
 - [Spreeflo](https://spreeflo.com/)｜マーケティング・CRMデータの分析・管理
 - TAI - Ecosistema Inteligente｜加盟店の活動確認とキャンペーン管理
 - [TestBunny](https://www.testbunny.ai/)｜ストアのA/Bテスト・改善レビュー
-
-</details>
-
-<details>
-<summary>お金（20件）</summary>
-
-- [AmPac](https://ampac.com/)｜事業ローンの選択肢と申込準備の確認（米国）
-- [Arketa](https://www.arketa.com/features)｜スタジオ経営の質問応答・売上・KPI・顧客管理
-- [Arthr](https://www.arthr.com.au/)｜住宅ローン相談（借入可能額・印紙税・借り換えなど、豪州）
-- [Cadence Money](https://www.cadencemoney.com/)｜支出・予算・収入・投資の管理
-- [EstimateKit](https://estimatekit.com/)｜見積書・顧客・請求書の管理
-- [Fidexa](https://www.fidexa.tech/)｜事業の収支・取引・税務レポートの確認
-- [Finances (Plaid)](https://plaid.com/what-is-plaid/)｜銀行口座・カード・投資情報の確認
-- [Gusto](https://gusto.com/product/solutions/industry/tech)｜給与・ペイロールの情報確認
-- [Haven](https://havenwealth.au/)｜家計・予算・請求・貯蓄目標の管理（豪州、閲覧のみ）
-- [Mercury](https://mercury.com/business-banking)｜Mercuryの財務データ・予算・支払い管理
-- [PointBagel: Credit Card Rewards](https://pointbagel.com/)｜クレジットカードのポイント管理と最適なカード提案
-- [Pool](https://poolmoney.com/for/investments)｜残高・プール・デビットカードの管理
-- [QuickBooks](https://quickbooks.intuit.com/global/)｜会計・請求書・給与管理
-- [Seller Profit Doctor](https://sellerprofitdoctor.com/)｜Etsy・Shopify・Amazonセラー向けの利益診断・管理
-- SOS Invoice｜請求書・見積・入金・在庫・収支の管理
-- [Source Verified Tax by ai2fin](https://ai2fin.com/)｜出典付きの税務計算と税金・お金の管理（ai2fin）
-- [Trust & Will](https://trustandwill.com/)｜遺産計画の確認
-- [VODER](https://voder.ai/)｜Xero・QuickBooks等の会計データを平易な言葉で質問
-- [Xero](https://www.xero.com/)｜財務レポート・請求書・銀行取引の確認
-- [マネーフォワード ME](https://moneyforward.com/me)｜家計・資産の確認
 
 </details>
 
