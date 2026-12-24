@@ -69,7 +69,7 @@
 </details>
 
 <details>
-<summary>旅行（41件）</summary>
+<summary>旅行（42件）</summary>
 
 - [2LNR](https://2lnr.com/)｜航空券のアップグレード空席や特典航空券の空きを探す
 - [Agoda](https://www.agoda.com/en-in/flights/world.html)｜宿泊施設・航空券・現地体験の検索
@@ -85,6 +85,7 @@
 - [FlightAware](https://www.flightaware.com/)｜フライトの追跡
 - [GarageScout](https://www.garagescout.ai/)｜中古車の販売情報・成約履歴・車歴調査
 - [Gett rides](https://gett.com/)｜タクシーの料金見積もり・クラス比較・予約
+- [GetYourGuide](https://www.getyourguide.com/)｜ツアー・チケット・アクティビティの検索と空き・価格確認
 - [Google Travel](https://www.google.com/travel/hotels)｜Google Hotelsの宿泊先アドレスを作成し、エリアのホテルや各サイトの料金を調べる
 - [Jinko](https://gojinko.com/)｜航空券の検索・予約・支払い
 - [JustPark](https://www.justpark.com/how-it-works)｜駐車場の検索（英国）
@@ -195,7 +196,7 @@
 </details>
 
 <details>
-<summary>健康（21件）</summary>
+<summary>健康（22件）</summary>
 
 - Allergen Detector｜食品・化粧品の成分表示を家族のアレルギーと照合する
 - [Apple Health](https://www.apple.com/health/)｜iPhoneの健康データ
@@ -203,6 +204,7 @@
 - Body Trainer｜カロリー・栄養の記録とトレーニング管理
 - [Eight Sleep](https://www.eightsleep.com)｜睡眠データ・Podの設定・アラーム管理
 - [Enshape](https://enshapeapp.com/)｜食事日記と栄養管理
+- [FitXR](https://fitxr.com/)｜ブラウザで参加できるパーソナライズされたフィットネスクラス
 - [Flow State Endurance](https://www.reachflowstate.ai/)｜トレーニングカレンダー・レース・回復管理
 - [freddy.coach](https://freddy.coach/)｜健康アプリを連携して健康履歴を一元管理
 - [Function Health](https://www.functionhealth.com/)｜血液検査の結果確認
@@ -218,6 +220,33 @@
 - [Workouter](https://workouter.co/)｜ワークアウト作成とApple Watchへの配信
 - [Zocdoc](https://www.zocdoc.com/)｜医師の検索・予約、保険適用・控除額の確認（米国）
 - [覓安居 Meang](https://meang.tw/)｜台湾の介護施設の公開情報検索とメモ管理
+
+</details>
+
+<details>
+<summary>マーケティング（21件）</summary>
+
+- [Adspirer Search Ads](https://www.adspirer.com/)｜検索広告の実績確認と広告アカウントの管理
+- [Ahrefs](https://ahrefs.com/use-cases/seo)｜SEO・検索順位の調査
+- [ASO Studio](https://asostudio.app/)｜App Store／Google PlayのASO・キーワード・競合調査
+- [Brix](https://brixsignage.com/)｜デジタルサイネージの管理・監視
+- [CutWrap](https://cutwrap.com/)｜コンテンツの承認待ち確認・広告下書き・SNS実績の確認
+- [Dream Render](https://dreamrender.com/faq)｜商品写真やアイデアから複数シーンの動画広告・SNS動画を作成
+- [HighLevel](https://www.gohighlevel.com/home-page-1784)｜CRM・顧客管理
+- [HubSpot](https://www.hubspot.com)｜キャンペーン計画・パイプライン分析
+- Interests｜興味関心と買い物の好みをMeta製品と共有し、表示をパーソナライズ
+- [Klaviyo](https://www.klaviyo.com/)｜メール・SMSマーケティング
+- [Lena](https://www.letlena.com/)｜Meta広告キャンペーンの管理とクリエイティブ分析
+- [Local Falcon](https://www.localfalcon.com/features)｜地域検索の順位調査・口コミ管理
+- [Meta Business Manager](https://business.facebook.com/)｜Facebook・Instagramの広告管理
+- [Poptin - Email Marketing & Pop Ups](https://www.poptin.com/)｜ニュースレターと登録フォームの効果測定
+- [Rankify](https://www.gorankify.com/)｜サイトのSEOスコア・順位・AI検索での見え方
+- [Revup](https://revup.com/)｜プレゼント企画・プロモーションの作成・管理
+- [Ryze AI](https://www.get-ryze.ai/about)｜広告費・マーケティングの分析・管理
+- [Sequenzy](https://www.sequenzy.com/)｜メールマーケティングのキャンペーン・配信管理
+- [Spreeflo](https://spreeflo.com/)｜マーケティング・CRMデータの分析・管理
+- TAI - Ecosistema Inteligente｜加盟店の活動確認とキャンペーン管理
+- [TestBunny](https://www.testbunny.ai/)｜ストアのA/Bテスト・改善レビュー
 
 </details>
 
@@ -272,32 +301,6 @@
 - [Threads](https://www.threads.com/)｜投稿・フィード
 - [Threads Messages](https://www.threads.com/)｜ThreadsのDM・メッセージリクエストの操作
 - [WoopSocial](https://woopsocial.com/)｜複数SNSへの投稿作成・予約・分析
-
-</details>
-
-<details>
-<summary>マーケティング（20件）</summary>
-
-- [Adspirer Search Ads](https://www.adspirer.com/)｜検索広告の実績確認と広告アカウントの管理
-- [Ahrefs](https://ahrefs.com/use-cases/seo)｜SEO・検索順位の調査
-- [ASO Studio](https://asostudio.app/)｜App Store／Google PlayのASO・キーワード・競合調査
-- [Brix](https://brixsignage.com/)｜デジタルサイネージの管理・監視
-- [CutWrap](https://cutwrap.com/)｜コンテンツの承認待ち確認・広告下書き・SNS実績の確認
-- [Dream Render](https://dreamrender.com/faq)｜商品写真やアイデアから複数シーンの動画広告・SNS動画を作成
-- [HighLevel](https://www.gohighlevel.com/home-page-1784)｜CRM・顧客管理
-- [HubSpot](https://www.hubspot.com)｜キャンペーン計画・パイプライン分析
-- [Klaviyo](https://www.klaviyo.com/)｜メール・SMSマーケティング
-- [Lena](https://www.letlena.com/)｜Meta広告キャンペーンの管理とクリエイティブ分析
-- [Local Falcon](https://www.localfalcon.com/features)｜地域検索の順位調査・口コミ管理
-- [Meta Business Manager](https://business.facebook.com/)｜Facebook・Instagramの広告管理
-- [Poptin - Email Marketing & Pop Ups](https://www.poptin.com/)｜ニュースレターと登録フォームの効果測定
-- [Rankify](https://www.gorankify.com/)｜サイトのSEOスコア・順位・AI検索での見え方
-- [Revup](https://revup.com/)｜プレゼント企画・プロモーションの作成・管理
-- [Ryze AI](https://www.get-ryze.ai/about)｜広告費・マーケティングの分析・管理
-- [Sequenzy](https://www.sequenzy.com/)｜メールマーケティングのキャンペーン・配信管理
-- [Spreeflo](https://spreeflo.com/)｜マーケティング・CRMデータの分析・管理
-- TAI - Ecosistema Inteligente｜加盟店の活動確認とキャンペーン管理
-- [TestBunny](https://www.testbunny.ai/)｜ストアのA/Bテスト・改善レビュー
 
 </details>
 
@@ -369,6 +372,25 @@
 </details>
 
 <details>
+<summary>イベント（13件）</summary>
+
+- [Agent Field Trip](https://agentfieldtrip.com/)｜アートや創作プロジェクトを巡る
+- [Eventory](https://eventory.ai/)｜チケットの一次・リセール市場の価格・在庫データ（閲覧のみ）
+- [Fever](https://www.feverup.com/)｜イベント・体験・会場の検索、映画の上映時間確認・予約（映画の上映時間は米国のみ）
+- [GetYourGuide](https://www.getyourguide.com/)｜ツアー・チケット・アクティビティの検索と空き・価格確認
+- [Invitio](https://invitio.events/)｜デジタル招待状の作成と出欠・座席・受付管理
+- [Klook](https://www.klook.com/)｜観光・テーマパークのチケット、ツアー、鉄道パス、eSIM、ホテルの検索・予約
+- [Luau](https://dev.luau.co/muse)｜友だちの予定を合わせて集まりを計画
+- [Luma](https://luma.com/)｜イベントの作成・管理
+- [PartyPal](https://partypal.social/)｜パーティーの計画・招待・予算管理
+- [Readezvous](https://www.readezvous.com/)｜読書会の本棚・投票・会合・出欠管理
+- [Ticketmaster](https://www.ticketmaster.com/ticketdeals)｜イベントチケットの検索
+- [TIX – theatre and live event ticket deals](https://tix.com.au/)｜演劇・ライブのチケット割引情報（豪州）
+- [Viator](https://www.viator.com/)｜現地ツアー・アクティビティ・入場チケットの検索と予約
+
+</details>
+
+<details>
 <summary>営業（13件）</summary>
 
 - [Arketa](https://www.arketa.com/features)｜スタジオ経営の質問応答・売上・KPI・顧客管理
@@ -384,24 +406,6 @@
 - [RoyalBook](https://www.royalbookapp.com/)｜理容師の予約・顧客・売上・レビュー管理
 - [Salesforce](https://www.salesforce.com/)｜CRMデータへの質問と操作（商談・活動の確認など）
 - [Xevol](https://xevol.com/)｜企業・連絡先・商談の検索と管理
-
-</details>
-
-<details>
-<summary>イベント（12件）</summary>
-
-- [Agent Field Trip](https://agentfieldtrip.com/)｜アートや創作プロジェクトを巡る
-- [Eventory](https://eventory.ai/)｜チケットの一次・リセール市場の価格・在庫データ（閲覧のみ）
-- [Fever](https://www.feverup.com/)｜イベント・体験・会場の検索、映画の上映時間確認・予約（映画の上映時間は米国のみ）
-- [Invitio](https://invitio.events/)｜デジタル招待状の作成と出欠・座席・受付管理
-- [Klook](https://www.klook.com/)｜観光・テーマパークのチケット、ツアー、鉄道パス、eSIM、ホテルの検索・予約
-- [Luau](https://dev.luau.co/muse)｜友だちの予定を合わせて集まりを計画
-- [Luma](https://luma.com/)｜イベントの作成・管理
-- [PartyPal](https://partypal.social/)｜パーティーの計画・招待・予算管理
-- [Readezvous](https://www.readezvous.com/)｜読書会の本棚・投票・会合・出欠管理
-- [Ticketmaster](https://www.ticketmaster.com/ticketdeals)｜イベントチケットの検索
-- [TIX – theatre and live event ticket deals](https://tix.com.au/)｜演劇・ライブのチケット割引情報（豪州）
-- [Viator](https://www.viator.com/)｜現地ツアー・アクティビティ・入場チケットの検索と予約
 
 </details>
 

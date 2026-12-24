@@ -1,6 +1,6 @@
 # Muse コネクタ一覧（非公式・観測記録）
 
-> AIエージェント「Muse」で接続できるコネクタの非公式一覧。2026年11月26日時点で364件を掲載。Meta公式ではなく、表示はアカウント・地域で異なる場合がある。カテゴリは設けず、アルファベット順の一覧にタグを複数付与して整理している。
+> AIエージェント「Muse」で接続できるコネクタの非公式一覧。2026年11月26日時点で367件を掲載。Meta公式ではなく、表示はアカウント・地域で異なる場合がある。カテゴリは設けず、アルファベット順の一覧にタグを複数付与して整理している。
 
 ## Files
 
@@ -11,7 +11,7 @@
 
 ## Tags
 
-海外 (60), 旅行 (41), ショッピング (41), 食品 (26), 健康 (21), お金 (21), SNS (21), マーケティング (20), タスク管理 (19), 開発 (16), 住まい (14), 営業 (13), イベント (12), メール (12), 調査 (12), 投資 (11), デザイン (11), 動画 (11), 配送 (10), 学習 (9), メモ (9), データ管理 (8), メッセージ (8), 自動化 (7), 予定 (7), 会議 (7), 文書 (7), 決済 (7), 音声 (6), ファイル (6)
+海外 (60), 旅行 (42), ショッピング (41), 食品 (26), 健康 (22), マーケティング (21), お金 (21), SNS (21), タスク管理 (19), 開発 (16), 住まい (14), イベント (13), 営業 (13), メール (12), 調査 (12), 投資 (11), デザイン (11), 動画 (11), 配送 (10), 学習 (9), メモ (9), データ管理 (8), メッセージ (8), 自動化 (7), 予定 (7), 会議 (7), 文書 (7), 決済 (7), 音声 (6), ファイル (6)
 
 ## Connectors
 
@@ -114,6 +114,7 @@
 - Financial Datasets｜企業・市場データ（決算・株価・SEC書類）｜EN: Company and market data: financials, stock prices, and SEC filings｜タグ: 投資, 調査｜初回確認: 2026-11-26｜URL: https://www.financialdatasets.ai
 - Find a Pro｜米国の住宅サービス業者の検索・資格確認｜EN: Find and verify licensed home-service pros (United States)｜タグ: 住まい, 海外｜地域: 米国｜初回確認: 2026-11-26｜URL: https://findaprohub.com
 - findtime.io｜時差をまたいだ会議時間の調整｜EN: Find meeting times across time zones｜タグ: 予定｜初回確認: 2026-11-18｜URL: https://findtime.io
+- FitXR｜ブラウザで参加できるパーソナライズされたフィットネスクラス｜EN: Personalized fitness classes you can join in the browser｜タグ: 健康｜初回確認: 2026-12-24｜URL: https://fitxr.com/
 - Fizzy｜ボード・カード型タスク管理｜EN: Manage tasks on boards and cards｜タグ: タスク管理｜初回確認: 2026-12-09｜URL: https://fizzy.do/
 - FlightAware｜フライトの追跡｜EN: Track flights, schedules, and airport activity｜タグ: 旅行｜初回確認: 2026-11-15｜URL: https://www.flightaware.com/
 - Flow State Endurance｜トレーニングカレンダー・レース・回復管理｜EN: Manage training calendars, races, and recovery｜タグ: 健康｜初回確認: 2026-11-26｜URL: https://www.reachflowstate.ai/
@@ -126,6 +127,7 @@
 - GarageScout｜中古車の販売情報・成約履歴・車歴調査｜EN: Research used-car listings, sales records, and vehicle histories｜タグ: 旅行｜初回確認: 2026-12-09｜URL: https://www.garagescout.ai/
 - GetMattered｜求人探し・応募管理｜EN: Find jobs and manage applications｜タグ: タスク管理｜初回確認: 2026-11-22｜URL: https://getmattered.com/
 - Gett rides｜タクシーの料金見積もり・クラス比較・予約｜EN: Get taxi fare estimates, compare ride classes, and book rides｜タグ: 旅行｜初回確認: 2026-12-19｜URL: https://gett.com/
+- GetYourGuide｜ツアー・チケット・アクティビティの検索と空き・価格確認｜EN: Search tours, tickets, and activities; check availability and prices｜タグ: 旅行, イベント｜初回確認: 2026-12-24｜URL: https://www.getyourguide.com/
 - Gift Genius｜興味・場面・予算別のギフト提案｜EN: Gift ideas by interest, occasion, and budget｜タグ: ショッピング｜初回確認: 2026-12-09｜URL: https://www.giftgenius.io/
 - GitHub｜リポジトリ・Issue管理｜EN: Work with repositories, issues, and pull requests｜タグ: 開発｜初回確認: 2026-11-15｜URL: https://github.com
 - Glassnode｜暗号資産の市場データ・オンチェーン指標・調査｜EN: Crypto market data, on-chain metrics, and research｜タグ: 投資｜初回確認: 2026-12-09｜URL: https://glassnode.com/
@@ -169,6 +171,7 @@
 - Instaport｜ポートフォリオ・市場の調査・ニュース・決算｜EN: Research your portfolio and markets, with news, earnings, and calendars｜タグ: 投資, 調査｜初回確認: 2026-11-26｜URL: https://instaport.ai/
 - instore｜実店舗の在庫をリアルタイム確認（米国）｜EN: Check real-time inventory at physical retail stores (United States)｜タグ: ショッピング, 海外｜地域: 米国｜初回確認: 2026-12-09｜URL: https://instoreinc.com/
 - Intellist｜チェックリスト・在庫リストの管理｜EN: Manage checklists and inventory lists and check items off｜タグ: タスク管理｜初回確認: 2026-11-18｜URL: https://intellist.app/
+- Interests｜興味関心と買い物の好みをMeta製品と共有し、表示をパーソナライズ｜EN: Share interests and shopping preferences with Meta products to personalize content and ads｜タグ: マーケティング｜初回確認: 2026-12-24
 - Introwise｜コーチング／コンサル業務の予約・顧客・売上管理｜EN: Manage coaching bookings, clients, payments, and revenue｜タグ: 営業｜初回確認: 2026-12-09｜URL: https://introwise.com/
 - Invitio｜デジタル招待状の作成と出欠・座席・受付管理｜EN: Create digital event invitations with RSVPs, seating, and check-in｜タグ: イベント｜初回確認: 2026-12-09｜URL: https://invitio.events/
 - IOConnex Document Converter｜Webページ・PDF・画像・表計算のテキスト抽出と変換｜EN: Extract text from web pages, PDFs, images, and spreadsheets｜タグ: ファイル｜初回確認: 2026-12-09｜URL: https://ioconnex.dev/
